@@ -77,7 +77,33 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
         return added;
     }
 
-    /// <summary>The scene ready to serve, or null: a list of frames [n, sceneId, _, _, json], every one with content.</summary>
+    private static byte[] Fill(byte[] bytes, string?[] texts)
+    {
+        var lz4 = MessagePackSerializerOptions.Standard.WithCompression(MessagePackCompression.Lz4BlockArray);
+        var frames = MessagePackSerializer.Deserialize<object?[]>(bytes, lz4);
+        static string? Background(string? json)
+        {
+            if (string.IsNullOrEmpty(json)) return null;
+            using var doc = JsonDocument.Parse(json);
+            return doc.RootElement.ValueKind == JsonValueKind.Object && doc.RootElement.TryGetProperty("Background", out var b) &&
+                   b.ValueKind == JsonValueKind.Object ? b.GetRawText() : null;
+        }
+        var background = texts.Select(Background).FirstOrDefault(b => b is not null) ?? "{}";
+        for (var i = 0; i < texts.Length; i++)
+        {
+            if (Background(texts[i]) is { } b) background = b;
+            if (!string.IsNullOrEmpty(texts[i])) continue;
+            ((object?[])frames[i]!)[4] = i == 0
+                ? "{\"Phrase\":{\"TitleAssetId\":\"title\"},\"Background\":" + background + "}"
+                : "{\"Background\":" + background + "}";
+        }
+        return MessagePackSerializer.Serialize(frames, lz4);
+    }
+
+    /// <summary>
+    /// The scene ready to serve, or null: a list of frames [n, sceneId, _, _, json]. Some shared files have a few empty frames, which can
+    /// block the episode: the first one gets the title and the others keep the background on screen. No dialogue is lost.
+    /// </summary>
     public static byte[]? Validate(byte[] bytes, long id)
     {
         try
@@ -96,6 +122,7 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
             }
             var r = new MessagePackReader(PlayerDataService.ReadStreamItem(bytes, 0));
             var frames = r.ReadArrayHeader();
+            var texts = new string?[frames];
             for (var i = 0; i < frames; i++)
             {
                 if (r.ReadArrayHeader() != 5) return null;
@@ -103,10 +130,12 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
                 if (r.ReadInt64() != id) return null;
                 r.Skip();
                 r.Skip();
-                if (r.ReadString() is not { Length: > 0 } json) return null;
-                using var _ = JsonDocument.Parse(json);
+                texts[i] = r.ReadString();
+                if (!string.IsNullOrEmpty(texts[i])) using (JsonDocument.Parse(texts[i]!)) { }
             }
-            return frames > 0 ? bytes : null;
+            var empty = texts.Count(string.IsNullOrEmpty);
+            if (frames == 0 || empty * 2 > frames) return null; // nothing to show
+            return empty == 0 ? bytes : Fill(bytes, texts);
         }
         catch (Exception ex) when (ex is MessagePackSerializationException or JsonException or InvalidDataException or InvalidOperationException or EndOfStreamException) { return null; }
     }

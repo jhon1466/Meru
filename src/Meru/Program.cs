@@ -176,6 +176,14 @@ catch (Exception ex)
 var paths = app.Services.GetRequiredService<MeruPaths>();
 var trafficLogPath = paths.TrafficLog;
 var errorLogPath = paths.ErrorLog;
+// The EROLABS SDK joins the login address and the path with two slashes ("//api/v2/checkLoginUrl"). Without this the check
+// fails and, on a PC that has no other address saved, the login window never opens.
+app.Use((context, next) =>
+{
+    if (context.Request.Path.Value is { } path && path.StartsWith("//", StringComparison.Ordinal))
+        context.Request.Path = "/" + path.TrimStart('/');
+    return next();
+});
 app.Use(async (context, next) =>
 {
     var logger = context.RequestServices.GetRequiredService<ILoggerFactory>().CreateLogger("Traffic");
@@ -213,6 +221,7 @@ app.UseMiddleware<Meru.Controllers.GmAuthMiddleware>();
 app.UseDefaultFiles();
 app.UseStaticFiles();
 
+app.UseRouting(); // after the path is cleaned; on its own it would run first
 app.UseWebSockets();
 app.MapControllers();
 app.MapHub<Meru.Hubs.RealtimeHub>("/realtime");
