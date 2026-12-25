@@ -55,6 +55,7 @@ builder.Services.AddSingleton<Meru.Services.Game.RewardService>();
 builder.Services.AddSingleton<Meru.Services.Game.GachaService>();
 builder.Services.AddSingleton<Meru.Services.Game.BattleService>();
 builder.Services.AddSingleton<Meru.Services.Game.NewPlayerBuilder>();
+builder.Services.AddSingleton<Meru.Services.Game.UnlockService>();
 builder.Services.AddSingleton<Meru.Services.Game.LevelLinkService>();
 builder.Services.AddSingleton<Meru.Services.Game.DailyResetService>();
 builder.Services.AddSingleton<Meru.Services.Game.TacticService>();

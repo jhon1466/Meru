@@ -39,6 +39,7 @@ public abstract class GameControllerBase(IServiceProvider services) : Controller
             if (state.PendingCirclePoints > 0) await services.GetRequiredService<SocialService>().AddPointsAsync(state, state.PendingCirclePoints, ct);
             services.GetRequiredService<LevelLinkService>().Refresh(state);
             Missions.Refresh(state);
+            services.GetRequiredService<UnlockService>().Refresh(state);
             var present = await state.SaveAsync(ct);
             commitReset();
             return VndMsgPack.Ok(result, present: present, deleted: state.Deleted, notifications: state.Notifications);

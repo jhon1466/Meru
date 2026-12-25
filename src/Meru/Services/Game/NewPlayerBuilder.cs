@@ -5,7 +5,7 @@ namespace Meru.Services.Game;
 /// no captured progress, characters, items, story or purchases. Starting content comes from the master tables
 /// (CharacterMaster.IsDefaultCharacter, MissionStageMaster, MiningMaster...).
 /// </summary>
-public sealed class NewPlayerBuilder(GameData data, RewardService rewards, MissionService missions)
+public sealed class NewPlayerBuilder(GameData data, RewardService rewards, MissionService missions, UnlockService unlocks)
 {
     /// <summary>Progress of the captured account: removed.</summary>
     private static readonly string[] Drop =
@@ -16,7 +16,8 @@ public sealed class NewPlayerBuilder(GameData data, RewardService rewards, Missi
         "Gacha", "GachaRoll", "Memory", "Maze", "MazeBonus", "MazeAffliction", "ThumbnailFrame", "HomeSoundtrack",
         "Actuator", "CharacterSkill", "TypeEquipment", "EndingFactor", "SdCharacter", "MiningBonus", "LocationUnlockPoint", "ExchangeThing", "Flash",
         "Tactic", "TacticCycleQuest", "TacticDayResult", "TacticStageResult", "EventGroup", "SpoilerAlert", "SerialCodeStatus",
-        "CircleBattle", "CircleBattleControlReward", "CircleBattleMember", "CircleMember", "CircleReceiveTimingReward", "CircleSupportCharacterSet"
+        "CircleBattle", "CircleBattleControlReward", "CircleBattleMember", "CircleMember", "CircleReceiveTimingReward", "CircleSupportCharacterSet",
+        "UnlockFunction", "ChapterActivate", "SpotCharacter", "SpotAreaOpen", "HomeBackgroundConfigurationSlot"
     ];
 
     public const long StartMoney = 10000, StartGems = 3000;
@@ -51,7 +52,12 @@ public sealed class NewPlayerBuilder(GameData data, RewardService rewards, Missi
         foreach (var x in SafeAll(s, "MissionPoint")) s.Set(x, "Quantity", 0L);
         foreach (var x in SafeAll(s, "LoginBonusCollection")) { s.Set(x, "CollectedCount", 0); s.Set(x, "AdditionalCount", 0); }
         foreach (var x in SafeAll(s, "LevelLinkSyncLevel")) s.Set(x, "Level", 1);
-        foreach (var x in SafeAll(s, "SpotCharacter")) s.Set(x, "FirstReadAt", null);
+        foreach (var t in SafeAll(s, "Tutorial")) s.Set(t, "ClearedStages", NewTutorial);
+        foreach (var t in SafeAll(s, "UnlockFunctionTutorial").Where(t => s.GetL(t, "UnlockFunctionMasterId") != VipFunction)) s.Delete(t);
+        foreach (var g in SafeAll(s, "GradualMissionGroup")) // Beginner Missions: day 1 is today
+        {
+            s.Set(g, "StartDate", PlayerState.Timestamp(PlayerState.NextReset(now).AddDays(-1))); s.Set(g, "IsCompleted", false);
+        }
         foreach (var x in SafeAll(s, "Location"))
         {
             s.Set(x, "ClearedSequence", 0); s.Set(x, "LastViewedChangeStageSequence", 0);
@@ -91,14 +97,52 @@ public sealed class NewPlayerBuilder(GameData data, RewardService rewards, Missi
 
         var lead = defaults.FirstOrDefault();
         foreach (var t in SafeAll(s, "UserThumbnail")) { s.Set(t, "CharacterMasterId", lead); s.Set(t, "MemoryMasterId", null); }
-        foreach (var slot in SafeAll(s, "HomeBackgroundConfigurationSlot"))
-        {
-            s.Set(slot, "CharacterMasterId1", lead);
-            s.Set(slot, "CharacterMasterId2", null);
-            s.Set(slot, "MemoryMasterId", null);
-        }
+        StartLobby(s, lead);
+        unlocks.Refresh(s);
         s.Set(user, "TotalCombatPower", chars.Sum(c => s.GetL(c, "CombatPower")));
         missions.SetCount(s, MissionCondition.PlayerRank, 1);
+    }
+
+    // As in an official account that has just finished the prologue: the bits of the tutorials seen, and the VIP Rank one.
+    private static readonly object[] NewTutorial = [-1609433601, 262158, 0];
+    private const long VipFunction = 19;
+
+    /// <summary>The lobby of a new account: one student in the normal lobby (slot 6) and the same one in the R18 lobby (slot 1), not random.</summary>
+    private static void StartLobby(PlayerState s, long student)
+    {
+        const string centre = """{"Position":50,"IsFrontPosition":true,"CostumeCharacterMasterId":0,"BaseMasterId":0,"ExtensionMasterId":0}""";
+        foreach (var slot in new[] { 1, 6 })
+            if (s.Find("HomeBackgroundConfigurationSlot", "Slot", slot) is null)
+                s.Create("HomeBackgroundConfigurationSlot", new() { ["Slot"] = slot, ["Type"] = 1, ["HomeBackgroundMasterId"] = 1L, ["CharacterMasterId1"] = student,
+                    ["CharacterMasterJson1"] = centre, ["IsAdult"] = slot == 1 });
+        foreach (var c in SafeAll(s, "HomeBackgroundConfiguration")) { s.Set(c, "IsRandom", false); s.Set(c, "LastViewSlotNumber", 6); }
+    }
+
+    /// <summary>
+    /// Accounts made before 1.0.5 began with the lobby and the open functions of an advanced account. The lobby slots nobody has changed
+    /// go back to the ones of a new account; the functions close until they are earned, unless the account was given everything.
+    /// </summary>
+    public void CleanStart(PlayerState s, bool keepFunctions)
+    {
+        var lead = data.Rows("CharacterMaster").Where(r => r["IsDefaultCharacter"]?.GetValue<bool>() == true && GameData.L(r["DefaultRarity"]) <= 3)
+            .OrderBy(r => GameData.L(r["Order"])).Select(r => GameData.L(r["Id"])).First();
+        var inherited = SafeAll(s, "HomeBackgroundConfigurationSlot").Where(o => s.GetL(o, "CharacterMasterId1") == lead && s.Get(o, "CharacterMasterJson1") is null
+            && s.GetL(o, "Type") is 3 or 4 or 6 && s.Get(o, "HomeBackgroundMasterId") is null).ToList();
+        if (inherited.Count > 0)
+        {
+            foreach (var o in inherited) s.Delete(o);
+            StartLobby(s, lead);
+        }
+        if (!keepFunctions && inherited.Count > 0)
+        {
+            foreach (var f in SafeAll(s, "UnlockFunction").Where(f => !unlocks.IsMet(s, s.GetL(f, "UnlockFunctionMasterId")))) s.Delete(f);
+            var chapters = SafeAll(s, "ChapterActivate").ToList();
+            if (chapters.Count == 2 && chapters.All(c => s.GetL(c, "ChapterActivateMasterId") is 21 or 22)) foreach (var c in chapters) s.Delete(c);
+            // Date Spot: UnlockService opens again what belongs to the students owned
+            foreach (var x in SafeAll(s, "SpotCharacter").Where(x => s.Get(x, "FirstReadAt") is null)) s.Delete(x);
+            foreach (var x in SafeAll(s, "SpotAreaOpen")) s.Delete(x);
+            foreach (var g in SafeAll(s, "GradualMissionGroup")) s.Set(g, "IsCompleted", false);
+        }
     }
 
     /// <summary>Unlocks the Wishlist and both Victory Passes (real-money products), with the progress already made.</summary>

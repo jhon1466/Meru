@@ -18,7 +18,7 @@ namespace Meru.Controllers;
 [Route("api/gm")]
 public sealed class GmController(
     AppDbContext db, GameData data, RewardService rewards, NewPlayerBuilder newPlayer, PlayerDataService playerData,
-    LevelLinkService levelLink, MeruPaths paths, EpisodeAvailability episodes, MasterDataManifestProvider manifests, SceneUpdater sceneUpdater, ILogger<GmController> logger) : ControllerBase
+    LevelLinkService levelLink, UnlockService unlocks, MeruPaths paths, EpisodeAvailability episodes, MasterDataManifestProvider manifests, SceneUpdater sceneUpdater, ILogger<GmController> logger) : ControllerBase
 {
     private static readonly DateTimeOffset Started = DateTimeOffset.UtcNow;
     private static readonly ConcurrentDictionary<long, SemaphoreSlim> Locks = new();
@@ -179,6 +179,7 @@ public sealed class GmController(
             var user = s.All("User").First();
             s.Set(user, "TotalCombatPower", s.All("Character").Sum(c => s.GetL(c, "CombatPower")));
             levelLink.Refresh(s);
+            unlocks.Refresh(s);
             await s.SaveAsync(ct);
             LiveChanges.Add(id, s.ChangedIds);
             logger.LogInformation("GM, {Account}: {What}. {Message}", username, what, message);

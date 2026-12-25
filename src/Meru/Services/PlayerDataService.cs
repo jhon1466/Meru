@@ -18,6 +18,7 @@ public sealed class PlayerDataService(
     MasterDataManifestProvider captures,
     Game.GameData gameData,
     Game.NewPlayerBuilder newPlayer,
+    Game.UnlockService unlocks,
     EpisodeAvailability episodes,
     IConfiguration config,
     ILogger<PlayerDataService> logger)
@@ -35,8 +36,13 @@ public sealed class PlayerDataService(
                 newPlayer.GrantActivities(probe);
                 await probe.SaveAsync(ct);
                 probe.SetFlag("grant-activities-v1", DateTimeOffset.UtcNow.ToString("O"));
-                db.ChangeTracker.Clear();
             }
+            var clean = probe.GetFlag("clean-start-v1") is not null;
+            if (!clean) newPlayer.CleanStart(probe, probe.GetFlag("grant-all-v3") is not null || probe.GetFlag("grant-all-v1") is not null);
+            unlocks.Refresh(probe);
+            await probe.SaveAsync(ct);
+            if (!clean) probe.SetFlag("clean-start-v1", DateTimeOffset.UtcNow.ToString("O"));
+            db.ChangeTracker.Clear();
             return;
         }
         await db.PlayerDataObjects.Where(x => x.AccountId == accountId).ExecuteDeleteAsync(ct);
@@ -71,6 +77,7 @@ public sealed class PlayerDataService(
         newPlayer.Build(state, name ?? "");
         await state.SaveAsync(ct);
         state.SetFlag("new-player-v3", DateTimeOffset.UtcNow.ToString("O"));
+        state.SetFlag("clean-start-v1", DateTimeOffset.UtcNow.ToString("O"));
         foreach (var key in new[] { "login-bonus-day", "mining-skip-day" }) state.SetFlag(key, "");
         db.Database.ExecuteSqlRaw("DELETE FROM ServerFlags WHERE AccountId = {0} AND Key LIKE 'maze:%'", accountId);
         logger.LogInformation("Account {AccountId}: new player created ({Count} objects).", accountId, objects.Count);
