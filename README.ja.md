@@ -67,9 +67,16 @@
 | **Give** | キャラクター、アイテム、メモリー、ジェム、お金の配布 |
 | **Codes** | ゲーム内で使えるギフトコードの作成 |
 | **Scenes** | エピソードの解放、ファイルがないエピソードの確認、新しいシーンの検索 |
+| **Android** | スマホ用 APK の作成と USB インストール |
 | **Log** | サーバーの動作とエラー |
 
 表示言語は**スペイン語と英語**です。
+
+### Android
+
+**Android → Create APK** で、GM Tools が公式 APK をダウンロードし、サーバーと PC 内のシーンを追加します。その後 USB でインストールするか、ファイルをスマホにコピーします。ゲームは PC なしで動作し、アカウントは独立しており、公式版と共存できます。ゲーム内の EROLABS フローティングボタンから、スマホ用 GM Tools（アカウント、キャラクター、付与、シーン、パスワード、アカウントの切り替えと削除、言語）を開けます。スマホのサーバーもここから更新できます。ゲーム本体の更新には新しい APK が必要です。Android 8 以降、64 ビット ARM、画像と音声のためのインターネット接続が必要です。
+
+> アプリをアンインストールするとスマホのセーブデータは消えます。新しいバージョンは上書きインストールでき、データは保持されます。
 
 ### 更新
 
@@ -91,6 +98,7 @@
 - [x] ミッション、パス、ログインボーナス、ボランティア、日次リセット
 - [x] フレンド、サークル、ランキング、ギフトコード
 - [x] ファイルがないエピソードはエラーにならずロック表示
+- [x] PC なしで Android でプレイ
 
 ### 未対応
 - [ ] Total War、Zartum War、MG Battle、Grand Prix、合同演習
@@ -126,6 +134,7 @@ dotnet run --project src/Meru
 | `src/Meru` | ASP.NET Core サーバーと GM API（`/api/gm/*`、この PC からのみ） |
 | `src/Meru.ClientRedirect` | ゲームを Meru に接続する BepInEx プラグイン |
 | `gm-tools` | Meru GM Tools（Tauri 2 + Astro + SolidJS） |
+| `android` | Android の起動画面とサーバーランチャー |
 | `data` | サーバーが使うゲームのデータテーブル |
 | `scripts` | リリース一式のビルド |
 | `.github/workflows` | ビルドと Releases への公開 |
@@ -138,6 +147,7 @@ dotnet run --project src/Meru
 
 - takoyune 氏の [GardenSandbox-Scenes](https://github.com/takoyune/GardenSandbox-Scenes)：シーンのアーカイブ。
 - [BepInEx](https://github.com/BepInEx/BepInEx)：プラグインの読み込み。
+- [KDAB](https://github.com/KDAB/android_openssl) がビルドした [OpenSSL](https://www.openssl.org) と [SQLite](https://sqlite.org)：Android 版サーバー。
 
 ---
 

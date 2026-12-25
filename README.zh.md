@@ -67,9 +67,16 @@
 | **Give** | 发放角色、道具、回忆、宝石和金钱 |
 | **Codes** | 创建可在游戏内兑换的礼包码 |
 | **Scenes** | 解锁剧情、查看缺少文件的剧情并查找新场景 |
+| **Android** | 生成手机版 APK 并通过 USB 安装 |
 | **Log** | 服务器活动与错误 |
 
 界面语言：**西班牙语和英语**。
+
+### Android
+
+在 **Android → Create APK** 中，GM Tools 会下载官方 APK，并加入服务器和你电脑上的剧情文件，然后通过 USB 安装，或由你把文件复制到手机。游戏无需电脑即可运行，拥有独立账号，并可与官方版共存。在游戏中点击 EROLABS 悬浮按钮，即可打开手机版 GM Tools：账号、角色、发放、剧情、修改密码、切换或删除账号以及语言。手机上的服务器也可在此更新；游戏本体更新时则需要重新生成 APK。需要 Android 8 或更高版本、64 位 ARM，以及用于加载图片和语音的网络。
+
+> 卸载应用会删除手机上的存档。新版本可直接覆盖安装并保留存档。
 
 ### 更新
 
@@ -91,6 +98,7 @@
 - [x] 任务、通行证、登录奖励、志愿活动和每日重置
 - [x] 好友、社团、排行榜和礼包码
 - [x] 缺少文件的剧情会显示为锁定，而不会报错
+- [x] 无需电脑即可在 Android 上游玩
 
 ### 待完成
 - [ ] Total War、Zartum War、MG Battle、Grand Prix 和联合演习
@@ -126,6 +134,7 @@ dotnet run --project src/Meru
 | `src/Meru` | ASP.NET Core 服务器和 GM API（`/api/gm/*`，仅限本机） |
 | `src/Meru.ClientRedirect` | 将游戏连接到 Meru 的 BepInEx 插件 |
 | `gm-tools` | Meru GM Tools（Tauri 2 + Astro + SolidJS） |
+| `android` | Android 启动界面与服务器启动器 |
 | `data` | 服务器使用的游戏数据表 |
 | `scripts` | 完整版本的编译脚本 |
 | `.github/workflows` | 编译并发布到 Releases |
@@ -138,6 +147,7 @@ dotnet run --project src/Meru
 
 - takoyune 的 [GardenSandbox-Scenes](https://github.com/takoyune/GardenSandbox-Scenes)：场景存档。
 - [BepInEx](https://github.com/BepInEx/BepInEx)：插件加载。
+- 由 [KDAB](https://github.com/KDAB/android_openssl) 编译的 [OpenSSL](https://www.openssl.org) 与 [SQLite](https://sqlite.org)：Android 服务器。
 
 ---
 

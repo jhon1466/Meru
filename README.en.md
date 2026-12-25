@@ -67,9 +67,16 @@ To return to the official server, stop the server and open the game as usual: wi
 | **Give** | Characters, items, memories, gems and money |
 | **Codes** | Create gift codes to redeem in the game |
 | **Scenes** | Unlock episodes, see which ones lack their file and look for new scenes |
+| **Android** | Create the APK for the phone and install it by USB |
 | **Log** | Server activity and errors |
 
 Available in **Spanish and English**.
+
+### Android
+
+In **Android → Create APK**, GM Tools downloads the official APK and adds the server and the scenes of your PC. It then installs it by USB, or you copy the file to the phone. The game works without the PC, with its own accounts, and can live next to the official one. Inside the game, EROLABS' floating button opens a GM Tools for the phone: account, characters, deliveries, scenes, password, switching or deleting the account, and language. The server on the phone is updated from there too; a new version of the game does need another APK. Requires Android 8 or later, 64-bit ARM, and internet for images and voices.
+
+> Uninstalling the app deletes the save on the phone. New versions install over the old one and keep it.
 
 ### Updates
 
@@ -91,6 +98,7 @@ Available in **Spanish and English**.
 - [x] Missions, passes, login bonuses, volunteering and daily reset
 - [x] Friends, circles, rankings and gift codes
 - [x] Episodes without a file show as locked instead of failing
+- [x] Play on Android without the PC
 
 ### Pending
 - [ ] Total War, Zartum War, MG Battle, Grand Prix and Joint Exercises
@@ -126,6 +134,7 @@ dotnet run --project src/Meru
 | `src/Meru` | ASP.NET Core server and GM API (`/api/gm/*`, this PC only) |
 | `src/Meru.ClientRedirect` | BepInEx plugin that connects the game to Meru |
 | `gm-tools` | Meru GM Tools (Tauri 2 + Astro + SolidJS) |
+| `android` | Start screen and server launcher for Android |
 | `data` | Game tables used by the server |
 | `scripts` | Full release build |
 | `.github/workflows` | Build and publishing to Releases |
@@ -138,6 +147,7 @@ Technical details are in [`docs/DESARROLLO.md`](docs/DESARROLLO.md) (Spanish).
 
 - [GardenSandbox-Scenes](https://github.com/takoyune/GardenSandbox-Scenes) by takoyune: scene archive.
 - [BepInEx](https://github.com/BepInEx/BepInEx): plugin loading.
+- [OpenSSL](https://www.openssl.org) built by [KDAB](https://github.com/KDAB/android_openssl) and [SQLite](https://sqlite.org): server on Android.
 
 ---
 

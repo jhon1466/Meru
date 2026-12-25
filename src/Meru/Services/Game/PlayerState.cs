@@ -115,6 +115,8 @@ public sealed class PlayerState
         _deleted.Add(new object[] { _data.Schema[o.Tag].Type, L(o.Fields[0]) });
     }
 
+    public IEnumerable<long> ChangedIds => _changed.Select(o => o.Row.ObjectId);
+
     public object[] Deleted => _deleted.ToArray();
 
     /// <summary>Saves changed objects and returns the Present list ([tag, fields] entries).</summary>

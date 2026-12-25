@@ -29,8 +29,8 @@ struct Entry {
 }
 
 /// "https://…/1215_4_1_MuvLuvGirlsGardenX.zip" → "1215_4_1"
-fn label(url: &str) -> String {
-    let file = url.rsplit('/').next().unwrap_or(url).trim_end_matches(".zip");
+pub fn label(url: &str) -> String {
+    let file = url.rsplit('/').next().unwrap_or(url).split('?').next().unwrap_or("").trim_end_matches(".zip").trim_end_matches(".apk");
     let numbers: Vec<&str> = file.split('_').take_while(|x| !x.is_empty() && x.chars().all(|c| c.is_ascii_digit())).collect();
     if numbers.is_empty() { file.into() } else { numbers.join("_") }
 }
@@ -42,6 +42,11 @@ async fn latest_url() -> Result<String, String> {
             return Ok(url);
         }
     }
+    official_url("windows_url", ".zip").await
+}
+
+/// An address of the official download page: "windows_url" or "android_url".
+pub async fn official_url(field: &str, extension: &str) -> Result<String, String> {
     let page: serde_json::Value = http()
         .get(format!("{PAGE_API}?id={GAME_ID}&lang=en"))
         .timeout(Duration::from_secs(20))
@@ -52,11 +57,11 @@ async fn latest_url() -> Result<String, String> {
         .json()
         .await
         .map_err(|_| "La página oficial del juego respondió algo inesperado.".to_string())?;
-    let url = page["data"][0]["windows_url"].as_str().unwrap_or("");
-    if url.starts_with("https://") && url.ends_with(".zip") {
+    let url = page["data"][0][field].as_str().unwrap_or("");
+    if url.starts_with("https://") && url.split('?').next().unwrap_or("").ends_with(extension) {
         Ok(url.into())
     } else {
-        Err("La página oficial no da el enlace del juego para Windows.".into())
+        Err("La página oficial no da el enlace del juego.".into())
     }
 }
 

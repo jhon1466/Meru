@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meru</title>
+<style>
+  :root { --hair: #f8cfdc; --shade: #f5f2f8; --edge: #b7abc6; --ink: #2a1f3d; --soft: #5d5370; --bow: #b01a41; --teal: #0b7a73; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; border-left: 6px solid var(--bow); padding: 14px 20px 40px; font: 15px/1.4 system-ui, sans-serif; color: var(--ink); background: #fff; }
+  header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  h1 { margin: 0; font-size: 20px; }
+  .seg { display: flex; gap: 6px; margin-bottom: 12px; }
+  button, a { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; border: 1px solid var(--edge); border-radius: 8px; padding: 0 14px; font: inherit; font-weight: 600; color: var(--ink); background: #fff; text-decoration: none; }
+  button:disabled { opacity: .5; }
+  .seg button[aria-pressed=true] { border-color: var(--bow); color: var(--bow); background: #fdecf1; }
+  .primary { border-color: var(--bow); color: #fff; background: var(--bow); }
+  form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+  label { display: grid; flex: 1 1 170px; max-width: 280px; gap: 3px; color: var(--soft); font-size: 13px; }
+  input { width: 100%; min-height: 44px; border: 1px solid var(--edge); border-radius: 8px; padding: 0 11px; font: inherit; font-size: 16px; color: var(--ink); }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-offset: 1px; }
+  p { margin: 12px 0; max-width: 60ch; color: var(--soft); }
+  #text:not(:empty) { border-radius: 8px; padding: 9px 12px; color: var(--ink); background: var(--shade); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header><h1>Meru</h1><button id="language" type="button"></button></header>
+<div class="seg"><button id="login" type="button"></button><button id="register" type="button"></button></div>
+<form id="form">
+  <label><span id="user-label"></span><input id="user" minlength="3" maxlength="32" required autocomplete="username" autocapitalize="none" spellcheck="false"></label>
+  <label><span id="password-label"></span><input id="password" type="password" minlength="6" maxlength="128" required autocomplete="current-password"></label>
+  <label id="again-box"><span id="again-label"></span><input id="again" type="password" maxlength="128" autocomplete="new-password"></label>
+  <button id="enter" class="primary"></button>
+</form>
+<p id="text" role="status"></p>
+<a id="open" class="primary" hidden></a>
+<div id="saved" hidden><p id="saved-text"></p><button id="saved-enter" type="button"></button></div>
+<script>
+const store = { get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* not kept */ } } };
+let es = (store.get("meru.language") ?? (navigator.language.startsWith("es") ? "es" : "en")) === "es", mode = "login", saved = null;
+const tr = (a, b) => es ? a : b, $ = id => document.getElementById(id);
+const scheme = "erolabs635379c8";
+function draw() {
+  document.documentElement.lang = es ? "es" : "en";
+  $("language").textContent = es ? "English" : "Español";
+  $("login").textContent = tr("Iniciar sesión", "Sign in"); $("register").textContent = tr("Crear cuenta", "Create account");
+  $("login").setAttribute("aria-pressed", mode === "login"); $("register").setAttribute("aria-pressed", mode === "register");
+  $("user-label").textContent = tr("Usuario (3 a 32 caracteres)", "User name (3 to 32 characters)");
+  $("password-label").textContent = tr("Contraseña (mínimo 6)", "Password (at least 6)");
+  $("again-label").textContent = tr("Repite la contraseña", "Repeat the password");
+  $("again-box").hidden = mode === "login"; $("again").required = mode === "register";
+  $("password").autocomplete = mode === "login" ? "current-password" : "new-password";
+  $("enter").textContent = mode === "login" ? tr("Entrar", "Sign in") : tr("Crear y entrar", "Create and enter");
+  $("open").textContent = tr("Volver al juego", "Back to the game");
+  $("saved").hidden = !saved;
+  $("saved-text").textContent = tr("Este teléfono ya tiene una partida guardada:", "This phone already has a save:");
+  $("saved-enter").textContent = tr("Continuar como ", "Continue as ") + saved;
+}
+const say = text => $("text").textContent = text;
+$("login").onclick = () => { mode = "login"; say(""); draw(); };
+$("register").onclick = () => { mode = "register"; say(""); draw(); };
+$("language").onclick = () => { es = !es; store.set("meru.language", es ? "es" : "en"); say(""); draw(); };
+
+// The SDK adds its bridge when the page has finished loading
+async function gameBridge() {
+  if (document.readyState !== "complete") await new Promise(done => addEventListener("load", done));
+  for (let i = 0; i < 20; i++) {
+    if (window.vuplex?.postMessage) return message => window.vuplex.postMessage(message);
+    if (window.ErolabsWebView?.postMessage) return message => window.ErolabsWebView.postMessage(message);
+    await new Promise(done => setTimeout(done, 100));
+  }
+  return null;
+}
+async function enter(path, body) {
+  let device = store.get("meru_device_id");
+  if (!device) store.set("meru_device_id", device = "phone-" + crypto.randomUUID().replace(/-/g, ""));
+  const buttons = document.querySelectorAll("button"); buttons.forEach(b => b.disabled = true);
+  say(tr("Iniciando sesión…", "Signing in…"));
+  try {
+    const res = await fetch("/portal/api/" + path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, deviceId: device }) });
+    const data = await res.json().catch(() => ({}));
+    if (!data.success) throw new Error(path === "register" ? tr("Ese nombre de usuario ya existe.", "That user name is taken.") : tr("Usuario o contraseña incorrectos.", "Wrong user name or password."));
+    const query = new URLSearchParams({ accessToken: data.accessToken, refreshToken: data.refreshToken, token: data.accessToken, deviceId: data.deviceId, userId: data.userId, isGuest: "false" });
+    say(tr("Sesión iniciada.", "Signed in."));
+    const bridge = await gameBridge();
+    if (bridge) {
+      // Inside the game: the SDK's web view takes the session as messages, once the page says it is ready
+      bridge("init");
+      bridge(`${scheme}://savetoken?${query}`);
+      setTimeout(() => bridge(`${scheme}://userlogin?${query}`), 150);
+      return;
+    }
+    // In the browser. The package makes it open this game even with the official one installed
+    $("open").href = `intent://userlogin?${query}#Intent;scheme=${scheme};package=com.meru.muvluvgg;end`;
+    $("open").hidden = false;
+    location.href = $("open").href;
+  } catch (error) {
+    say(error instanceof TypeError ? tr("El servidor no responde. Cierra el juego y ábrelo otra vez.", "The server does not answer. Close the game and open it again.") : error.message);
+    buttons.forEach(b => b.disabled = false);
+  }
+}
+$("form").onsubmit = e => {
+  e.preventDefault();
+  if (mode === "register" && $("password").value !== $("again").value) return say(tr("Las contraseñas no coinciden.", "The passwords do not match."));
+  enter(mode, { username: $("user").value.trim(), password: $("password").value });
+};
+$("saved-enter").onclick = () => enter("phone", {});
+draw();
+fetch("/portal/api/phone").then(r => r.json()).then(d => { saved = d.username; draw(); }).catch(() => {});
+</script>
+</body>
+</html>

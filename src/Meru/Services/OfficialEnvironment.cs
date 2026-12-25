@@ -20,21 +20,23 @@ public sealed class OfficialEnvironment(MeruPaths paths, IHttpClientFactory http
     public async Task<Resources> GetAsync(IHeaderDictionary game, CancellationToken ct)
     {
         var version = int.TryParse(game["X-Client-Version"], out var v) ? v : 0;
+        // The Android game may have other addresses than the PC one of the same version
+        var key = game["X-Device"].ToString().Equals("android", StringComparison.OrdinalIgnoreCase) ? version + "-android" : version.ToString();
         await _gate.WaitAsync(ct);
         try
         {
             var known = Load();
             if (version > 0 && game.ContainsKey("X-Client-Key") && await AskAsync(game, version, ct) is { } fresh)
             {
-                if (known.GetValueOrDefault(version.ToString()) != fresh)
+                if (known.GetValueOrDefault(key) != fresh)
                 {
-                    known[version.ToString()] = fresh;
+                    known[key] = fresh;
                     await File.WriteAllTextAsync(FilePath, JsonSerializer.Serialize(known), ct);
                     logger.LogInformation("Recursos oficiales de la versión {Version} del juego: {Url}", version, fresh.AssetsUrl);
                 }
                 return fresh;
             }
-            return known.GetValueOrDefault(version.ToString()) ?? new Resources(Cdn + (version is > 0 and < 95
+            return known.GetValueOrDefault(key) ?? new Resources(Cdn + (version is > 0 and < 95
                 ? "production-public/65_1-ddae8445-04c1-4a63-bf4f-293e812dcdc6/BundleAssets/"
                 : "production-public/68-erolabs-963fe6be-17a1-4819-9300-e1e0383dcd2f/BundleAssets/"), Static);
         }

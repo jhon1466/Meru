@@ -26,3 +26,10 @@ gm-tools/src-tauri/gen/
 .vs/
 .idea/
 *.user
+
+# Game clients (official or patched)
+*.apk
+*.apks
+*.xapk
+*.keystore
+*.jks

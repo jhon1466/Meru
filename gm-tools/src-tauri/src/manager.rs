@@ -23,6 +23,10 @@ use std::sync::Mutex;
 use std::time::Duration;
 use tauri::{AppHandle, Emitter, Manager as _, State};
 
+#[path = "android.rs"]
+pub mod android;
+#[path = "apk.rs"]
+mod apk;
 #[path = "game.rs"]
 mod game;
 

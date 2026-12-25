@@ -5,12 +5,50 @@ Cómo usar Meru está en el [README](../README.md).
 ## Cómo se publican las versiones
 
 Cada subida a `main` ejecuta [release.yml](../.github/workflows/release.yml), que compila todo con
-[build-release.ps1](../scripts/build-release.ps1) y publica `manifest.json`, `meru-server-win-x64.zip` y `Meru-GM-Tools.exe`. GM Tools
+[build-release.ps1](../scripts/build-release.ps1) y publica `manifest.json`, `meru-server-win-x64.zip`,
+`meru-android-arm64.zip` y `Meru-GM-Tools.exe`. GM Tools
 comprueba el SHA-256 de cada archivo antes de instalarlo y vuelve a la versión anterior si la nueva no arranca.
 
 El mismo script compila en este PC y deja el resultado en `release\`; ese GM Tools instala desde su propia carpeta, sin internet.
 
 `/api/gm/*` solo responde a este PC y con la clave que GM Tools crea en cada inicio.
+
+## Android
+
+[build-android.ps1](../scripts/build-android.ps1) crea `meru-android-arm64.zip`, que no contiene nada del juego:
+
+- El mismo servidor, publicado para `linux-musl-arm64` y con el runtime de .NET para Android (`linux-bionic-arm64`), SQLite y OpenSSL 3.
+- `libmeru.so` ([launcher.c](../android/native/launcher.c)): programa que carga .NET. Va en la carpeta de librerías porque Android solo deja ejecutar desde ahí.
+- `classes.dex` ([Server.java](../android/java/com/meru/Server.java)): pantalla que extrae e inicia el servidor en `127.0.0.1:5757` y abre el juego.
+
+GM Tools ([apk.rs](../gm-tools/src-tauri/src/apk.rs)) toma el APK oficial y cambia las direcciones del juego y del SDK, el nombre del paquete
+(`com.meru.muvluvgg`) y la pantalla de inicio; añade lo anterior y las escenas del PC, y firma con una clave propia de cada PC
+(`%LOCALAPPDATA%\MeruServer\android\key`). Con otra clave, Android no deja actualizar sin desinstalar.
+
+Con `Meru:Phone` el inicio de sesión es [phone.html](../src/Meru/wwwroot/portal/phone.html), con usuario y contraseña como en el PC. «Continuar como meru» abre la
+cuenta que creaban solas las primeras versiones. El registro está en
+`Android/data/com.meru.muvluvgg/files/server.log`.
+
+El botón flotante de EROLABS abre la misma dirección que el inicio de sesión. Con la partida ya abierta (`RealtimeHub.InGame`) el servidor
+responde con [gm.html](../src/Meru/wwwroot/portal/gm.html), que usa `/api/gm`. Lo que cambia el GM, también desde el PC, llega al juego
+abierto dentro de su siguiente respuesta ([LiveChanges.cs](../src/Meru/Services/Game/LiveChanges.cs)).
+
+El servidor se actualiza desde esa página con [PhoneUpdater.cs](../src/Meru/Services/PhoneUpdater.cs): descarga `meru-android-arm64.zip` de la última
+versión, lo comprueba y termina con el código 42; `Server.java` lo instala y reabre la app. Si el servidor nuevo no arranca, vuelve al del
+APK. Sube `SHELL` en `Server.java` cuando un servidor nuevo necesite cambios en `android/`: esas versiones piden un APK nuevo.
+
+Compilarlo a mano requiere el SDK de Android con el NDK y un JDK. Para probar el parcheador sin GM Tools:
+
+```powershell
+cargo run --release --example patch -- oficial.apk meru-android-arm64.zip escenas Meru.apk clave
+```
+
+## Cuentas nuevas
+
+[NewPlayerBuilder.cs](../src/Meru/Services/Game/NewPlayerBuilder.cs) crea al jugador con lo inicial del juego, igual en PC y Android. Solo se añaden solos la lista
+de deseos y los pases, que en el oficial se pagan con dinero real. **Dar todo** (GM Tools) entrega el resto.
+
+Los textos que escribe `src-tauri` están en español; su inglés está en [messages.ts](../gm-tools/src/messages.ts).
 
 ## Ejecutar el servidor sin GM Tools (desarrollo)
 

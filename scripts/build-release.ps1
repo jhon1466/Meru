@@ -1,5 +1,5 @@
 <#
-Builds everything a player needs into release\: the server with the game plugin, Meru GM Tools and manifest.json.
+Builds everything a player needs into release\: the server with the game plugin, the Android package, Meru GM Tools and manifest.json.
 GitHub Actions (.github/workflows/release.yml) runs this same script. On this PC, the GM Tools of the release folder install the
 server from that folder, without internet.
 #>
@@ -30,6 +30,8 @@ $zip = "$out\meru-server-win-x64.zip"
 if (Test-Path $zip) { Remove-Item $zip }
 [IO.Compression.ZipFile]::CreateFromDirectory("$work\server", $zip, 'Optimal', $false)
 
+& "$PSScriptRoot\build-android.ps1" -Version $Version -Out "$out\meru-android-arm64.zip"
+
 Push-Location "$root\gm-tools"
 try {
     $env:MERU_BUILD_VERSION = $Version
@@ -47,7 +49,7 @@ Copy-Item "$root\gm-tools\src-tauri\target\release\meru-gm-tools.exe" "$out\Meru
 Remove-Item -Recurse -Force $work
 
 $assets = [ordered]@{}
-foreach ($name in 'meru-server-win-x64.zip', 'Meru-GM-Tools.exe') {
+foreach ($name in 'meru-server-win-x64.zip', 'meru-android-arm64.zip', 'Meru-GM-Tools.exe') {
     $file = Get-Item "$out\$name"
     $assets[$name] = [ordered]@{ sha256 = (Get-FileHash $file.FullName -Algorithm SHA256).Hash.ToLower(); size = $file.Length }
 }

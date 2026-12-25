@@ -64,6 +64,7 @@ public sealed class WorldAndDataController(
 
         // GetApiDataUser expects Result<IDataObject[]>, built from the player's data objects in the database
         await playerData.EnsureSeededAsync(session.Account.Id, ct);
+        Meru.Services.Game.LiveChanges.Loaded(session.Account.Id);
         return File(await playerData.BuildUserDataResponseAsync(session.Account.Id, ct), VndMsgPackResult.ContentType);
     }
 }

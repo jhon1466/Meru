@@ -18,6 +18,12 @@ public sealed class HubResult
 public sealed class RealtimeHub(ILogger<RealtimeHub> logger) : Hub
 {
     private static readonly HubResult Ok = new();
+    private static int _connected;
+    /// <summary>A game is past its title screen: it keeps this connection open until it logs out or closes.</summary>
+    public static bool InGame => Volatile.Read(ref _connected) > 0;
+
+    public override Task OnConnectedAsync() { Interlocked.Increment(ref _connected); return base.OnConnectedAsync(); }
+    public override Task OnDisconnectedAsync(Exception? exception) { Interlocked.Decrement(ref _connected); return base.OnDisconnectedAsync(exception); }
 
     private HubResult Log(string name)
     {

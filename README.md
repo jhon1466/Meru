@@ -67,9 +67,16 @@ Para volver al servidor oficial, detén el servidor y abre el juego de la forma 
 | **Entregar** | Personajes, objetos, recuerdos, gemas y dinero |
 | **Códigos** | Crear códigos de regalo para canjear en el juego |
 | **Escenas** | Desbloquear episodios, ver cuáles no tienen archivo y buscar escenas nuevas |
+| **Android** | Crear el APK para el teléfono e instalarlo por USB |
 | **Registro** | Actividad y errores del servidor |
 
 Disponible en **español e inglés**.
+
+### Android
+
+En **Android → Crear APK**, GM Tools descarga el APK oficial y le añade el servidor y las escenas de tu PC. Después lo instala por USB, o copias el archivo al teléfono. El juego funciona sin el PC, con sus propias cuentas, y puede convivir con el oficial. Dentro del juego, el botón flotante de EROLABS abre un GM Tools para el teléfono: cuenta, personajes, entregas, escenas, contraseña, cambiar o eliminar la cuenta e idioma. Desde ahí también se actualiza el servidor del teléfono; una versión nueva del juego sí necesita otro APK. Requiere Android 8 o posterior, ARM de 64 bits e internet para imágenes y voces.
+
+> Desinstalar la app borra la partida del teléfono. Las versiones nuevas se instalan encima y la conservan.
 
 ### Actualizaciones
 
@@ -91,6 +98,7 @@ Disponible en **español e inglés**.
 - [x] Misiones, pases, bonos de inicio, voluntariado y reinicio diario
 - [x] Amigos, círculos, rankings y códigos de regalo
 - [x] Los episodios sin archivo aparecen bloqueados en vez de fallar
+- [x] Jugar en Android sin el PC
 
 ### Pendiente
 - [ ] Total War, Zartum War, MG Battle, Grand Prix y Ejercicios Conjuntos
@@ -126,6 +134,7 @@ dotnet run --project src/Meru
 | `src/Meru` | Servidor ASP.NET Core y API GM (`/api/gm/*`, solo desde este PC) |
 | `src/Meru.ClientRedirect` | Plugin de BepInEx que conecta el juego con Meru |
 | `gm-tools` | Meru GM Tools (Tauri 2 + Astro + SolidJS) |
+| `android` | Pantalla de inicio y lanzador del servidor en Android |
 | `data` | Tablas del juego que usa el servidor |
 | `scripts` | Compilación de la versión completa |
 | `.github/workflows` | Compilación y publicación en Releases |
@@ -138,6 +147,7 @@ Los detalles técnicos están en [`docs/DESARROLLO.md`](docs/DESARROLLO.md).
 
 - [GardenSandbox-Scenes](https://github.com/takoyune/GardenSandbox-Scenes), de takoyune: archivo de escenas.
 - [BepInEx](https://github.com/BepInEx/BepInEx): carga del plugin.
+- [OpenSSL](https://www.openssl.org) compilado por [KDAB](https://github.com/KDAB/android_openssl) y [SQLite](https://sqlite.org): servidor en Android.
 
 ---
 

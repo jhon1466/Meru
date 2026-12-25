@@ -33,6 +33,9 @@ public sealed class VndMsgPackResult(
     {
         var response = context.HttpContext.Response;
         response.StatusCode = statusCode;
+        // first what the GM Tools changed, then what this action did
+        var live = errors is { Length: > 0 } ? null : await Services.Game.LiveChanges.TakeAsync(context.HttpContext);
+        if (live is not null) present = [.. live, .. present ?? []];
         response.ContentType = ContentType;
 
         var buffer = new ArrayBufferWriter<byte>();

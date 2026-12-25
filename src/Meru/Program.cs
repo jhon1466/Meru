@@ -45,6 +45,8 @@ builder.Services.AddSingleton<EpisodeAvailability>();
 builder.Services.AddSingleton<MasterDataPatcher>();
 builder.Services.AddSingleton<SceneUpdater>();
 builder.Services.AddSingleton<OfficialEnvironment>();
+builder.Services.AddSingleton<PhoneUpdater>();
+builder.Services.AddHostedService(s => s.GetRequiredService<PhoneUpdater>());
 if (!captureMode) builder.Services.AddHostedService(s => s.GetRequiredService<SceneUpdater>());
 builder.Services.AddScoped<PlayerDataService>();
 builder.Services.AddSingleton<Meru.Services.Game.GameData>();
@@ -242,8 +244,16 @@ app.MapPost("/meru/capture", async (CaptureExchangeDto dto, CaptureService captu
     return Results.Ok(new { saved = true });
 });
 
+// The Android game opens the login page in the browser, at an address of the official portal
+// and EROLABS' floating button opens that same address during the game: there it is the GM Tools of the phone.
+if (paths.Phone) app.MapFallback("/{**page}", (HttpContext ctx, IWebHostEnvironment env) =>
+{
+    ctx.Response.Headers.CacheControl = "no-store";
+    return Results.File(Path.Combine(env.WebRootPath, "portal", Meru.Hubs.RealtimeHub.InGame ? "gm.html" : "phone.html"), "text/html; charset=utf-8");
+});
+
 // Redirect root to the login portal for easy browser testing
-app.MapGet("/", () => Results.Redirect("/portal/"));
+if (!paths.Phone) app.MapGet("/", () => Results.Redirect("/portal/"));
 
 // Any /api route the server does not implement yet: written to missing-routes.log (method, path, body) and
 // answered with a plain "true" result so the client does not crash on an empty body.

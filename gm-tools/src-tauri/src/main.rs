@@ -8,7 +8,7 @@ mod manager;
 
 /// Calls the GM API of the local server started by this app. The token never reaches the interface.
 #[tauri::command]
-async fn gm_request(m: State<'_, manager::Manager>, method: String, path: String, body: Option<Value>) -> Result<Value, String> {
+async fn gm_request(m: State<'_, manager::Manager>, method: String, path: String, body: Option<Value>, language: String) -> Result<Value, String> {
     let token = m.token().ok_or("Primero inicia el servidor en modo normal.")?;
     let method = match method.as_str() {
         "GET" => Method::GET,
@@ -21,6 +21,7 @@ async fn gm_request(m: State<'_, manager::Manager>, method: String, path: String
     let mut request = manager::http()
         .request(method, format!("{}/api/gm/{path}", manager::server_url()))
         .header("X-GM-Token", token)
+        .header("X-Meru-Lang", if language == "en" { "en" } else { "es" })
         .timeout(std::time::Duration::from_secs(60));
     if let Some(payload) = body {
         request = request.json(&payload);
@@ -106,6 +107,10 @@ fn main() {
             manager::manager_import,
             manager::manager_log_tail,
             manager::manager_open_folder,
+            manager::android::android_status,
+            manager::android::android_build,
+            manager::android::android_install,
+            manager::android::android_reveal,
         ])
         .build(tauri::generate_context!())
         .expect("no se pudo iniciar Meru GM Tools")

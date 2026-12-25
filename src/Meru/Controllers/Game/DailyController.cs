@@ -135,7 +135,7 @@ public sealed class DailyController(IServiceProvider services) : GameControllerB
                 things.AddRange(GrantLoginPackage(s, GameData.L(ex["LoginBonusThingPackageMasterId"])));
 
             s.Set(o, "LoginCount", count);
-            s.Set(o, "Day", monthly ? day.Day : count);
+            s.Set(o, "Day", day.Day); // official: the day of the month in every bonus
             if (monthly)
             {
                 // CollectableDays = earlier days of the month not received (official: day 6, received 2 → [1,2,3,5]).

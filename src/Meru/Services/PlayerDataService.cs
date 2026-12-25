@@ -29,15 +29,8 @@ public sealed class PlayerDataService(
         var probe = await Game.PlayerState.LoadAsync(db, gameData, accountId, ct);
         if (probe.GetFlag("new-player-v3") is not null && await db.PlayerDataObjects.AnyAsync(x => x.AccountId == accountId, ct))
         {
-            if (probe.GetFlag("grant-all-v3") is null)
-            {
-                newPlayer.GrantEverything(probe);
-                await probe.SaveAsync(ct);
-                probe.SetFlag("grant-all-v3", DateTimeOffset.UtcNow.ToString("O"));
-                db.ChangeTracker.Clear();
-                logger.LogInformation("Account {AccountId}: everything granted.", accountId);
-            }
-            else if (probe.GetFlag("grant-activities-v1") is null)
+            // Everything else is earned, or given with "Dar todo" in GM Tools
+            if (probe.GetFlag("grant-activities-v1") is null)
             {
                 newPlayer.GrantActivities(probe);
                 await probe.SaveAsync(ct);

@@ -9,7 +9,7 @@ namespace Meru.Controllers;
 /// so players have persistent accounts (username + password) with zero dependency on Erolabs.
 /// </summary>
 [ApiController]
-public sealed class ErolabsSdkController(AuthService authService, ILogger<ErolabsSdkController> logger) : ControllerBase
+public sealed class ErolabsSdkController(AuthService authService, MeruPaths paths, ILogger<ErolabsSdkController> logger) : ControllerBase
 {
     private string BaseUrl => $"{Request.Scheme}://{Request.Host}";
 
@@ -188,6 +188,27 @@ public sealed class ErolabsSdkController(AuthService authService, ILogger<Erolab
 
         return Ok(BuildPortalResponse(account, session));
     }
+
+    /// <summary>
+    /// The first Android versions had one account, "meru", with a password nobody knows (phone-account). It can still be opened from the
+    /// login page until GM Tools gives it another password.
+    /// </summary>
+    [HttpGet("/portal/api/phone")]
+    public async Task<IActionResult> SavedPhoneAccount(CancellationToken ct) =>
+        paths.Phone ? Ok(new { username = System.IO.File.Exists(paths.PhoneAccount) && await authService.ExistsAsync(MeruPaths.PhoneUser, ct) ? MeruPaths.PhoneUser : null }) : NotFound();
+
+    [HttpPost("/portal/api/phone")]
+    public async Task<ActionResult<PortalAuthResponse>> PortalPhone([FromBody] PhoneRequest request, CancellationToken ct)
+    {
+        if (!paths.Phone || !System.IO.File.Exists(paths.PhoneAccount)) return NotFound();
+        var password = await System.IO.File.ReadAllTextAsync(paths.PhoneAccount, ct);
+        var (success, error, account, session) = await authService.LoginAsync(MeruPaths.PhoneUser, password, request.DeviceId, ct);
+        if (!success || account is null || session is null)
+            return Unauthorized(new PortalAuthResponse { Success = false, Error = error });
+        return Ok(BuildPortalResponse(account, session));
+    }
+
+    public sealed record PhoneRequest(string DeviceId);
 
     private static PortalAuthResponse BuildPortalResponse(
         Data.Entities.Account account,

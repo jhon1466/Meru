@@ -1,15 +1,16 @@
 import { For, Match, Show, Switch, createEffect, createMemo, createSignal, on, onCleanup, onMount } from 'solid-js';
 import { invoke } from '@tauri-apps/api/core';
 import { listen } from '@tauri-apps/api/event';
-import { Check, Clapperboard, Download, Gamepad2, Gift, LoaderCircle, Play, ScrollText, Server, Square, Ticket, Users, X } from 'lucide-solid';
-import { duration, gm, language, run, setLanguage, toast, tr, type AccountRow, type Catalog, type ServerStatus, type Status } from '../lib';
+import { Check, Clapperboard, Download, Gamepad2, Gift, LoaderCircle, Play, ScrollText, Server, Smartphone, Square, Ticket, Users, X } from 'lucide-solid';
+import { duration, gm, language, run, said, setLanguage, toast, tr, type AccountRow, type Catalog, type ServerStatus, type Status } from '../lib';
 import ServerPanel from './ServerPanel';
 import Accounts from './Accounts';
 import { CodesPanel, GivePanel } from './Give';
 import { LogPanel, ScenesPanel } from './Scenes';
+import { AndroidPanel } from './Android';
 
 export type Progress = { stage: string; pct: number; message: string };
-export type Tab = 'server' | 'accounts' | 'give' | 'codes' | 'scenes' | 'log';
+export type Tab = 'server' | 'accounts' | 'give' | 'codes' | 'scenes' | 'android' | 'log';
 
 export default function GMApp() {
   const [tab, setTab] = createSignal<Tab>('server');
@@ -21,7 +22,7 @@ export default function GMApp() {
   const [server, setServer] = createSignal<ServerStatus>();
   const tabs = (): [Tab, string, typeof Server][] => [
     ['server', tr('Servidor', 'Server'), Server], ['accounts', tr('Cuentas', 'Accounts'), Users], ['give', tr('Entregar', 'Give'), Gift],
-    ['codes', tr('Códigos', 'Codes'), Ticket], ['scenes', tr('Escenas', 'Scenes'), Clapperboard], ['log', tr('Registro', 'Log'), ScrollText],
+    ['codes', tr('Códigos', 'Codes'), Ticket], ['scenes', tr('Escenas', 'Scenes'), Clapperboard], ['android', 'Android', Smartphone], ['log', tr('Registro', 'Log'), ScrollText],
   ];
   // memos: status is replaced on every poll, the effects below must only run when these values change
   const ready = createMemo(() => Boolean(status()?.running && !status()?.capture && !status()?.busy));
@@ -76,11 +77,12 @@ export default function GMApp() {
             <select class="lang" aria-label={tr('Idioma', 'Language')} value={language()} onChange={(e) => setLanguage(e.currentTarget.value as 'es' | 'en')}><option value="es">ES</option><option value="en">EN</option></select>
           </div>
         </header>
-        <Show when={working()}>{(p) => <div class="task" role="status"><LoaderCircle size={16} class="spin"/> {p().message}<i style={{ width: `${Math.min(100, p().pct)}%` }}/></div>}</Show>
-        <Show when={failed()}>{(p) => <div class="task bad" role="alert">{p().message}<button class="plain" aria-label={tr('Cerrar', 'Close')} onClick={() => setProgress(undefined)}><X size={16}/></button></div>}</Show>
+        <Show when={working()}>{(p) => <div class="task" role="status"><LoaderCircle size={16} class="spin"/> {said(p().message)}<i style={{ width: `${Math.min(100, p().pct)}%` }}/></div>}</Show>
+        <Show when={failed()}>{(p) => <div class="task bad" role="alert">{said(p().message)}<button class="plain" aria-label={tr('Cerrar', 'Close')} onClick={() => setProgress(undefined)}><X size={16}/></button></div>}</Show>
         <main>
           <Switch>
             <Match when={tab() === 'server'}><ServerPanel status={status()} server={server()} act={act} go={setTab}/></Match>
+            <Match when={tab() === 'android'}><AndroidPanel status={status()} act={act}/></Match>
             <Match when={tab() === 'log'}><LogPanel status={status()} server={server()} last={progress()?.message}/></Match>
             <Match when={!ready() || !catalog()}><p class="empty">{status()?.capture ? tr('En modo captura el juego usa el servidor oficial y esta sección no tiene datos. Detén la captura e inicia el servidor.', 'In capture mode the game uses the official server and this section has no data. Stop the capture and start the server.') : tr('Los datos están en el servidor, que está apagado.', 'The data is in the server, which is stopped.')}</p></Match>
             <Match when={tab() === 'accounts'}><Accounts accounts={accounts()} catalog={catalog()!} selected={selected()} select={setSelected} reload={async () => { await run(loadAccounts); }}/></Match>

@@ -65,7 +65,7 @@ export function GivePanel(props: { catalog: Catalog; accounts: AccountRow[]; sel
       <h2>{tr('Entregar a una cuenta', 'Give to an account')}</h2>
       <label class="field wide">{tr('Cuenta', 'Account')}<select value={props.selected ?? ''} onChange={(e) => props.select(Number(e.currentTarget.value) || undefined)}><option value="">{tr('Elige una cuenta', 'Choose an account')}</option><For each={props.accounts}>{(a) => <option value={a.id} selected={a.id === props.selected}>{a.username}{a.online ? ` (${tr('jugando', 'playing')})` : ''}</option>}</For></select></label>
       <ThingForm catalog={props.catalog} button={tr('Entregar', 'Give')} icon="gift" submit={give} owned={owned}/>
-      <Show when={account()?.online}><p class="note">{tr('La cuenta está jugando. Lo entregado aparece al volver a iniciar sesión.', 'The account is playing. What you give appears on the next login.')}</p></Show>
+      <Show when={account()?.online}><p class="note">{tr('La cuenta está jugando. Lo entregado aparece al abrir otro menú del juego.', 'The account is playing. What you give appears when you open another menu of the game.')}</p></Show>
       <Show when={done().length}><table><thead><tr><th>{tr('Hora', 'Time')}</th><th>{tr('Cuenta', 'Account')}</th><th>{tr('Entregado', 'Given')}</th><th>{tr('Cantidad', 'Quantity')}</th></tr></thead><tbody><For each={done()}>{(r) => <tr><For each={r}>{(x) => <td>{x}</td>}</For></tr>}</For></tbody></table></Show>
     </>
   );

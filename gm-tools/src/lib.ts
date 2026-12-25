@@ -1,5 +1,6 @@
 import { createSignal } from 'solid-js';
 import { invoke } from '@tauri-apps/api/core';
+import { toEnglish } from './messages';
 
 export type Entry = { id: number; name: string; group: string; rarity: number };
 export type Catalog = { characters: Entry[]; items: Entry[]; memories: Entry[]; limits: { rarity: number; maxLevel: number }[]; maxAffection: number; maxRank: number; maxVip: number };
@@ -23,6 +24,8 @@ const saved = localStorage.getItem('meru.language');
 export const [language, setLanguageSignal] = createSignal<'es' | 'en'>(saved === 'en' ? 'en' : 'es');
 export const setLanguage = (l: 'es' | 'en') => { localStorage.setItem('meru.language', l); document.documentElement.lang = l; setLanguageSignal(l); };
 export const tr = (es: string, en: string) => (language() === 'es' ? es : en);
+/** A message from src-tauri, in the language chosen. */
+export const said = (text: string) => (language() === 'es' ? text : toEnglish(text));
 export const num = (n: number) => n.toLocaleString(language() === 'es' ? 'es-CO' : 'en-US');
 
 const locale = () => (language() === 'es' ? 'es-CO' : 'en-US');
@@ -31,13 +34,13 @@ export const when = (v: number | string, time = true) => new Date(typeof v === '
 export const size = (b: number) => (b >= 1048576 ? `${(b / 1048576).toFixed(1)} MB` : `${Math.round(b / 1024)} KB`);
 export const duration = (s: number) => { const m = Math.floor(s / 60); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; };
 
-export const gm = <T,>(method: 'GET' | 'POST', path: string, body?: unknown) => invoke<T>('gm_request', { method, path, body: body ?? null });
+export const gm = <T,>(method: 'GET' | 'POST', path: string, body?: unknown) => invoke<T>('gm_request', { method, path, body: body ?? null, language: language() });
 
 export const [toast, setToast] = createSignal<{ text: string; error: boolean }>();
 let timer: number | undefined;
 export function notify(text: string, error = false) {
   if (timer) window.clearTimeout(timer);
-  setToast({ text, error });
+  setToast({ text: said(text), error });
   timer = window.setTimeout(() => setToast(undefined), error ? 9000 : 4000);
 }
 /** Runs an action and shows its message or its error. */

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meru GM Tools</title>
+<style>
+  :root { --hair: #f8cfdc; --shade: #f5f2f8; --line: #e0d9e8; --edge: #b7abc6; --ink: #2a1f3d; --soft: #5d5370; --bow: #b01a41; --dark: #8c1031; --teal: #0b7a73; }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: flex; overflow: hidden; font: 15px/1.4 system-ui, sans-serif; color: var(--ink); background: #fff; }
+  aside { width: 176px; flex: none; display: flex; flex-direction: column; padding: 10px 0 10px 10px; overflow-y: auto; background: var(--hair); border-right: 6px solid var(--bow); }
+  aside b { padding: 4px 8px 10px; }
+  nav { display: grid; gap: 2px; margin-bottom: auto; }
+  nav button { min-height: 40px; justify-content: flex-start; border: 0; border-radius: 8px 0 0 8px; background: none; }
+  nav button[aria-current] { color: var(--bow); background: #fff; }
+  .out small { color: var(--ink); }
+  .out { display: grid; gap: 8px; padding: 10px 10px 0 0; }
+  main { flex: 1; min-width: 0; overflow-y: auto; padding: 14px 18px 40px; }
+  h2 { margin: 0 0 8px; font-size: 19px; }
+  h2:not(:first-child) { margin-top: 24px; }
+  p { margin: 0 0 12px; max-width: 70ch; color: var(--soft); }
+  small { display: block; color: var(--soft); font-size: 13px; }
+  button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; border: 1px solid var(--edge); border-radius: 8px; padding: 0 14px; font: inherit; font-weight: 600; color: var(--ink); background: #fff; }
+  button:disabled { opacity: .5; }
+  .primary { border-color: var(--bow); color: #fff; background: var(--bow); }
+  .danger { border-color: var(--bow); color: var(--bow); }
+  .row, form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; margin-bottom: 12px; }
+  label { display: grid; flex: 1 1 130px; max-width: 230px; gap: 3px; color: var(--soft); font-size: 13px; }
+  label.wide { flex-basis: 100%; max-width: 480px; }
+  input { width: 100%; min-height: 44px; border: 1px solid var(--edge); border-radius: 8px; padding: 0 11px; font: inherit; font-size: 16px; color: var(--ink); background: #fff; }
+  input:disabled { background: var(--shade); }
+  button:focus-visible, input:focus-visible { outline: 2px solid var(--teal); outline-offset: 1px; }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .seg button[aria-pressed=true] { border-color: var(--bow); color: var(--bow); background: #fdecf1; }
+  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  li { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  .line { display: flex; align-items: center; gap: 12px; }
+  .line > div { flex: 1; min-width: 0; }
+  .line > span { flex: none; color: var(--soft); text-align: right; }
+  li form { margin: 10px 0 4px; }
+  .note { border-radius: 8px; padding: 9px 12px; color: var(--ink); background: var(--shade); }
+  .seg button[aria-pressed=true]:disabled { opacity: 1; }
+  progress { width: 100%; max-width: 480px; height: 10px; accent-color: var(--teal); }
+  dialog { max-width: 440px; border: 0; border-radius: 12px; padding: 20px; color: var(--ink); }
+  dialog::backdrop { background: #2a1f3d99; }
+  dialog .row { margin: 0; justify-content: flex-end; }
+  .new::after { content: ""; width: 9px; height: 9px; margin-left: 8px; border-radius: 50%; background: var(--bow); }
+  #toast { position: fixed; right: 16px; bottom: 14px; max-width: 60vw; border-radius: 8px; padding: 11px 16px; color: #fff; background: var(--teal); }
+  #toast.bad { background: var(--dark); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<aside>
+  <b>Meru GM Tools</b>
+  <nav id="nav"></nav>
+  <div class="out"><small id="changed" hidden></small><button id="close"></button></div>
+</aside>
+<main id="main"></main>
+<div id="toast" role="status" hidden></div>
+<script>
+// remembered in this phone; the first time, the one of the system
+const store = { get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* not kept */ } } };
+const es = (store.get("meru.language") ?? (navigator.language.startsWith("es") ? "es" : "en")) === "es", tr = (a, b) => es ? a : b;
+document.documentElement.lang = es ? "es" : "en";
+const num = n => Number(n).toLocaleString(es ? "es-CO" : "en-US");
+const plain = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const $ = id => document.getElementById(id), main = $("main");
+/** Creates an element. Text always goes in as text, never as HTML. */
+function h(tag, props = {}, ...children) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k in e ? e[k] = v : v != null && e.setAttribute(k, v);
+  e.append(...children.flat().filter(c => c != null && c !== false));
+  return e;
+}
+let timer;
+function toast(text, bad) { const t = $("toast"); t.textContent = text; t.className = bad ? "bad" : ""; t.hidden = false; clearTimeout(timer); timer = setTimeout(() => t.hidden = true, bad ? 7000 : 3500); }
+async function gm(path, body) {
+  const res = await fetch("/api/gm/" + path, { method: body === undefined ? "GET" : "POST", headers: { "X-Meru-Phone": "1", "X-Meru-Lang": es ? "es" : "en", "Content-Type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || tr("El servidor respondió ", "The server answered ") + res.status);
+  return data;
+}
+// The bridge of the SDK's web view, the same one phone.html uses
+const send = path => (window.vuplex ?? window.ErolabsWebView)?.postMessage("erolabs635379c8://" + path);
+addEventListener("load", () => { let n = 0; const t = setInterval(() => { if (window.vuplex?.postMessage || window.ErolabsWebView) { (window.vuplex?.postMessage ? window.vuplex : window.ErolabsWebView).postMessage("init"); clearInterval(t); } else if (++n > 30) clearInterval(t); }, 100); });
+
+let id, playing, accounts, me, catalog, phone, tab = "account", query = "", kind = "item", picked, view = "ready", kindOfEpisode = "all", busy = false;
+const load = async () => { me = await gm("accounts/" + id); };
+/** Runs a change, says how it went and shows the new data. */
+async function act(path, body = {}, target = `accounts/${id}/`) {
+  if (busy) return false;
+  busy = true; main.querySelectorAll("button").forEach(b => b.disabled = true);
+  let ok = false;
+  try { const r = await gm(target + path, body); toast(r.message ?? tr("Guardado.", "Saved.")); ok = true; if (target) { $("changed").hidden = false; await load(); } }
+  catch (e) { toast(e.message, true); }
+  busy = false; await show(); return ok;
+}
+const field = (label, props) => h("label", {}, label, h("input", { autocomplete: "off", ...props }));
+const number = (label, name, value, min, max, more) => field(label, { name, value, type: "number", inputMode: "numeric", min, max, required: true, ...more });
+const values = form => Object.fromEntries([...new FormData(form)]);
+const submit = (props, handler, ...children) => h("form", { ...props, onsubmit: e => { e.preventDefault(); handler(values(e.target)); } }, ...children);
+const seg = (list, current, choose) => h("div", { className: "seg" }, list.map(([k, text]) => h("button", { type: "button", "aria-pressed": String(k === current), onclick: () => choose(k) }, text)));
+/** A search box over a list. Typing only redraws the list, so the keyboard stays open. */
+function searchable(placeholder, draw) {
+  const list = h("ul"), fill = () => { const words = plain(query).split(/\s+/).filter(Boolean); list.replaceChildren(...draw(text => words.every(w => plain(text).includes(w)))); if (!list.children.length) list.append(h("li", {}, tr("Sin resultados.", "No results."))); };
+  const box = h("label", { className: "wide" }, placeholder, h("input", { type: "search", value: query, autocomplete: "off", oninput: e => { query = e.target.value; fill(); } }));
+  fill(); return [h("div", { className: "row" }, box), list];
+}
+
+const pages = {
+  account: [tr("Cuenta", "Account"), () => [
+    accounts.length > 1 && seg(accounts.map(a => [a.id, a.id === playing ? `${a.username} (${tr("jugando", "playing")})` : a.username]), id, async k => { id = k; try { await load(); } catch (e) { toast(e.message, true); } show(); }),
+    ...(me.started ? [h("h2", {}, me.name || me.username),
+    h("p", {}, `${tr("Poder total", "Total power")} ${num(me.power)}. ${num(me.characters.length)} ${tr("personajes", "characters")}, ${num(me.memories)} ${tr("recuerdos", "memories")}. ${tr("Episodios leídos", "Episodes read")}: ${num(me.episodesRead)}.`),
+    submit({}, v => act("profile", { name: v.name, rank: +v.rank, vip: +v.vip, money: +v.money, gems: +v.gems }),
+      field(tr("Nombre en el juego", "In-game name"), { name: "name", value: me.name, required: true }), number(`${tr("Rango", "Rank")} (1–${catalog.maxRank})`, "rank", me.rank, 1, catalog.maxRank), number(`VIP (0–${catalog.maxVip})`, "vip", me.vip, 0, catalog.maxVip),
+      number(tr("Dinero", "Money"), "money", me.money, 0), number(tr("Gemas", "Gems"), "gems", me.gems, 0), h("button", { className: "primary" }, tr("Guardar", "Save"))),
+    h("h2", {}, tr("Todo a la vez", "All at once")),
+    h("ul", {}, [
+      [tr("Dar todo", "Give everything"), tr("Personajes, objetos, recuerdos, fondos, música, gemas y dinero", "Characters, items, memories, backgrounds, music, gems and money"), "give-all"],
+      [tr("Subir personajes al máximo", "Max all characters"), tr("Rareza, nivel y afecto de todos", "Rarity, level and affection of all"), "characters/max"],
+      [tr("Reiniciar límites del día", "Reset daily limits"), tr("Misiones diarias, compras e intentos", "Daily missions, purchases and tries"), "reset-day"],
+    ].map(([name, what, path]) => h("li", { className: "line" }, h("div", {}, h("b", {}, name), h("small", {}, what)), h("button", { onclick: () => act(path) }, tr("Aplicar", "Apply")))))] : [h("h2", {}, me.username), h("p", {}, tr("Todavía no ha entrado al juego.", "Has not entered the game yet."))]),
+    h("h2", {}, tr("Acceso", "Access")),
+    submit({}, v => act("password", { password: v.password }), h("p", { style: "flex-basis:100%;margin:0" }, `${tr("Usuario", "User name")}: ${me.username}`), field(tr("Contraseña nueva (mínimo 6)", "New password (at least 6)"), { name: "password", type: "password", minLength: 6, maxLength: 128, required: true, autocomplete: "new-password" }), h("button", {}, tr("Cambiar contraseña", "Change password"))),
+    h("div", { className: "row" }, id === playing && h("button", { onclick: logout }, tr("Cambiar de cuenta", "Switch account")), h("button", { className: "danger", onclick: remove }, tr("Eliminar cuenta", "Delete account")))]],
+
+  characters: [tr("Personajes", "Characters"), () => {
+    const info = new Map(catalog.characters.map(c => [c.id, c])), all = [...me.characters].sort((a, b) => b.power - a.power);
+    return [h("h2", {}, tr("Personajes", "Characters")), ...searchable(tr("Buscar por nombre", "Search by name"), match => all.filter(c => match(`${info.get(c.masterId)?.name} ${info.get(c.masterId)?.group}`)).map(c => {
+      const e = info.get(c.masterId), li = h("li"), top = h("div", { className: "line" }, h("div", {}, h("b", {}, e?.name ?? c.masterId), h("small", {}, e?.group ?? "")),
+        h("span", {}, `${tr("Nivel", "Level")} ${c.level}, ${tr("rareza", "rarity")} ${c.rarity}, ${tr("afecto", "affection")} ${c.affection}`), h("button", { onclick: () => { if (li.children[1]) return li.children[1].remove(); li.append(edit()); } }, tr("Editar", "Edit")));
+      const edit = () => {
+        const limit = r => catalog.limits.find(l => l.rarity === +r)?.maxLevel ?? 200;
+        const level = number(`${tr("Nivel", "Level")} (1–${limit(c.rarity)})`, "level", c.level, 1, limit(c.rarity), { disabled: c.linked });
+        const rarity = number(`${tr("Rareza", "Rarity")} (1–${c.maxRarity})`, "rarity", c.rarity, 1, c.maxRarity, { oninput: x => { const m = limit(x.target.value); level.lastChild.max = m; level.firstChild.textContent = `${tr("Nivel", "Level")} (1–${m})`; } });
+        return submit({}, v => act("characters/" + c.id, { level: c.linked ? null : +v.level, rarity: +v.rarity, affection: +v.affection }), rarity, level,
+          number(`${tr("Afecto", "Affection")} (1–${catalog.maxAffection})`, "affection", c.affection, 1, catalog.maxAffection), h("button", { className: "primary" }, tr("Guardar", "Save")), c.linked && h("small", {}, tr("Está en Level Link: el enlace fija su nivel.", "In Level Link: the link sets its level.")));
+      };
+      li.append(top); return li;
+    }))]; }],
+
+  give: [tr("Entregar", "Give"), () => {
+    const kinds = [["item", tr("Objeto", "Item")], ["character", tr("Personaje", "Character")], ["memory", tr("Recuerdo", "Memory")], ["gems", tr("Gemas", "Gems")], ["money", tr("Dinero", "Money")]];
+    const list = { item: catalog.items, character: catalog.characters, memory: catalog.memories }[kind];
+    const has = e => kind === "gems" ? num(me.gems) : kind === "money" ? num(me.money) : kind === "item" ? num(me.items.find(i => i.id === e.id)?.stock ?? 0) : null;
+    const owned = e => kind === "character" ? (me.characters.some(c => c.masterId === e.id) ? tr("Ya lo tienes", "Owned") : tr("No lo tienes", "Not owned")) : has(e) != null ? `${tr("Tienes", "You have")} ${has(e)}` : "";
+    const form = e => submit({}, async v => { if (await act("give", { kind, id: e?.id ?? 0, quantity: +(v.quantity ?? 1) })) { picked = undefined; show(); } },
+      h("label", { className: "wide" }, h("b", {}, e?.name ?? kinds.find(k => k[0] === kind)[1]), owned(e ?? {})), kind !== "character" && number(tr("Cantidad", "Quantity"), "quantity", list ? 1 : 1000, 1, 99999999), h("button", { className: "primary" }, tr("Entregar", "Give")),
+      list && h("button", { type: "button", onclick: () => { picked = undefined; show(); } }, tr("Elegir otro", "Choose another")));
+    return [h("h2", {}, tr("Entregar", "Give")), seg(kinds, kind, k => { kind = k; picked = undefined; query = ""; show(); }),
+      ...(!list || picked ? [form(picked)] : searchable(tr("Buscar por nombre", "Search by name"), match => list.filter(e => match(`${e.name} ${e.group}`)).slice(0, 80).map(e =>
+        h("li", { className: "line" }, h("div", {}, h("b", {}, e.name), h("small", {}, e.group)), h("span", {}, owned(e)), h("button", { onclick: () => { picked = e; show(); } }, tr("Elegir", "Choose"))))))]; }],
+
+  scenes: [tr("Escenas", "Scenes"), async () => {
+    const [own, missing, status] = await Promise.all([gm(`accounts/${id}/episodes`), gm("episodes"), gm("status")]);
+    const closed = own.filter(e => !e.open).length, list = (view === "ready" ? own : missing).filter(e => kindOfEpisode === "all" || e.memory === (kindOfEpisode === "memory")).sort((a, b) => Number(a.open ?? 0) - Number(b.open ?? 0));
+    return [h("h2", {}, `${num(status.scenesReady)} ${tr("de", "of")} ${num(status.scenes)} ${tr("escenas disponibles", "scenes available")}`),
+      seg([["ready", `${tr("Con archivo", "With file")} ${own.length}`], ["missing", `${tr("Falta el archivo", "File missing")} ${missing.length}`]], view, k => { view = k; show(); }),
+      seg([["all", tr("Todos", "All")], ["character", tr("De personaje", "Character")], ["memory", tr("De recuerdo", "Memory")]], kindOfEpisode, k => { kindOfEpisode = k; show(); }),
+      view === "ready"
+        ? h("div", { className: "row" }, h("p", {}, `${own.length - closed} ${tr("desbloqueados", "unlocked")}, ${closed} ${tr("por desbloquear. Da el personaje o recuerdo si falta y sube el afecto a lo que pide el episodio.", "to unlock. Gives the character or memory if missing and raises affection to what the episode asks.")}`), h("button", { className: "primary", disabled: !closed, onclick: () => act("episodes/unlock", { episode: null }) }, tr("Desbloquear todos", "Unlock all")))
+        : h("div", { className: "row" }, h("p", {}, tr("Bloqueados porque nadie ha compartido su archivo. Se buscan al abrir el juego y cada hora.", "Locked because nobody has shared their file. Looked for when the game opens and every hour.")), h("button", { onclick: () => act("scenes/update", {}, "") }, tr("Buscar escenas nuevas", "Find new scenes"))),
+      ...searchable(tr("Buscar por título", "Search by title"), match => list.filter(e => match(`${e.title} ${e.subtitle} ${e.id}`)).map(e => h("li", { className: "line" }, h("div", {}, h("b", {}, e.subtitle || e.title), h("small", {}, e.title)),
+        view === "ready" && h("span", {}, e.open ? tr("Desbloqueado", "Unlocked") : e.memory ? tr("Falta el recuerdo", "Memory not owned") : `${tr("Afecto", "Affection")} ${e.affection ?? 0} ${tr("de", "of")} ${e.needs}`),
+        view === "ready" && !e.open && h("button", { onclick: () => act("episodes/unlock", { episode: e.id }) }, tr("Desbloquear", "Unlock")))))]; }],
+
+  settings: [tr("Ajustes", "Settings"), () => {
+    const errors = { offline: tr("No se pudo descargar. Revisa la conexión a internet.", "Could not download. Check the internet connection."), damaged: tr("La descarga llegó dañada. Vuelve a intentarlo.", "The download was damaged. Try again."),
+      apk: tr("Esta versión necesita un APK nuevo. Créalo con GM Tools en el PC e instálalo encima.", "This version needs a new APK. Create it with GM Tools on the PC and install it over this one.") };
+    const installing = phone.progress != null;
+    return [h("h2", {}, tr("Versión", "Version")),
+      h("div", { className: "row" }, h("p", { style: "margin:0;align-self:center" }, `${tr("Servidor", "Server")} ${phone.current}. `, installing ? `${tr("Descargando", "Downloading")} ${phone.latest ?? ""}: ${phone.progress} %` : phone.newer ? `${tr("Disponible", "Available")}: ${phone.latest}.` : phone.error ? "" : tr("Es la última.", "Up to date.")),
+        !installing && (phone.newer ? h("button", { className: "primary", onclick: update }, tr("Actualizar", "Update")) : h("button", { onclick: async () => { try { phone = await gm("phone/check", {}); } catch (e) { toast(e.message, true); } show(); } }, tr("Buscar versión nueva", "Check for updates")))),
+      installing && h("progress", { max: 100, value: phone.progress }),
+      phone.error && h("p", { className: "note" }, errors[phone.error]),
+      phone.newer && !installing && h("p", {}, tr("El juego se reinicia solo al terminar. Tu partida se conserva.", "The game restarts by itself when it finishes. Your save is kept.")),
+      h("h2", {}, tr("Idioma", "Language")),
+      seg([["es", "Español"], ["en", "English"]], es ? "es" : "en", k => { store.set("meru.language", k); try { sessionStorage.setItem("tab", "settings"); } catch { /* opens in Account */ } location.reload(); })]; }],
+};
+async function update() {
+  try {
+    await gm("phone/update", {});
+    do { await new Promise(r => setTimeout(r, 700)); phone = await gm("phone"); if (tab === "settings") await show(); } while (phone.progress != null);
+    if (!phone.error) restarting("");
+  } catch { restarting(""); }
+}
+const restarting = text => main.replaceChildren(h("p", { className: "note" }, text + " " + tr("Reiniciando el juego…", "Restarting the game…")));
+/** Asks before something that closes the game or cannot be undone. */
+function ask(title, text, button, run) {
+  const box = h("dialog", {}, h("h2", {}, title), h("p", {}, text),
+    h("div", { className: "row" }, h("button", { onclick: () => box.close() }, tr("Cancelar", "Cancel")), h("button", { className: "primary", onclick: async () => { box.close(); try { await run(); } catch (e) { toast(e.message, true); } } }, button)));
+  box.onclose = () => box.remove(); document.body.append(box); box.showModal();
+}
+const logout = () => ask(tr("¿Cambiar de cuenta?", "Switch account?"), tr("El juego se reinicia y pide usuario y contraseña. La partida se conserva.", "The game restarts and asks for a user name and password. The save is kept.") + (accounts.find(a => a.id === playing).username === "meru" ? " " + tr("Si no le has puesto contraseña a esta cuenta, podrás volver con «Continuar como meru».", "If you have not given this account a password, you can come back with “Continue as meru”.") : ""),
+  tr("Cambiar", "Switch"), async () => { await gm("phone/logout", {}); restarting(tr("Sesión cerrada.", "Signed out.")); });
+const remove = () => ask(tr("¿Eliminar la cuenta?", "Delete the account?"), `${me.username}: ${tr("se borran sus personajes, objetos y todo el avance. No se puede deshacer.", "its characters, items and all progress are deleted. This cannot be undone.")}`, tr("Eliminar", "Delete"), async () => {
+  await gm(`accounts/${id}/delete`, { username: me.username });
+  if (id === playing) { await gm("phone/logout", {}); return restarting(tr("Cuenta eliminada.", "Account deleted.")); }
+  toast(tr("Cuenta eliminada.", "Account deleted.")); accounts = await gm("accounts"); id = playing; await load(); await show();
+});
+
+async function show() {
+  $("nav").replaceChildren(...Object.entries(pages).filter(([k]) => me.started || k === "account" || k === "settings").map(([k, [name]]) => h("button", { className: k === "settings" && phone.newer ? "new" : "", "aria-current": k === tab ? "page" : null, onclick: () => { tab = k; query = ""; picked = undefined; main.scrollTop = 0; show(); } }, name)));
+  const at = tab, scroll = main.scrollTop;
+  try { const content = await pages[tab][1](); if (at === tab) { main.replaceChildren(...content.filter(Boolean)); main.scrollTop = scroll; } } catch (e) { toast(e.message, true); }
+}
+$("close").textContent = tr("Volver al juego", "Back to the game"); $("close").onclick = () => send("close");
+$("changed").textContent = tr("Los cambios se ven al abrir otro menú del juego.", "Changes show when you open another menu of the game.");
+(async () => {
+  try {
+    [catalog, accounts, phone] = await Promise.all([gm("catalog"), gm("accounts"), gm("phone")]);
+    try { tab = sessionStorage.getItem("tab") ?? tab; sessionStorage.removeItem("tab"); } catch { /* opens in Account */ }
+    // the one that entered the game last
+    id = playing = accounts.reduce((a, b) => b.online && (!a.online || Date.parse(b.lastLoginAt) > Date.parse(a.lastLoginAt)) ? b : a).id;
+    await load();
+    if (!me.started) throw new Error(tr("Entra primero al juego.", "Enter the game first."));
+    await show();
+  } catch (e) { main.replaceChildren(h("p", { className: "note" }, e.message)); }
+})();
+</script>
+</body>
+</html>

@@ -41,4 +41,4 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v$env:VERSION" release/manifest.json release/meru-server-win-x64.zip release/Meru-GM-Tools.exe --title "Meru $env:VERSION" --notes "$(git log -1 --pretty=%s)" --latest
+        run: gh release create "v$env:VERSION" release/manifest.json release/meru-server-win-x64.zip release/meru-android-arm64.zip release/Meru-GM-Tools.exe --title "Meru $env:VERSION" --notes "$(git log -1 --pretty=%s)" --latest

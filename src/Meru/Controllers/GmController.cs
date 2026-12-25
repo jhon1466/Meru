@@ -12,7 +12,7 @@ namespace Meru.Controllers;
 
 /// <summary>
 /// Administration API of the Meru GM Tools (see GmAuthMiddleware). It changes the same saved objects as the game, with the same
-/// services, so everything it does is real and stays. The game reads its data when it logs in: changes show after the next login.
+/// services, so everything it does is real and stays. A game that is open gets the changes with its next answer (LiveChanges).
 /// </summary>
 [ApiController]
 [Route("api/gm")]
@@ -32,6 +32,9 @@ public sealed class GmController(
     public sealed record DeleteRequest(string Username);
     public sealed record CodeThing(string Kind, long Id, long Quantity);
     public sealed record CodeRequest(string Code, List<CodeThing> Things, string? EndDate);
+
+    /// <summary>In the language of the GM Tools that asks.</summary>
+    private string T(string es, string en) => Request.Headers["X-Meru-Lang"] == "en" ? en : es;
 
     // ---- Server ----
 
@@ -69,10 +72,10 @@ public sealed class GmController(
     [HttpPost("scenes/update")]
     public async Task<IActionResult> UpdateScenes(CancellationToken ct)
     {
-        if (sceneUpdater.Repository.Length == 0) return BadRequest(new { error = "No hay repositorio de escenas configurado." });
+        if (sceneUpdater.Repository.Length == 0) return BadRequest(new { error = T("No hay repositorio de escenas configurado.", "There is no scene repository configured.") });
         var added = await sceneUpdater.CheckAsync(ct);
-        if (added.Count == 0 && sceneUpdater.Error is { } error) return BadRequest(new { error = $"No se pudo consultar github.com/{sceneUpdater.Repository}: {error}" });
-        return Ok(new { message = added.Count == 0 ? "No hay escenas nuevas." : $"Escenas añadidas: {string.Join(", ", added)}." });
+        if (added.Count == 0 && sceneUpdater.Error is { } error) return BadRequest(new { error = T($"No se pudo consultar github.com/{sceneUpdater.Repository}: {error}", $"Could not reach github.com/{sceneUpdater.Repository}: {error}") });
+        return Ok(new { message = added.Count == 0 ? T("No hay escenas nuevas.", "There are no new scenes.") : T($"Escenas añadidas: {string.Join(", ", added)}.", $"Scenes added: {string.Join(", ", added)}.") });
     }
 
     [HttpGet("episodes")]
@@ -136,7 +139,7 @@ public sealed class GmController(
     public async Task<IActionResult> Account(long id, CancellationToken ct)
     {
         var account = await db.Accounts.AsNoTracking().FirstOrDefaultAsync(a => a.Id == id, ct);
-        if (account is null) return NotFound(new { error = "La cuenta no existe." });
+        if (account is null) return NotFound(new { error = T("La cuenta no existe.", "The account does not exist.") });
         var s = await PlayerState.LoadAsync(db, data, id, ct);
         var user = s.All("User").FirstOrDefault();
         if (user is null) return Ok(new { account.Id, account.Username, online = AuthService.IsOnline(id), started = false });
@@ -165,7 +168,7 @@ public sealed class GmController(
     private async Task<IActionResult> Change(long id, string what, Func<PlayerState, string> action, CancellationToken ct)
     {
         var username = await db.Accounts.Where(a => a.Id == id).Select(a => a.Username).FirstOrDefaultAsync(ct);
-        if (username is null) return NotFound(new { error = "La cuenta no existe." });
+        if (username is null) return NotFound(new { error = T("La cuenta no existe.", "The account does not exist.") });
         var gate = Locks.GetOrAdd(id, _ => new SemaphoreSlim(1, 1));
         await gate.WaitAsync(ct);
         try
@@ -177,6 +180,7 @@ public sealed class GmController(
             s.Set(user, "TotalCombatPower", s.All("Character").Sum(c => s.GetL(c, "CombatPower")));
             levelLink.Refresh(s);
             await s.SaveAsync(ct);
+            LiveChanges.Add(id, s.ChangedIds);
             logger.LogInformation("GM, {Account}: {What}. {Message}", username, what, message);
             return Ok(new { message });
         }
@@ -184,18 +188,18 @@ public sealed class GmController(
         finally { gate.Release(); }
     }
 
-    private static ThingType Kind(string kind) => kind switch
+    private ThingType Kind(string kind) => kind switch
     {
         "character" => ThingType.Character, "item" => ThingType.Item, "memory" => ThingType.Memory, "money" => ThingType.Money, "gems" => ThingType.FreeGem,
-        _ => throw new GameRuleException("Tipo de entrega desconocido.")
+        _ => throw new GameRuleException(T("Tipo de entrega desconocido.", "Unknown kind of delivery."))
     };
 
     private void Check(ThingType type, long id, long quantity)
     {
         var max = type switch { ThingType.Character => 1, ThingType.Memory => 50, _ => MaxQuantity };
-        if (quantity < 1 || quantity > max) throw new GameRuleException($"La cantidad debe estar entre 1 y {max}.");
+        if (quantity < 1 || quantity > max) throw new GameRuleException(T($"La cantidad debe estar entre 1 y {max}.", $"The quantity must be between 1 and {max}."));
         var table = type switch { ThingType.Character => "CharacterMaster", ThingType.Item => "ItemMaster", ThingType.Memory => "MemoryMaster", _ => null };
-        if (table is not null && data.Row(table, id) is null) throw new GameRuleException($"No existe el ID {id}.");
+        if (table is not null && data.Row(table, id) is null) throw new GameRuleException(T($"No existe el ID {id}.", $"ID {id} does not exist."));
     }
 
     private string ThingName(GiveRequest r) => r.Kind switch
@@ -209,9 +213,9 @@ public sealed class GmController(
     {
         var type = Kind(r.Kind);
         Check(type, r.Id, r.Quantity);
-        if (type == ThingType.Character && s.Find("Character", "CharacterMasterId", r.Id) is not null) throw new GameRuleException("La cuenta ya tiene ese personaje.");
+        if (type == ThingType.Character && s.Find("Character", "CharacterMasterId", r.Id) is not null) throw new GameRuleException(T("La cuenta ya tiene ese personaje.", "The account already has that character."));
         rewards.Grant(s, type, r.Id, (int)r.Quantity);
-        return "Entregado.";
+        return T("Entregado.", "Given.");
     }, ct);
 
     [HttpPost("accounts/{id:long}/give-all")]
@@ -219,7 +223,7 @@ public sealed class GmController(
     {
         newPlayer.GrantEverything(s);
         newPlayer.GrantActivities(s);
-        return "Personajes, materiales, recuerdos y desbloqueos entregados.";
+        return T("Personajes, materiales, recuerdos y desbloqueos entregados.", "Characters, materials, memories and unlocks given.");
     }, ct);
 
     [HttpPost("accounts/{id:long}/profile")]
@@ -228,37 +232,37 @@ public sealed class GmController(
         var user = s.All("User").First();
         if (r.Name is not null)
         {
-            if (r.Name.Trim().Length is < 1 or > 20) throw new GameRuleException("El nombre debe tener entre 1 y 20 caracteres.");
+            if (r.Name.Trim().Length is < 1 or > 20) throw new GameRuleException(T("El nombre debe tener entre 1 y 20 caracteres.", "The name must have 1 to 20 characters."));
             s.Set(user, "Name", r.Name.Trim());
         }
         if (r.Comment is not null) s.Set(user, "Comment", r.Comment.Length > 100 ? r.Comment[..100] : r.Comment);
         if (r.Rank is { } rank)
         {
-            Range(rank, 1, MaxRank, "El rango");
+            Range(rank, 1, MaxRank, T("El rango", "The rank"));
             s.Set(user, "PlayerRank", (int)rank); s.Set(user, "RankPoint", 0);
         }
         if (r.Vip is { } vip)
         {
-            Range(vip, 0, MaxVip, "El VIP");
+            Range(vip, 0, MaxVip, T("El VIP", "VIP"));
             foreach (var v in s.All("VipRank").ToList()) { s.Set(v, "Rank", (int)vip); s.Set(v, "Point", 0); }
             s.Set(user, "VipRank", (int)vip);
         }
         var cur = rewards.Currency(s);
-        if (r.Money is { } money) { Range(money, 0, 999_999_999, "El dinero"); s.Set(cur, "Money", money); }
-        if (r.Gems is { } gems) { Range(gems, 0, 999_999_999, "Las gemas"); s.Set(cur, "FreeGem", gems); }
-        return "Perfil guardado.";
+        if (r.Money is { } money) { Range(money, 0, 999_999_999, T("El dinero", "The money")); s.Set(cur, "Money", money); }
+        if (r.Gems is { } gems) { Range(gems, 0, 999_999_999, T("Las gemas", "The gems")); s.Set(cur, "FreeGem", gems); }
+        return T("Perfil guardado.", "Profile saved.");
     }, ct);
 
-    private static void Range(long v, long min, long max, string name)
+    private void Range(long v, long min, long max, string name)
     {
-        if (v < min || v > max) throw new GameRuleException($"{name} debe estar entre {min} y {max}.");
+        if (v < min || v > max) throw new GameRuleException(T($"{name} debe estar entre {min} y {max}.", $"{name} must be between {min} and {max}."));
     }
 
     [HttpPost("accounts/{id:long}/characters/{characterId:long}")]
     public Task<IActionResult> Character(long id, long characterId, CharacterRequest r, CancellationToken ct) => Change(id, $"editar personaje {characterId} (nivel {r.Level}, rareza {r.Rarity}, afecto {r.Affection})", s =>
     {
-        Apply(s, s.Find("Character", "Id", characterId) ?? throw new GameRuleException("Personaje no encontrado."), r);
-        return "Personaje guardado.";
+        Apply(s, s.Find("Character", "Id", characterId) ?? throw new GameRuleException(T("Personaje no encontrado.", "Character not found.")), r);
+        return T("Personaje guardado.", "Character saved.");
     }, ct);
 
     private sealed record Unlockable(long Id, string? Title, string? Subtitle, long? Character, long Affection, long? Memory);
@@ -300,7 +304,7 @@ public sealed class GmController(
     public Task<IActionResult> UnlockEpisodes(long id, UnlockRequest r, CancellationToken ct) => Change(id, r.Episode is null ? "desbloquear episodios" : $"desbloquear episodio {r.Episode}", s =>
     {
         var list = Unlockables().Where(u => r.Episode is null || u.Id == r.Episode).ToList();
-        if (list.Count == 0) throw new GameRuleException("A ese episodio le falta su archivo o no existe.");
+        if (list.Count == 0) throw new GameRuleException(T("A ese episodio le falta su archivo o no existe.", "That episode has no file or does not exist."));
         var closed = list.Where(u => !IsOpen(s, u)).ToList();
         foreach (var u in closed)
         {
@@ -310,10 +314,10 @@ public sealed class GmController(
                 continue;
             }
             if (s.Find("Character", "CharacterMasterId", master) is null) rewards.Grant(s, ThingType.Character, master, 1);
-            var c = s.Find("Character", "CharacterMasterId", master) ?? throw new GameRuleException($"No se pudo entregar el personaje {master}.");
+            var c = s.Find("Character", "CharacterMasterId", master) ?? throw new GameRuleException(T($"No se pudo entregar el personaje {master}.", $"Character {master} could not be given."));
             if (s.GetL(c, "AffectionLevel") < u.Affection) Apply(s, c, new CharacterRequest(null, null, u.Affection));
         }
-        return closed.Count == 0 ? "Ya estaban desbloqueados." : closed.Count == 1 ? "Episodio desbloqueado." : $"{closed.Count} episodios desbloqueados.";
+        return closed.Count == 0 ? T("Ya estaban desbloqueados.", "They were already unlocked.") : closed.Count == 1 ? T("Episodio desbloqueado.", "Episode unlocked.") : T($"{closed.Count} episodios desbloqueados.", $"{closed.Count} episodes unlocked.");
     }, ct);
 
     /// <summary>Every character of the account to its highest rarity, level and affection.</summary>
@@ -327,26 +331,26 @@ public sealed class GmController(
             var level = LevelLinkService.SlotOf(s, c) is null ? Math.Max(s.GetL(c, "Level"), MaxLevel(rarity)) : (long?)null;
             Apply(s, c, new CharacterRequest(level, rarity, Math.Max(s.GetL(c, "AffectionLevel"), MaxAffection)));
         }
-        return $"{list.Count} personajes al máximo.";
+        return T($"{list.Count} personajes al máximo.", $"{list.Count} characters maxed.");
     }, ct);
 
     private void Apply(PlayerState s, GameObject c, CharacterRequest r)
     {
         var master = s.GetL(c, "CharacterMasterId");
         var rarity = r.Rarity ?? s.GetL(c, "CharacterRarity");
-        if (r.Rarity is not null) Range(rarity, 1, Math.Max(MaxRarity(master), s.GetL(c, "CharacterRarity")), "La rareza");
+        if (r.Rarity is not null) Range(rarity, 1, Math.Max(MaxRarity(master), s.GetL(c, "CharacterRarity")), T("La rareza", "The rarity"));
         if (r.Level is { } level && level != s.GetL(c, "Level"))
         {
-            if (LevelLinkService.SlotOf(s, c) is not null) throw new GameRuleException("Ese personaje está en Level Link: su nivel lo marca el enlace. Quítalo del enlace primero.");
-            Range(level, 1, MaxLevel(rarity), "Con esa rareza el nivel");
+            if (LevelLinkService.SlotOf(s, c) is not null) throw new GameRuleException(T("Ese personaje está en Level Link: su nivel lo marca el enlace. Quítalo del enlace primero.", "That character is in Level Link, which sets its level. Remove it from the link first."));
+            Range(level, 1, MaxLevel(rarity), T("Con esa rareza el nivel", "At that rarity the level"));
             s.Set(c, "Level", (int)level);
         }
         else if (r.Rarity is not null && LevelLinkService.SlotOf(s, c) is null && s.GetL(c, "Level") > MaxLevel(rarity) && rarity < s.GetL(c, "CharacterRarity"))
-            throw new GameRuleException($"Con esa rareza el nivel máximo es {MaxLevel(rarity)}: baja también el nivel.");
+            throw new GameRuleException(T($"Con esa rareza el nivel máximo es {MaxLevel(rarity)}: baja también el nivel.", $"At that rarity the highest level is {MaxLevel(rarity)}: lower the level too."));
         s.Set(c, "CharacterRarity", (int)rarity);
         if (r.Affection is { } a)
         {
-            Range(a, 1, MaxAffection, "El afecto");
+            Range(a, 1, MaxAffection, T("El afecto", "The affection"));
             s.Set(c, "AffectionLevel", (int)a); s.Set(c, "AffectionLevelPoint", 0);
         }
         rewards.UpdateCombatPower(s, c);
@@ -356,42 +360,54 @@ public sealed class GmController(
     public Task<IActionResult> ResetDay(long id, CancellationToken ct) => Change(id, "reinicio diario", s =>
     {
         HttpContext.RequestServices.GetRequiredService<DailyResetService>().ResetToday(s);
-        return "Misiones, tiendas y límites diarios reiniciados.";
+        return T("Misiones, tiendas y límites diarios reiniciados.", "Daily missions, shops and limits reset.");
     }, ct);
 
     [HttpPost("accounts/{id:long}/password")]
     public async Task<IActionResult> Password(long id, PasswordRequest r, CancellationToken ct)
     {
-        if (r.Password.Length is < 6 or > 128) return BadRequest(new { error = "La contraseña debe tener al menos 6 caracteres." });
+        if (r.Password.Length is < 6 or > 128) return BadRequest(new { error = T("La contraseña debe tener al menos 6 caracteres.", "The password must have at least 6 characters.") });
         var account = await db.Accounts.FirstOrDefaultAsync(a => a.Id == id, ct);
-        if (account is null) return NotFound(new { error = "La cuenta no existe." });
+        if (account is null) return NotFound(new { error = T("La cuenta no existe.", "The account does not exist.") });
         account.PasswordHash = new PasswordHasher<Account>().HashPassword(account, r.Password);
         await db.SaveChangesAsync(ct);
+        ForgetPhoneAccount(account);
         logger.LogInformation("GM, {Account}: contraseña cambiada", account.Username);
-        return Ok(new { message = "Contraseña cambiada." });
+        return Ok(new { message = T("Contraseña cambiada.", "Password changed.") });
     }
 
-    /// <summary>Deletes the account and everything saved for it. The exact user name is required and the player must be offline.</summary>
+    private void ForgetPhoneAccount(Account account)
+    {
+        if (paths.Phone && account.Username == MeruPaths.PhoneUser) System.IO.File.Delete(paths.PhoneAccount);
+    }
+
+    /// <summary>
+    /// Deletes the account and everything saved for it. The exact user name is required and the player must be offline; on the phone the
+    /// page opens the game again afterwards.
+    /// </summary>
     [HttpPost("accounts/{id:long}/delete")]
     public async Task<IActionResult> Delete(long id, DeleteRequest r, CancellationToken ct)
     {
         var account = await db.Accounts.FirstOrDefaultAsync(a => a.Id == id, ct);
-        if (account is null) return NotFound(new { error = "La cuenta no existe." });
-        if (!string.Equals(account.Username, r.Username, StringComparison.Ordinal)) return BadRequest(new { error = "El nombre de usuario no coincide." });
-        if (AuthService.IsOnline(id)) return BadRequest(new { error = "La cuenta está jugando ahora. Cierra el juego primero." });
-        if (await db.CircleMemberships.AnyAsync(m => m.AccountId == id && m.IsLeader, ct)) return BadRequest(new { error = "La cuenta es líder de un grupo. Cambia el líder primero." });
+        if (account is null) return NotFound(new { error = T("La cuenta no existe.", "The account does not exist.") });
+        if (!string.Equals(account.Username, r.Username, StringComparison.Ordinal)) return BadRequest(new { error = T("El nombre de usuario no coincide.", "The user name does not match.") });
+        if (!paths.Phone && AuthService.IsOnline(id)) return BadRequest(new { error = T("La cuenta está jugando ahora. Cierra el juego primero.", "The account is playing now. Close the game first.") });
+        var led = await db.CircleMemberships.Where(m => m.AccountId == id && m.IsLeader).Select(m => m.Code).ToListAsync(ct);
+        if (await db.CircleMemberships.AnyAsync(m => led.Contains(m.Code) && m.AccountId != id && m.State == CircleLink.Member, ct)) return BadRequest(new { error = T("La cuenta es líder de un grupo. Cambia el líder primero.", "The account leads a group. Change the leader first.") });
         await using var tx = await db.Database.BeginTransactionAsync(ct);
         await db.PlayerDataObjects.Where(x => x.AccountId == id).ExecuteDeleteAsync(ct);
         await db.Friendships.Where(x => x.FromId == id || x.ToId == id).ExecuteDeleteAsync(ct);
-        await db.CircleMemberships.Where(x => x.AccountId == id).ExecuteDeleteAsync(ct);
+        await db.CircleMemberships.Where(x => x.AccountId == id || led.Contains(x.Code)).ExecuteDeleteAsync(ct);
+        await db.Circles.Where(x => led.Contains(x.Code)).ExecuteDeleteAsync(ct); // nobody else was in it
         await db.RankingAchievements.Where(x => x.AccountId == id).ExecuteDeleteAsync(ct);
         await db.RankingReceipts.Where(x => x.AccountId == id).ExecuteDeleteAsync(ct);
         await db.Database.ExecuteSqlAsync($"DELETE FROM ServerFlags WHERE AccountId = {id}", ct);
         db.Accounts.Remove(account); // profile, sessions and old tables follow by cascade
         await db.SaveChangesAsync(ct);
         await tx.CommitAsync(ct);
+        ForgetPhoneAccount(account);
         logger.LogInformation("GM, {Account}: cuenta eliminada", account.Username);
-        return Ok(new { message = "Cuenta eliminada." });
+        return Ok(new { message = T("Cuenta eliminada.", "Account deleted.") });
     }
 
     // ---- Serial codes ----
@@ -411,9 +427,9 @@ public sealed class GmController(
     public IActionResult SaveCode(CodeRequest r)
     {
         var code = r.Code.Trim().ToUpperInvariant();
-        if (code.Length is < 4 or > 24 || !code.All(char.IsAsciiLetterOrDigit)) return BadRequest(new { error = "El código debe tener de 4 a 24 letras o números." });
-        if (r.Things.Count is < 1 or > 20) return BadRequest(new { error = "Añade entre 1 y 20 premios." });
-        if (r.EndDate is { Length: > 0 } && !DateTimeOffset.TryParse(r.EndDate, out _)) return BadRequest(new { error = "La fecha no es válida." });
+        if (code.Length is < 4 or > 24 || !code.All(char.IsAsciiLetterOrDigit)) return BadRequest(new { error = T("El código debe tener de 4 a 24 letras o números.", "The code must have 4 to 24 letters or numbers.") });
+        if (r.Things.Count is < 1 or > 20) return BadRequest(new { error = T("Añade entre 1 y 20 premios.", "Add 1 to 20 rewards.") });
+        if (r.EndDate is { Length: > 0 } && !DateTimeOffset.TryParse(r.EndDate, out _)) return BadRequest(new { error = T("La fecha no es válida.", "The date is not valid.") });
         try
         {
             var things = new JsonArray();
@@ -426,7 +442,7 @@ public sealed class GmController(
                 codes[code] = def;
                 SerialCodes.Write(paths, codes);
             }
-            return Ok(new { message = $"Código {code} guardado." });
+            return Ok(new { message = T($"Código {code} guardado.", $"Code {code} saved.") });
         }
         catch (GameRuleException ex) { return BadRequest(new { error = ex.Message }); }
     }
@@ -437,9 +453,9 @@ public sealed class GmController(
         lock (Locks)
         {
             var codes = SerialCodes.Read(paths, data);
-            if (!codes.Remove(code)) return NotFound(new { error = "Ese código no existe." });
+            if (!codes.Remove(code)) return NotFound(new { error = T("Ese código no existe.", "That code does not exist.") });
             SerialCodes.Write(paths, codes);
         }
-        return Ok(new { message = "Código eliminado." });
+        return Ok(new { message = T("Código eliminado.", "Code deleted.") });
     }
 }

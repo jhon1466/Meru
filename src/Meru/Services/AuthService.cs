@@ -72,6 +72,8 @@ public sealed class AuthService(AppDbContext db, ILogger<AuthService> logger)
         return (true, null, account, session);
     }
 
+    public Task<bool> ExistsAsync(string username, CancellationToken ct) => db.Accounts.AnyAsync(a => a.NormalizedUsername == username.ToUpperInvariant(), ct);
+
     public async Task<(bool Success, string? Error, Account? Account, UserSession? Session)> LoginAsync(
         string username,
         string password,
@@ -161,8 +163,9 @@ public sealed class AuthService(AppDbContext db, ILogger<AuthService> logger)
         // Fallback: if the client sent a valid Meru JWT whose session was rotated, match by JWT 'sub' (ErolabsUserId)
         if (session is null && !string.IsNullOrWhiteSpace(accessToken))
         {
-            var erolabsUserId = TryExtractJwtSubject(StripBearerPrefix(accessToken));
-            if (!string.IsNullOrWhiteSpace(erolabsUserId))
+            var token = StripBearerPrefix(accessToken);
+            var erolabsUserId = TryExtractJwtSubject(token);
+            if (!string.IsNullOrWhiteSpace(erolabsUserId) && !await db.UserSessions.AnyAsync(s => s.IsRevoked && s.AccessToken == token, ct))
             {
                 var account = await db.Accounts
                     .Include(a => a.Profile)
@@ -182,6 +185,7 @@ public sealed class AuthService(AppDbContext db, ILogger<AuthService> logger)
         if (!string.IsNullOrWhiteSpace(deviceId))
             session.DeviceId = deviceId;
 
+        Game.LiveChanges.Starting(session.AccountId);
         session.GameSessionToken = GenerateSecureToken("gs");
         session.Account.LastLoginAt = DateTimeOffset.UtcNow;
         if (session.Account.Profile is not null)

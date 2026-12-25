@@ -18,6 +18,8 @@ zip = { version = "2", default-features = false, features = ["deflate"] }
 flate2 = "1"
 crc32fast = "1"
 getrandom = "0.2"
+ring = "0.17"
+rcgen = { version = "0.13", default-features = false, features = ["crypto", "ring"] }
 tokio = { version = "1", features = ["time"] }
 rfd = "0.15"
 win32job = "2"
