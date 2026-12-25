@@ -56,6 +56,7 @@ builder.Services.AddSingleton<Meru.Services.Game.NewPlayerBuilder>();
 builder.Services.AddSingleton<Meru.Services.Game.LevelLinkService>();
 builder.Services.AddSingleton<Meru.Services.Game.DailyResetService>();
 builder.Services.AddSingleton<Meru.Services.Game.TacticService>();
+builder.Services.AddSingleton<Meru.Services.Game.StoryService>();
 builder.Services.AddScoped<Meru.Services.Game.SocialService>();
 builder.Services.AddScoped<Meru.Services.Game.RankingService>();
 

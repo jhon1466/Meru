@@ -9,6 +9,7 @@ namespace Meru.Controllers.Game;
 [ApiController]
 public sealed class BattleMazeController(IServiceProvider services) : GameControllerBase(services)
 {
+    private StoryService Story => HttpContext.RequestServices.GetRequiredService<StoryService>();
     private BattleService Battle => HttpContext.RequestServices.GetRequiredService<BattleService>();
 
     private const string FieldJson = "{\"FieldAssetId\":\"Maze_Green\",\"FieldVisualEffectsAssetIds\":[]}";
@@ -31,8 +32,9 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
             var partyId = L(body[0]);
             var questId = L(body[1]);
             var quest = Data.Row("QuestMaster", questId) ?? throw new GameRuleException("Misión no encontrada.");
-            var players = PartyPawns(s, partyId);
+            var players = PartyPawns(s, partyId, trialPartyId: GameData.LN(quest["TrialPartyMasterId"]));
             if (players.Count == 0) throw new GameRuleException("El equipo está vacío.");
+            if (IsTutorial(quest)) foreach (var p in players) { p.Hp = p.MaxHp *= 4; p.Atk *= 3; }
             var enemies = EnemyPawns(GameData.L(quest["EnemyPartyMasterId"]), players.Count + 1);
             var tactics = HttpContext.RequestServices.GetRequiredService<TacticService>();
             var exercise = tactics.Cycle(questId);
@@ -59,22 +61,9 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
                 Missions.Progress(s, MissionCondition.ClearedQuestCount, 1);
                 Missions.Progress(s, MissionCondition.SpecificClearedQuestCount, 1, questId);
                 Missions.Progress(s, MissionCondition.EnemyKilledCount, enemies.Count);
-                var node = Data.Rows("LocationNodeMaster").FirstOrDefault(r => GameData.L(r["QuestMasterId"]) == questId);
-                var first = true;
-                if (node is not null)
-                {
-                    var locId = GameData.L(node["LocationMasterId"]);
-                    var seq = GameData.L(node["Sequence"]);
-                    var loc = s.Find("Location", "LocationMasterId", locId)
-                              ?? s.Create("Location", new() { ["LocationMasterId"] = locId, ["ClearedSequence"] = 0, ["LastViewedChangeStageSequence"] = 0, ["DailyTryCount"] = 0 });
-                    first = seq > s.GetL(loc, "ClearedSequence");
-                    if (first)
-                    {
-                        s.Set(loc, "ClearedSequence", (int)seq);
-                        s.Set(loc, "SequenceUpdatedAt", PlayerState.Timestamp(DateTimeOffset.UtcNow));
-                    }
-                    Missions.SetCount(s, MissionCondition.SpecificLocationStageClear, s.GetL(loc, "ClearedSequence"), locId);
-                }
+                var first = Story.QuestNode(questId) is not { } node || Story.Clear(s, node);
+                if (Story.QuestNode(questId) is { } at && GameData.L(Data.Row("LocationMaster", GameData.L(at["LocationMasterId"]))?["Type"]) == 3) // Simulation
+                    Missions.Progress(s, MissionCondition.SpecificAnyQuestClear, 1);
                 MiscController.SaveClearParty(s, questId, partyId);
                 var pkg = first ? GameData.LN(quest["FirstClearRewardPackageMasterId"]) : GameData.LN(quest["RepeatableMRewardPackageId"]);
                 if (pkg is { } p) Rewards.GrantPackage(s, p);
@@ -86,11 +75,48 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
         }, ct);
     }
 
-    private List<Pawn> PartyPawns(PlayerState s, long partyId, Func<long, double>? hpPercent = null)
+    /// <summary>
+    /// Main-story battles with a fixed lent team (0-3 and 0-5) are part of the tutorial. BattleService has no passives nor area
+    /// skills, so that level 1 team would lose them and close the story: it fights stronger there.
+    /// </summary>
+    private bool IsTutorial(JsonObject quest) =>
+        GameData.LN(quest["TrialPartyMasterId"]) is { } trial
+        && Data.Row("TrialPartyMaster", trial)?["IsOptionalParticipationCharacter"]?.GetValue<bool>() != true
+        && Story.QuestNode(GameData.L(quest["Id"])) is { } node
+        && GameData.L(Data.Row("LocationMaster", GameData.L(node["LocationMasterId"]))?["Type"]) == 1;
+
+    /// <summary>
+    /// The team that fights. Some quests lend students (TrialPartyMaster): the fixed ones always take their own place, ahead of
+    /// the player's; the optional ones fight only where the player put them (PartyCharacter.TrialPartyCharacterMasterId).
+    /// </summary>
+    private List<Pawn> PartyPawns(PlayerState s, long partyId, Func<long, double>? hpPercent = null, long? trialPartyId = null)
     {
-        var slots = s.All("PartyCharacter").Where(p => s.GetL(p, "PartyId") == partyId && s.Get(p, "CharacterId") is not null).ToList();
-        var zeroBased = slots.Any(p => s.GetL(p, "Position") == 0);
+        const int MaxStudents = 5;
+        var all = s.All("PartyCharacter").Where(p => s.GetL(p, "PartyId") == partyId).ToList();
+        var zeroBased = all.Any(p => s.GetL(p, "Position") == 0);
+        var slots = all.Where(p => s.Get(p, "CharacterId") is not null).ToList();
         var pawns = new List<Pawn>();
+        if (trialPartyId is { } trial)
+        {
+            var lent = Data.Rows("TrialPartyCharacterMaster").Where(r => GameData.L(r["TrialPartyMasterId"]) == trial).ToList();
+            var places = Data.Row("TrialPartyMaster", trial)?["IsOptionalParticipationCharacter"]?.GetValue<bool>() == true
+                ? lent.Select(r => (Row: r, Slot: all.FirstOrDefault(p => s.GetL(p, "TrialPartyCharacterMasterId") == GameData.L(r["Id"]))))
+                    .Where(x => x.Slot is not null).Select(x => (x.Row, Place: s.GetL(x.Slot!, "Position") - (zeroBased ? 0 : 1))).ToList()
+                : lent.Select(r => (Row: r, Place: GameData.L(r["Position"]) - 1)).ToList();
+            var bases = new HashSet<long>();
+            foreach (var (row, place) in places.OrderBy(x => x.Place))
+            {
+                if (Data.Row("CharacterMaster", GameData.L(row["CharacterMasterId"])) is not { } m) continue;
+                bases.Add(GameData.L(m["CharacterBaseMasterId"]));
+                pawns.Add(Battle.CharacterPawn(pawns.Count + 1, place < 3 ? 1 : 2, (int)(place % 3) + 1, GameData.L(row["Id"]), m,
+                    GameData.L(row["Level"]), GameData.L(row["CharacterRarity"]), GameData.L(row["AffectionLevel"]), GameData.L(row["CombatPower"])));
+            }
+            var taken = places.Select(x => x.Place).ToHashSet();
+            slots = slots.Where(p => !taken.Contains(s.GetL(p, "Position") - (zeroBased ? 0 : 1))
+                    && s.Find("Character", "Id", s.GetL(p, "CharacterId")) is { } c
+                    && !bases.Contains(GameData.L(Data.Row("CharacterMaster", s.GetL(c, "CharacterMasterId"))?["CharacterBaseMasterId"])))
+                .OrderBy(p => s.GetL(p, "Position")).Take(Math.Max(0, MaxStudents - pawns.Count)).ToList();
+        }
         foreach (var slot in slots.OrderBy(p => s.GetL(p, "Position")))
         {
             var ch = s.Find("Character", "Id", s.GetL(slot, "CharacterId"));
@@ -266,6 +292,7 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
         var first = s.GetL(maze, "MaxClearedLevelMasterId") < run.LevelId;
         if (first) s.Set(maze, "MaxClearedLevelMasterId", run.LevelId);
         s.MarkChanged(maze);
+        if (Story.MazeNode(run.MazeId, GameData.L(Data.Row("MazeLevelMaster", run.LevelId)?["LevelNumber"])) is { } node) Story.Clear(s, node);
         if (first && GameData.LN(Data.Row("MazeLevelMaster", run.LevelId)?["RewardPackageId"]) is { } pkg) Rewards.GrantPackage(s, pkg);
         // "Clear Maze Dive Area [:param]": the goal is the area number of the main maze
         if (run.MazeId == 1) Missions.SetCount(s, MissionCondition.MazeAreaCleared, GameData.L(Data.Row("MazeLevelMaster", run.LevelId)?["LevelNumber"]));

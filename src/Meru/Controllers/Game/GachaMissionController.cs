@@ -58,6 +58,7 @@ public sealed class GachaMissionController(
             var result = action(state);
             if (state.PendingCirclePoints > 0) await social.AddPointsAsync(state, state.PendingCirclePoints, ct);
             links.Refresh(state);
+            missions.Refresh(state);
             var present = await state.SaveAsync(ct);
             commitReset();
             return VndMsgPack.Ok(result, present: present, deleted: state.Deleted, notifications: state.Notifications);

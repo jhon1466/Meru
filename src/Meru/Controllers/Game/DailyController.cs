@@ -102,7 +102,8 @@ public sealed class DailyController(IServiceProvider services) : GameControllerB
                      GameData.L(Data.Row("LoginBonusMaster", s.GetL(o, "LoginBonusMasterId"))?["Type"]) == 1))
             s.Set(o, "CollectableDays", Enumerable.Range(1, Math.Max(0, day.Day - 1)).Cast<object>().ToArray());
         EnsureCollections(s);
-        if (s.GetFlag("login-bonus-day") == day.ToString("yyyy-MM-dd")) return Array.Empty<object>();
+        var last = s.GetFlag("login-bonus-day");
+        if (last == day.ToString("yyyy-MM-dd")) return Array.Empty<object>();
         s.SetFlag("login-bonus-day", day.ToString("yyyy-MM-dd"));
 
         var results = new List<object?>();
@@ -151,6 +152,7 @@ public sealed class DailyController(IServiceProvider services) : GameControllerB
         EnsureCollections(s);
         Missions.Progress(s, MissionCondition.LoggedInDaysCount, 1);
         Missions.Progress(s, MissionCondition.LoggedInOnceDay, 1);
+        Missions.LoginStreak(s, last == day.AddDays(-1).ToString("yyyy-MM-dd"));
         return results.ToArray();
     }, ct);
 

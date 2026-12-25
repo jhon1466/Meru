@@ -39,8 +39,9 @@ try {
 finally { Remove-Item Env:MERU_BUILD_VERSION -ErrorAction SilentlyContinue; Pop-Location }
 # Windows lets a running exe be renamed, not replaced
 if (Get-Process Meru-GM-Tools -ErrorAction SilentlyContinue | Where-Object Path -eq "$out\Meru-GM-Tools.exe") {
-    Remove-Item "$out\Meru-GM-Tools.old" -Force -ErrorAction SilentlyContinue
-    Rename-Item "$out\Meru-GM-Tools.exe" 'Meru-GM-Tools.old'
+    # an older one may still be running too, so its file cannot be reused
+    Remove-Item "$out\Meru-GM-Tools*.old" -Force -ErrorAction SilentlyContinue
+    Rename-Item "$out\Meru-GM-Tools.exe" ('Meru-GM-Tools-{0}.old' -f (Get-Date).Ticks)
 }
 Copy-Item "$root\gm-tools\src-tauri\target\release\meru-gm-tools.exe" "$out\Meru-GM-Tools.exe" -Force
 Remove-Item -Recurse -Force $work

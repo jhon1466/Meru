@@ -30,6 +30,7 @@ public sealed class ProfileHomeController(IServiceProvider services) : GameContr
     {
         var user = s.All("User").First();
         s.Set(user, "TrophyMasterId", QueryLong("mTrophyId"));
+        if (QueryLong("mTrophyId") is not null) Missions.Progress(s, MissionCondition.SetAnyTrophy, 1);
         return True;
     }, ct);
 
@@ -77,6 +78,8 @@ public sealed class ProfileHomeController(IServiceProvider services) : GameContr
                         ?? s.Create("HomeBackgroundConfigurationSlot", new() { ["Slot"] = slot[0] });
                 for (var i = 1; i < fields.Length && i < slot.Length; i++)
                     s.Set(o, fields[i], slot[i]);
+                // "Set a student as a Favorite": the game has no other request for it than the home student
+                if (s.GetL(o, "CharacterMasterId1") > 0) Missions.Progress(s, MissionCondition.SetFavoriteCharacter, 1);
             }
             return True;
         }, ct);
@@ -156,7 +159,9 @@ public sealed class ProfileHomeController(IServiceProvider services) : GameContr
     // ---- Story ----
 
     [HttpPost("/api/episodes/{mEpisodeId:long}/read")]
-    public Task<IActionResult> EpisodeRead(long mEpisodeId, CancellationToken ct) => Run(s =>
+    public Task<IActionResult> EpisodeRead(long mEpisodeId, CancellationToken ct) => Run(s => ReadEpisode(s, mEpisodeId), ct);
+
+    private object ReadEpisode(PlayerState s, long mEpisodeId)
     {
         var ep = s.Find("Episode", "EpisodeMasterId", mEpisodeId)
                  ?? s.Create("Episode", new() { ["EpisodeMasterId"] = mEpisodeId, ["IsRead"] = false });
@@ -170,11 +175,30 @@ public sealed class ProfileHomeController(IServiceProvider services) : GameContr
             if (things.Count > 0) s.Notify(new object?[] { 5, new object?[] { null, things.ToArray() } });
         }
         return True;
-    }, ct);
+    }
 
-    /// <summary>RegisterReadEpisodePayload = [isSequenceUpdate, mEpisodeId, mLocationId] (official answers [true] without changes).</summary>
+    /// <summary>
+    /// RegisterReadEpisodePayload = [isSequenceUpdate, mEpisodeId, mLocationId]: an episode of a quest map.
+    /// Reading the next one of the map clears its node, which opens the following one.
+    /// </summary>
     [HttpPost("/api/episodes/read")]
-    public IActionResult EpisodesRead() => Protocol.VndMsgPack.Ok(True);
+    public async Task<IActionResult> EpisodesRead(CancellationToken ct)
+    {
+        var body = await BodyAsync(ct);
+        return await Run(s =>
+        {
+            if (body is not { Length: >= 2 }) throw new GameRuleException("Petición inválida.");
+            var episode = L(body[1]);
+            if (Data.Row("EpisodeMaster", episode) is null) throw new GameRuleException("Episodio no encontrado.");
+            var story = HttpContext.RequestServices.GetRequiredService<StoryService>();
+            if (body.Length > 2 && story.EpisodeNode(episode, L(body[2])) is { } node)
+            {
+                if (!StoryService.IsReached(s, node)) throw new GameRuleException("Completa antes el nivel anterior.");
+                story.Clear(s, node);
+            }
+            return ReadEpisode(s, episode);
+        }, ct);
+    }
 
     [HttpPost("/api/episode/scenes/{mSceneId:long}/branchSelection/{mSelectionId:long}")]
     public Task<IActionResult> SceneBranch(long mSceneId, long mSelectionId, CancellationToken ct) => Run(s =>

@@ -9,7 +9,7 @@ namespace Meru.Services.Game;
 public sealed record Player(long AccountId, PlayerState State, PlayerProfile Profile);
 
 /// <summary>Players of this server, friendships and circles (groups). Everything comes from the database.</summary>
-public sealed class SocialService(AppDbContext db, GameData data)
+public sealed class SocialService(AppDbContext db, GameData data, MissionService missions)
 {
     public AppDbContext Db => db;
 
@@ -154,9 +154,7 @@ public sealed class SocialService(AppDbContext db, GameData data)
         {
             var id = GameData.L(x["Id"]);
             if (s.Find("Mission", "MissionMasterId", id) is not null) continue;
-            var stage = data.Rows("MissionStageMaster").Where(r => GameData.L(r["MissionMasterId"]) == id).OrderBy(r => GameData.L(r["Order"])).FirstOrDefault();
-            s.Create("Mission", new() { ["MissionMasterId"] = id, ["CurrentStageId"] = stage is null ? null : GameData.L(stage["Id"]), ["CurrentCount"] = 0,
-                ["ClearedStageOrder"] = 0, ["RewardReceivedStageOrder"] = 0, ["IsCleared"] = false, ["IsRewardReceived"] = false, ["Category"] = GameData.L(x["Category"]) });
+            missions.Create(s, x);
         }
     }
 }

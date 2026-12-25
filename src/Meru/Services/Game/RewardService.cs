@@ -1,11 +1,11 @@
-﻿namespace Meru.Services.Game;
+namespace Meru.Services.Game;
 
 /// <summary>Assets.Api.Client.ThingTypes</summary>
 public enum ThingType
 {
     Item = 1, Character = 2, ThumbnailFrame = 3, Trophy = 4, Money = 5, FreeGem = 6, PlayerRankPoint = 7,
     Memory = 8, HomeSoundtrack = 9, MissionPoint = 10, MiningLevelPoint = 11, PaidGem = 12,
-    CircleRankPoint = 13
+    CircleRankPoint = 13, CircleThumbnailIcon = 14, LocationUnlockPoint = 15, PlayerThumbnail = 16, SdCharacter = 17
 }
 
 /// <summary>
@@ -102,6 +102,27 @@ public sealed class RewardService(GameData data, MissionService missions, ILogge
                     TryCreate(s, "HomeSoundtrack", new() { ["HomeSoundtrackMasterId"] = id });
                 return [Received(type, id, quantity)];
 
+            case ThingType.LocationUnlockPoint:
+            {
+                var p = s.Find("LocationUnlockPoint", "LocationUnlockPointMasterId", id)
+                        ?? s.Create("LocationUnlockPoint", new() { ["LocationUnlockPointMasterId"] = id, ["Quantity"] = 0 });
+                s.Set(p, "Quantity", (int)(s.GetL(p, "Quantity") + quantity));
+                return [Received(type, id, quantity)];
+            }
+
+            case ThingType.PlayerThumbnail:
+                if (s.Find("PlayerThumbnail", "PlayerThumbnailMasterId", id) is null)
+                    s.Create("PlayerThumbnail", new() { ["PlayerThumbnailMasterId"] = id });
+                return [Received(type, id, quantity)];
+
+            case ThingType.SdCharacter:
+                if (s.Find("SdCharacter", "SdCharacterMasterId", id) is null)
+                    s.Create("SdCharacter", new() { ["SdCharacterMasterId"] = id, ["IsNew"] = true });
+                return [Received(type, id, quantity)];
+
+            case ThingType.CircleThumbnailIcon: // every group icon is already available on this server
+                return [Received(type, id, quantity)];
+
             case ThingType.MiningLevelPoint:
             {
                 var mining = s.All("Mining").FirstOrDefault();
@@ -109,15 +130,18 @@ public sealed class RewardService(GameData data, MissionService missions, ILogge
                 {
                     var point = s.GetL(mining, "Point") + quantity;
                     var level = s.GetL(mining, "CurrentLevel");
+                    var old = level;
+                    var things = new List<object?[]>();
                     while (data.Rows("MiningLevelMaster").FirstOrDefault(r => GameData.L(r["Level"]) == level) is { } lv
                            && point >= GameData.L(lv["NextLevelPoint"]))
                     {
                         point -= GameData.L(lv["NextLevelPoint"]);
                         level++;
-                        if (GameData.LN(lv["NextLevelRewardPackageMasterId"]) is { } pkg) GrantPackage(s, pkg);
+                        if (GameData.LN(lv["NextLevelRewardPackageMasterId"]) is { } pkg) things.AddRange(GrantPackage(s, pkg));
                     }
                     s.Set(mining, "Point", point);
                     s.Set(mining, "CurrentLevel", level);
+                    if (level > old) s.Notify(new object?[] { 1, new object?[] { true, (int)old, (int)level, Merge(things).ToArray() } }); // MiningLevelUp
                 }
                 return [Received(type, 0, quantity)];
             }

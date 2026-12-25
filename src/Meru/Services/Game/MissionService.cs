@@ -1,4 +1,4 @@
-﻿namespace Meru.Services.Game;
+namespace Meru.Services.Game;
 
 /// <summary>Assets.Api.Client.MissionConditionTypes (the ones used by the server logic).</summary>
 public enum MissionCondition
@@ -7,7 +7,11 @@ public enum MissionCondition
     SpecificGachaCount = 33, GetCharacterCount = 56, SpecificGetCharacter = 68, BuyItemCount = 63,
     SpecificBuyItem = 71, ConsumeItemCount = 80, PresentForCharacterCount = 14, SpecificPresentForCharacterCount = 43,
     ReachedLevelAffectionLevelCount = 18, LeavingTimeCount = 21, EnemyKilledCount = 20, SpecificClearedQuestCount = 73,
-    SpecificPlayedQuestCount = 72, LoggedInDaysCount = 9, LoggedInOnceDay = 98, ReachedTotalPower = 90, MazeSearchCount = 54, SpecificLocationStageClear = 66, MazeAreaCleared = 53
+    SpecificPlayedQuestCount = 72, LoggedInDaysCount = 9, LoggedInOnceDay = 98, ReachedTotalPower = 90, MazeSearchCount = 54, SpecificLocationStageClear = 66, MazeAreaCleared = 53,
+    ReachedLevelThingsCount = 5, LoggedInDaysContinueCount = 10, ReachedLevelLinkLevelCount = 17, OverLimitCount = 19, ReachedLevelSkillCount = 22,
+    ReachedCharacterRarityup = 55, GetMemoryCount = 57, SchoolLevelEnhanceCount = 61, JoinCircle = 65, ClearNthDayBeginnerMission = 85,
+    SetFavoriteCharacter = 86, SetProfileIcon = 87, SetAnyTrophy = 89, EnhanceAnyTypeSchoolLevel = 93, EnhanceAnyAttributeSchoolLevel = 94,
+    SpecificTeamReachedLevelAffectionLevelCount = 95, SpecificAnyQuestClear = 96, ReachedVipRankCount = 97
 }
 
 /// <summary>
@@ -24,10 +28,17 @@ public sealed class MissionService(GameData data)
     public const int PassCategory = 8;
 
     /// <summary>Stage missions without TargetId say in their text which map they mean; event ones match nothing.</summary>
-    private static long StageLocation(System.Text.Json.Nodes.JsonObject master)
+    private long StageLocation(System.Text.Json.Nodes.JsonObject master)
     {
-        if (GameData.LN(master["TargetId"]) is { } id) return id;
         var text = (string?)master["Description"] ?? "";
+        if (GameData.LN(master["TargetId"]) is { } id)
+        {
+            if (data.Row("LocationMaster", id) is not null) return id;
+            // Event missions point to the event; LocationTypes 5 normal, 6 hard, 8 challenge
+            var maps = data.Rows("LocationMaster").Where(r => GameData.LN(r["EventMasterId"]) == id).ToList();
+            var type = text.StartsWith("Clear HARD") ? 6 : text.StartsWith("Clear NORMAL") ? 5 : 8;
+            return maps.FirstOrDefault(r => GameData.L(r["Type"]) == type) is { } map ? GameData.L(map["Id"]) : -1;
+        }
         if (text.StartsWith("Clear All Att. Battle Simulation")) return 11001;
         if (!text.StartsWith("Clear Main Quest")) return -1;
         return text.EndsWith("on Hard") ? 10002 : 10001;
@@ -35,10 +46,9 @@ public sealed class MissionService(GameData data)
 
     public void Progress(PlayerState s, MissionCondition condition, long delta, long? targetId = null)
     {
-        foreach (var mission in s.All("Mission").ToList())
+        if (delta <= 0) return;
+        foreach (var (mission, master) in Active(s, condition))
         {
-            var master = data.Row("MissionMaster", s.GetL(mission, "MissionMasterId"));
-            if (master is null || GameData.L(master["ConditionType"]) != (long)condition) continue;
             if (targetId is not null && GameData.LN(master["TargetId"]) is { } t && t != targetId) continue;
             if (s.GetL(mission, "ClearedStageOrder") >= Stages(s.GetL(mission, "MissionMasterId")).Count) continue;
 
@@ -47,18 +57,117 @@ public sealed class MissionService(GameData data)
         }
     }
 
+    /// <summary>
+    /// The missions of a condition that are open now. The official server creates a Mission object when it starts counting, so a
+    /// missing one is created here; group missions and passes exist only for members and pass owners.
+    /// </summary>
+    private List<(GameObject Mission, System.Text.Json.Nodes.JsonObject Master)> Active(PlayerState s, MissionCondition condition)
+    {
+        var now = DateTimeOffset.UtcNow;
+        var found = new List<(GameObject, System.Text.Json.Nodes.JsonObject)>();
+        foreach (var master in data.Rows("MissionMaster").Where(r => GameData.L(r["ConditionType"]) == (long)condition))
+        {
+            if (GachaService.ParseDate(master["StartDate"]) is { } st && now < st) continue;
+            if (GachaService.ParseDate(master["EndDate"]) is { } en && now > en) continue;
+            var id = GameData.L(master["Id"]);
+            var mission = s.Find("Mission", "MissionMasterId", id);
+            if (mission is null)
+            {
+                if (GameData.L(master["Category"]) is PassCategory or 9 or 10) continue;
+                mission = Create(s, master);
+                if (mission is null) continue;
+            }
+            found.Add((mission, master));
+        }
+        return found;
+    }
+
+    public GameObject? Create(PlayerState s, System.Text.Json.Nodes.JsonObject master)
+    {
+        var id = GameData.L(master["Id"]);
+        return Stages(id).FirstOrDefault() is not { } first ? null : s.Create("Mission", new()
+        {
+            ["MissionMasterId"] = id, ["CurrentStageId"] = GameData.L(first["Id"]), ["CurrentCount"] = 0L, ["ClearedStageOrder"] = 0,
+            ["RewardReceivedStageOrder"] = 0, ["IsCleared"] = false, ["IsRewardReceived"] = false, ["Category"] = (int)GameData.L(master["Category"])
+        });
+    }
+
+    /// <summary>"Log in N days in a row": one more day, or back to the first.</summary>
+    public void LoginStreak(PlayerState s, bool consecutive)
+    {
+        if (!consecutive)
+            foreach (var (m, _) in Active(s, MissionCondition.LoggedInDaysContinueCount))
+                if (s.GetL(m, "ClearedStageOrder") == 0) s.Set(m, "CurrentCount", 0L);
+        Progress(s, MissionCondition.LoggedInDaysContinueCount, 1);
+    }
+
+    private static readonly string[] Rarities = ["", "R", "R+", "SR", "SR+", "SSR", "SSR+", "UR", "UR+", "LR", "LR+1", "LR+2", "LR+3", "LR+4", "LR+5"];
+
+    /// <summary>
+    /// Missions about what the player has (levels, rarity, affection, progress) take their count from the save after every action,
+    /// so they also count what was reached before the mission existed.
+    /// </summary>
+    public void Refresh(PlayerState s)
+    {
+        var characters = s.All("Character").ToList();
+        SetCount(s, MissionCondition.ReachedLevelThingsCount, characters.Select(c => s.GetL(c, "Level")).DefaultIfEmpty(0).Max());
+        SetCount(s, MissionCondition.ReachedLevelSkillCount, s.All("CharacterSkill").Select(c => s.GetL(c, "Level")).DefaultIfEmpty(0).Max());
+        SetCount(s, MissionCondition.ReachedLevelLinkLevelCount, LevelLinkService.BaseLevel(s));
+        SetCount(s, MissionCondition.GetMemoryCount, s.All("Memory").Count());
+        SetCount(s, MissionCondition.ReachedTotalPower, s.All("User").Select(u => s.GetL(u, "TotalCombatPower")).DefaultIfEmpty(0).Max());
+        SetCount(s, MissionCondition.PlayerRank, s.All("User").Select(u => s.GetL(u, "PlayerRank")).DefaultIfEmpty(0).Max());
+        SetCount(s, MissionCondition.ReachedVipRankCount, s.All("VipRank").Select(v => s.GetL(v, "Rank")).DefaultIfEmpty(0).Max());
+        if (s.All("CircleMember").Any()) SetCount(s, MissionCondition.JoinCircle, 1);
+        foreach (var l in s.All("Location").ToList())
+            SetCount(s, MissionCondition.SpecificLocationStageClear, s.GetL(l, "ClearedSequence"), s.GetL(l, "LocationMasterId"));
+        foreach (var z in s.All("Maze").Where(z => s.GetL(z, "MazeMasterId") == 1).ToList())
+            if (data.Row("MazeLevelMaster", s.GetL(z, "MaxClearedLevelMasterId")) is { } level)
+                SetCount(s, MissionCondition.MazeAreaCleared, GameData.L(level["LevelNumber"]));
+
+        // "Raise any student to UR+ rarity": how many students have at least that rarity
+        foreach (var (m, master) in Active(s, MissionCondition.ReachedCharacterRarityup))
+        {
+            var match = System.Text.RegularExpressions.Regex.Match((string?)master["Description"] ?? "", @"to (\S+) rarity");
+            var rarity = Array.IndexOf(Rarities, match.Groups[1].Value);
+            if (rarity > 0) Reach(s, m, characters.Count(c => s.GetL(c, "CharacterRarity") >= rarity));
+        }
+
+        // "Reach a total of 45 Affection with the Sirius Sugar students": the best version of each student of the team
+        foreach (var (m, master) in Active(s, MissionCondition.SpecificTeamReachedLevelAffectionLevelCount))
+        {
+            var text = (string?)master["Description"] ?? "";
+            if (data.Rows("CharacterTeamMaster").FirstOrDefault(t => text.Contains((string)t["Name"]!)) is not { } team) continue;
+            var students = data.Rows("CharacterBaseMaster").Where(b => GameData.LN(b["CharacterTeamMasterId"]) == GameData.L(team["Id"]))
+                .Select(b => GameData.L(b["Id"])).ToHashSet();
+            Reach(s, m, characters.Select(c => (Base: GameData.L(data.Row("CharacterMaster", s.GetL(c, "CharacterMasterId"))?["CharacterBaseMasterId"]), Level: s.GetL(c, "AffectionLevel")))
+                .Where(c => students.Contains(c.Base)).GroupBy(c => c.Base).Sum(g => g.Max(c => c.Level)));
+        }
+
+        // "Clear day N": the other missions of the same day
+        foreach (var (m, master) in Active(s, MissionCondition.ClearNthDayBeginnerMission))
+        {
+            var day = GameData.L(master["GradualMissionMasterId"]);
+            Reach(s, m, s.All("Mission").Count(x => x != m && s.GetL(x, "ClearedStageOrder") > 0 &&
+                data.Row("MissionMaster", s.GetL(x, "MissionMasterId")) is { } o && GameData.LN(o["GradualMissionMasterId"]) == day));
+        }
+    }
+
+    private void Reach(PlayerState s, GameObject mission, long value)
+    {
+        if (s.GetL(mission, "CurrentCount") >= value) return;
+        s.Set(mission, "CurrentCount", value);
+        Advance(s, mission);
+    }
+
     /// <summary>Missions whose count is an absolute value (player rank, total power): the count becomes the value.</summary>
     public void SetCount(PlayerState s, MissionCondition condition, long value, long? targetId = null)
     {
-        foreach (var mission in s.All("Mission").ToList())
+        if (value <= 0) return;
+        foreach (var (mission, master) in Active(s, condition))
         {
-            var master = data.Row("MissionMaster", s.GetL(mission, "MissionMasterId"));
-            if (master is null || GameData.L(master["ConditionType"]) != (long)condition) continue;
             if (condition == MissionCondition.SpecificLocationStageClear) { if (StageLocation(master) != targetId) continue; }
             else if (targetId is not null && GameData.LN(master["TargetId"]) is { } tg && tg != targetId) continue;
-            if (s.GetL(mission, "CurrentCount") >= value) continue;
-            s.Set(mission, "CurrentCount", value);
-            Advance(s, mission);
+            Reach(s, mission, value);
         }
     }
 
@@ -92,11 +201,10 @@ public sealed class MissionService(GameData data)
 
         var cleared = (int)s.GetL(mission, "ClearedStageOrder");
         var count = s.GetL(mission, "CurrentCount");
-        while (cleared < stages.Count && count >= GameData.L(stages[cleared]["StageGoalValue"]))
-        {
-            s.Notify(new object[] { MissionClearedNotification, new object[] { mid, GameData.L(stages[cleared]["Id"]) } });
-            cleared++;
-        }
+        var before = cleared;
+        while (cleared < stages.Count && count >= GameData.L(stages[cleared]["StageGoalValue"])) cleared++;
+        if (cleared > before) // several stages at once show one message
+            s.Notify(new object[] { MissionClearedNotification, new object[] { mid, GameData.L(stages[cleared - 1]["Id"]) } });
 
         s.Set(mission, "ClearedStageOrder", cleared);
         Refresh(s, mission, stages);

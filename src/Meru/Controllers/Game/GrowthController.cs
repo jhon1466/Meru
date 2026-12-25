@@ -102,6 +102,7 @@ public sealed class GrowthController(IServiceProvider services, LevelLinkService
             s.Set(t, "CharacterMasterId", null);
             s.Set(t, "MemoryMasterId", null);
         }
+        Missions.Progress(s, MissionCondition.SetProfileIcon, 1);
         return True;
     }, ct);
 

@@ -53,6 +53,8 @@ public sealed class UnlocksController(IServiceProvider services) : GameControlle
         if (costs.Count == 0) throw new GameRuleException("Nivel máximo.");
         foreach (var c in costs) PayItem(s, GameData.L(c["ItemMasterId"]), GameData.L(c["Quantity"]));
         s.Set(a, "Level", next);
+        Missions.Progress(s, MissionCondition.SchoolLevelEnhanceCount, 1);
+        Missions.Progress(s, m["CharacterType"] is not null ? MissionCondition.EnhanceAnyTypeSchoolLevel : MissionCondition.EnhanceAnyAttributeSchoolLevel, 1);
         return True;
     }, ct);
 
@@ -89,6 +91,7 @@ public sealed class UnlocksController(IServiceProvider services) : GameControlle
             s.Set(t, "CharacterMasterId", QueryLong("characterMasterId"));
             s.Set(t, "MemoryMasterId", null);
         }
+        Missions.Progress(s, MissionCondition.SetProfileIcon, 1);
         return True;
     }, ct);
 
@@ -101,6 +104,7 @@ public sealed class UnlocksController(IServiceProvider services) : GameControlle
             s.Set(t, "MemoryMasterId", QueryLong("memoryMasterId"));
             s.Set(t, "CharacterMasterId", null);
         }
+        Missions.Progress(s, MissionCondition.SetProfileIcon, 1);
         return True;
     }, ct);
 

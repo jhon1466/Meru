@@ -95,7 +95,7 @@ public sealed class UpgradeEconomyController(IServiceProvider services) : GameCo
             foreach (var (itemId, qty) in items) PayItem(s, itemId, qty);
 
             s.Set(ch, "CharacterRarity", rarity + 1);
-            Missions.Progress(s, (MissionCondition)55, 1); // ReachedCharacterRarityup
+            Missions.Progress(s, MissionCondition.OverLimitCount, 1); // "Perform a Breakthrough on any character"
             return True;
         }, ct);
     }
@@ -160,6 +160,7 @@ public sealed class UpgradeEconomyController(IServiceProvider services) : GameCo
 
             s.Set(record, "Quantity", s.GetL(record, "Quantity") + qty);
             Missions.Progress(s, (MissionCondition)63, qty); // official daily "Do an item exchange" uses condition 63
+            Missions.Progress(s, MissionCondition.SpecificBuyItem, qty, GameData.L(Data.Row("ExchangeMaster", GameData.L(t["ExchangeMasterId"]))?["Type"])); // TargetId = ExchangeTypes
             return Rewards.Grant(s, (ThingType)GameData.L(t["ThingType"]), GameData.L(t["ThingId"]), (int)(GameData.L(t["ThingQuantity"]) * qty)).ToArray();
         }, ct);
     }
@@ -175,6 +176,18 @@ public sealed class UpgradeEconomyController(IServiceProvider services) : GameCo
             var itemId = L(body[0]);
             var qty = L(body[1]);
             var choice = body.Length > 2 ? body[2] : null;
+            if (qty <= 0) throw new GameRuleException("Cantidad inválida.");
+            if (Data.Rows("ItemMiningBonusMaster").FirstOrDefault(r => GameData.L(r["ItemMasterId"]) == itemId) is { } bonus)
+            {
+                // "Training Report (1 hr)": what mining gives of that thing in those minutes at the current level
+                PayItem(s, itemId, qty);
+                var r = Data.Row("MiningRewardMaster", GameData.L(bonus["MiningRewardMasterId"]))!;
+                var level = s.All("Mining").Select(m => s.GetL(m, "CurrentLevel")).DefaultIfEmpty(1).First();
+                var each = Math.Floor(GameData.D(r["ThingQuantity"]) + GameData.D(r["AdditionalPerLevel"]) * (level - 1))
+                           * GameData.L(bonus["Minutes"]) / Math.Max(1, GameData.L(r["RequiredMinutes"]));
+                Missions.Progress(s, MissionCondition.ConsumeItemCount, qty);
+                return Rewards.Grant(s, (ThingType)GameData.L(r["ThingType"]), GameData.L(r["ThingId"]), (int)Math.Min(int.MaxValue, each * qty)).ToArray();
+            }
             var bundle = Data.Rows("ItemBundleMaster").FirstOrDefault(r => GameData.L(r["ItemMasterId"]) == itemId)
                          ?? throw new GameRuleException("Este objeto todavía no se puede usar en el servidor privado.");
 
