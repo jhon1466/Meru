@@ -1,0 +1,371 @@
+[
+  {
+    "Id": 1,
+    "Name": "Battle Simulation",
+    "Description": "Unlocked: Battle Simulation",
+    "UnlockFunctionType": 1,
+    "JumpType": 8,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"BattleSimulator\",\"Frames\":[{\"Text\":\"picoon! Battle Simulation has been unlocked!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/68\"},{\"Text\":\"Battle Simulation is a place where you defeat enemies and clear stages\\nin MG virtual simulations!\",\"Character\":\"n10001\"},{\"Text\":\"By clearing each level, you can obtain Academy Level enhancement items,\\nLicenses, and more!\",\"Character\":\"n10001\"},{\"Text\":\"Also, by clearing them, you can raise your Commander Rank\\nand Mining Level!\",\"Character\":\"n10001\"},{\"Text\":\"There are 5 types of Simulations prepared in total!\\nGeneral can be challenged anytime, and Students of all Attributes can deploy!\",\"Character\":\"n10001\",\"Position\":-192000,\"Hole1\":{\"Name\":\"guideAllHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Attribute Simulations come in 4 types: Aggressive, Smart, Shy,\\nand Cute, and the types you can challenge vary\\ndepending on the day of the week!\",\"Character\":\"n10001\",\"Position\":192000,\"Hole1\":{\"Name\":\"guideAttributeHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"In each Simulation, you can only deploy Students\\nbelonging to that respective Attribute!\",\"Character\":\"n10001\",\"Position\":192000,\"Hole1\":{\"Name\":\"guideAttributeHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Now then, Master!\\nSimulation Battle... let's go!!\",\"Character\":\"n10001\"}]}]}"
+  },
+  {
+    "Id": 2,
+    "Name": "Attribute Battle Sim.",
+    "Description": "Unlocked: Attribute Battle Sim.",
+    "UnlockFunctionType": 2,
+    "JumpType": 5,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 3,
+    "Name": "Maze Dive",
+    "Description": "Unlocked: Maze Dive",
+    "UnlockFunctionType": 3,
+    "JumpType": 8,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"Maze\",\"Frames\":[{\"Text\":\"picoon! pico will explain this part!\\nNo, please let pico explain it!!!!\",\"Character\":\"n10001\"},{\"Text\":\"Inside the vast Maze, there are still many unexplored areas!\\nTherefore, the route isn't the same every time!!\",\"Character\":\"n10001\"},{\"Text\":\"During exploration, there will be battles with Maze Shifters,\\nand if you successfully clear them out, you can obtain <color=#b500f8>Tatsumiya Ore</color>!!\",\"Character\":\"n10001\"},{\"Text\":\"There is still much about the Maze that remains unsolved!\\nMysterious Item #1! Relics that only demonstrate their true power inside the Maze!!\",\"Character\":\"n10001\"},{\"Text\":\"When you find a Relic along the way, the super high-performance AI will identify its effect!\\nSince there are various effects, choose wisely to make area progression advantageous!\",\"Character\":\"n10001\"},{\"Text\":\"Once you reach a certain depth, please collect the Tatsumiya Ore and come back, okay?\\nStaying inside the Maze for a long time is dangerous!!\",\"Character\":\"n10001\"},{\"Text\":\"In exchange for Tatsumiya Ore, you can <color=#ff1c0b>obtain Student skill enhancement items</color>\\nor <color=#ff1c0b>enhance MG parts</color> to further boost stats!\",\"Character\":\"n10001\"},{\"Text\":\"Oh yes! Starting tomorrow, based on your highest reached area,\\nthe Student Council will hand out daily rewards when you visit Maze Exploration every day♪\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideRewardsHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"As you advance through areas, rewards become more luxurious,\\nso let's explore aiming for deeper areas!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideRewardsHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Finally! I have something important to tell you!\",\"Character\":\"n10001\"},{\"Text\":\"As the Student Council President mentioned earlier,\\ninside the Maze, Students' levels are restricted by Commander Rank!\",\"Character\":\"n10001\",\"Position\":148000,\"Hole1\":{\"Name\":\"guideRankHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"The inside of the Maze is a special environment, so please don't forget\\nthat Master's command is extremely important!!\",\"Character\":\"n10001\",\"Position\":148000,\"Hole1\":{\"Name\":\"guideRankHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"That said, you won't be going deep right from the start,\\nso let's begin in shallow areas to test your skills♪\",\"Character\":\"n10001\",\"Position\":148000},{\"Text\":\"Challenging the deepest part of the unlocked area right away is\\nvery dangerous, so please start from Area 1!\",\"Character\":\"n10001\"}]}],\"EnableAutoPlayUnlockFunction\":1}"
+  },
+  {
+    "Id": 4,
+    "Name": "Exercises",
+    "Description": "Unlocked: Exercises",
+    "UnlockFunctionType": 4,
+    "JumpType": 8,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"Tactic\",\"Frames\":[{\"Text\":\"pico-picopeen!\\nMaster! The time has come to challenge Tactical Drills!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/81\"},{\"Text\":\"Tactical Drills are about how much damage you can deal against guests—\\nsimply put, what's called a Score Attack!\",\"Character\":\"n10001\"},{\"Text\":\"Information on Tactical Drill results is displayed on this panel!\\nSince achievement rewards can be obtained based on your score, aim for a high score!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideScoreAndRewardsHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Tactical Records earned as rewards can be exchanged for Module\\nenhancement materials at the Exchange Shop!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideExchangeHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Since the number of daily deployments is limited to 5,\\nit's recommended to form your team based on the enemy's Attribute!\",\"Character\":\"n10001\"},{\"Text\":\"There are rankings, and by making it onto the leaderboard,\\nyou can get even more Tactical Records, so let's aim for the top ranks!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideRankingHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Alright Master!\\nAim for #1 in the Academy and do your best! Ohh!!\",\"Character\":\"n10001\"}]}]}"
+  },
+  {
+    "Id": 5,
+    "Name": "Extracurricular Activities",
+    "Description": "Unlocked: Extracurricular Activities",
+    "UnlockFunctionType": 5,
+    "JumpType": 8,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 6,
+    "Name": "Date Level",
+    "Description": "Unlocked: Date Level",
+    "UnlockFunctionType": 6,
+    "JumpType": 6,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"SchoolLevel\",\"Frames\":[{\"Text\":\"picoon! It's the Academy Level supported by a super high-performance AI!!\\nTypes and Attributes shared among the Students—no, among all Students in the entire Academy!\\nProviding technical support related to that is what Academy Level is all about!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/68\"},{\"Text\":\"Let's steadily apply upgrades to raise the base level of the entire Academy\\nand support the Students!\",\"Character\":\"n10001\"},{\"Text\":\"It is divided into Types and Attributes,\\nand raising the level will affect the stats\\nof characters of that Type or Attribute!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideCategoriesHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Raising the level of Physical Type will strengthen Physical Type characters,\\nand raising the level of Smart Attribute will strengthen Smart Attribute characters!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideStatusHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Upgrade Kits can be obtained from Simulations, Events,\\nand other sources, so be sure to get them when you find them!\",\"Character\":\"n10001\"}]}]}"
+  },
+  {
+    "Id": 7,
+    "Name": "Groups",
+    "Description": "Unlocked: Groups",
+    "UnlockFunctionType": 8,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"Circle\",\"Frames\":[{\"Text\":\"picoon!\\nThe Circle feature has been unlocked!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/68\"},{\"Text\":\"Join an existing Circle or establish your own!\\nFirst, why not join a Circle recommended by me?\",\"Character\":\"n10001\",\"Position\":372000,\"Hole1\":{\"Name\":\"guideViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"By joining a Circle and accumulating Circle Points, you can exchange them for various items!\\nA youth story spent with Circle members... don't you think that's the best!?\",\"Character\":\"n10001\"},{\"Text\":\"Once you join a Circle, I'll guide you again!\\nFirst, try joining one that catches your interest!\",\"Character\":\"n10001\"}],\"BranchGroup\":1,\"Group\":1},{\"PerformAt\":\"CircleJoined\",\"BranchGroup\":1,\"Group\":2,\"Frames\":[{\"Text\":\"pico-picoon! Congratulations!\\nThis is where the story of Master and the Circle members begins!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/102\"},{\"Text\":\"There are missions for all Circle members to accomplish together!\\nBy completing them, everyone can earn rewards!\",\"Character\":\"n10001\",\"Position\":0,\"Hole1\":{\"Name\":\"guideMissionButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"You can also earn Circle Points, which can only be obtained in Circles!\",\"Character\":\"n10001\",\"Position\":0,\"Hole1\":{\"Name\":\"guideMissionButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Next is about Individual Support!\",\"Character\":\"n10001\",\"Position\":0,\"Hole1\":{\"Name\":\"guideSupportInfoHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Please move over here so I can explain in detail!\",\"Character\":\"n10001\",\"Position\":0,\"Hole1\":{\"Name\":\"guideSupportInfoButtonHole\",\"ArrowDirection\":2}}]},{\"PerformAt\":\"CircleSupportInformation\",\"BranchGroup\":1,\"Group\":2,\"Frames\":[{\"Text\":\"By lending Support Students, you can earn even more Circle Points!\",\"Character\":\"n10001\",\"Position\":-300000,\"Hole1\":{\"Name\":\"guideRentalHole\",\"ArrowDirection\":0,\"Block\":1},\"OrderInLayer\":21},{\"Text\":\"Please take your time to read the details when you have time!\\nSince points can be exchanged for Circle Gacha Tickets,\\nbe sure to get them and try pulling on the Gacha!!\",\"Character\":\"n10001\",\"Position\":180000,\"Hole1\":{\"Name\":\"guideGachaHole\",\"ArrowDirection\":0,\"Block\":1},\"OrderInLayer\":21},{\"Hole1\":{\"Name\":\"guideCloseHole\"},\"OrderInLayer\":21}],\"OnTheWay\":1},{\"PerformAt\":\"CircleCompleteSupportInformation\",\"BranchGroup\":1,\"Group\":2,\"Frames\":[{\"Text\":\"Lending Students can be set from here,\\nso please set Students who seem like they would be helpful!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideSupporterButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Ah, by the way, you can also access the Circle Exchange Shop from here♪\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideExchangeHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Circle info, Circle management, and member lists can be checked from here,\\nso if there's a member you're interested in, why not send a Friend Request!?\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideInfoButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"When Circle vs Circle Conquest Battles are held, you can participate from here too!\\nYou can also check rankings and progress, so please actively participate when it's held!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideBattleHole\",\"Block\":1,\"ArrowDirection\":0}}],\"OnTheWay\":1}]}"
+  },
+  {
+    "Id": 8,
+    "Name": "Overlimit",
+    "Description": "Unlocked: Overlimit",
+    "UnlockFunctionType": 9,
+    "JumpType": 37,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"OverLimit\",\"Frames\":[{\"Text\":\"picoon! A Student's level has reached the maximum level!\\nTo break through the limit, let's designate 5 Students as the Base Level\\nand perform enhancement!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/68\"},{\"Text\":\"The level cap that can be enhanced with Overlimit\\nincreases along with the growth in the number of Students you possess!\",\"Character\":\"n10001\"},{\"Text\":\"For characters set in slots,\\nthe rules are exactly the same as with Level Link!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Students assigned to slots will become the same level as the Base Characters,\\nbut you won't be able to raise their levels individually\\nor reset them!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"If you don't have enough slots,\\nplease unlock the locked slots!\",\"Character\":\"n10001\"},{\"Text\":\"When raising the Overlimit level,\\nplease perform the enhancement using the Enhancement button at the bottom right!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideOverLimitButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Now, let's go together beyond the limit!!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideOverLimitButtonHole\",\"Block\":1,\"ArrowDirection\":0}}]}]}"
+  },
+  {
+    "Id": 9,
+    "Name": "Wishlist",
+    "Description": "Unlocked: Wishlist",
+    "UnlockFunctionType": 10,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"WishList\",\"Frames\":[{\"Text\":\"picoon!! Master!!\\nThe Wishlist has been unlocked, so let's take a look right away!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/81\"},{\"Hole1\":{\"Name\":\"guideWishListButtonHole\"}}]},{\"PerformAt\":\"WishListWindow\",\"Frames\":[{\"Text\":\"With the Wishlist, you can narrow down the Students summoned from the Gacha!\",\"Character\":\"n10001\",\"OrderInLayer\":21},{\"Text\":\"For the 4 Attributes of Aggressive, Smart, Shy, and Cute, you can set Students in 4 slots each!\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideAttributeHole\",\"Block\":1,\"ArrowDirection\":0},\"OrderInLayer\":21},{\"Text\":\"For the 2 Attributes of Comical and Clever, you can set Students in 1 slot each!\\nBe proactive in setting the Students you're aiming for!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAdditionalAttributeHole\",\"Block\":1,\"ArrowDirection\":0},\"OrderInLayer\":21}]}],\"EnableAutoPlayUnlockFunction\":1}"
+  },
+  {
+    "Id": 10,
+    "Name": "Customize Gear",
+    "Description": "Unlocked: Customize Gear",
+    "UnlockFunctionType": 11,
+    "JumpType": 7,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 11,
+    "Name": "Main Quest HARD",
+    "Description": "Unlocked: Main Quest HARD",
+    "UnlockFunctionType": 12,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 12,
+    "Name": "Date Spot",
+    "Description": "Unlocked: Date Spot",
+    "UnlockFunctionType": 13,
+    "JumpType": 38,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"Spot\",\"Frames\":[{\"Text\":\"pico-picoon!\\nAt Academy Spots, you can raise Affection through conversations\\nwith Students in various areas of the Academy City!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/102\",\"Hole1\":{\"Name\":\"guideAreaHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"When there's a Student you really want to meet, make use of Meet-ups!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Hole1\":{\"Name\":\"guideButtonHole\"}}]},{\"PerformAt\":\"SpotCharacterSelection\",\"Frames\":[{\"Text\":\"With Meet-ups, the Student you arranged to meet will definitely come to the area the next day!\\nYou can set up Meet-ups with up to 3 Students!\",\"Character\":\"n10001\"}]}],\"EnableAutoPlayUnlockFunction\":1}"
+  },
+  {
+    "Id": 13,
+    "Name": "Battle Skip",
+    "Description": "Unlocked: Battle Skip",
+    "UnlockFunctionType": 14,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 14,
+    "Name": "Level Link",
+    "Description": "Unlocked: Level Link",
+    "UnlockFunctionType": 15,
+    "JumpType": 38,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"LevelLink\",\"Frames\":[{\"Text\":\"picoon! With Level Link, you can synchronize the level of designated Students\\nto match the Base Level!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/68\"},{\"Text\":\"The 5 highest-level Students will be automatically placed,\\nand the lowest level among those placed Students\\nbecomes the Base Level.\",\"Character\":\"n10001\",\"Position\":0,\"Hole1\":{\"Name\":\"guideSlotHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Students assigned to slots will have their level raised to the Base Level,\\nbut you won't be able to raise their levels individually or reset them,\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"So if you want to raise their level individually, please remove them from the slot first!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"If you don't have enough slots, please unlock the locked slots!\",\"Character\":\"n10001\"},{\"Text\":\"If you want to evenly raise the level of the benchmark characters,\\nyou can raise them all at once from here!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideEnhanceButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Please try using it if leveling up each character individually is too much trouble!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideEnhanceButtonHole\",\"Block\":1,\"ArrowDirection\":0}}]}]}"
+  },
+  {
+    "Id": 15,
+    "Name": "Module",
+    "Description": "Unlocked: Module",
+    "UnlockFunctionType": 16,
+    "JumpType": 7,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 16,
+    "Name": "Quest Prep",
+    "Description": "Unlocked: Quest Prep",
+    "UnlockFunctionType": 17,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"QuestPreparation\",\"Frames\":[{\"Text\":\"pico-picoon! Oh my, do you need pico's power!?\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/102\"},{\"Text\":\"Ahem! Then let me explain Quest Preparation once again!\\nFirst, we'll optimize the squad formation of Students and Memories based on enemy info!\",\"Character\":\"n10001\"},{\"Text\":\"If you leave it to me, a super high-performance AI will come up with the formation, so\\nplease press this Auto-Formation button and choose from 3 types!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAutoHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"You can choose Auto-Formation for Firepower Type, Defense Type, or Balanced Type, but if you're in doubt, go with Balanced Type!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAutoHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"But you never know!!\\nAs my learning progresses, I might be able to support you even more!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideMemoryHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"You create Memories bit by bit through episodes with Students and daily life♪\\nMaster's story starts here! The memories start here too!\",\"Character\":\"n10001\"},{\"Text\":\"And if you like a formation, you can\\n<color=#0096ff>save</color> or <color=#ff1c0b>load</color> formation details from the Formation List!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guidePartyList\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"That's all for the preparation screen explanation!\\nOnce you're ready, let's deploy!\",\"Character\":\"n10001\"}]}]}"
+  },
+  {
+    "Id": 17,
+    "Name": "Squad",
+    "Description": "Unlocked: Squad",
+    "UnlockFunctionType": 18,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 18,
+    "Name": "Mining",
+    "Description": "Unlocked: Mining",
+    "UnlockFunctionType": 19,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 19,
+    "Name": "VIP Rank",
+    "Description": "Unlocked: VIP Rank",
+    "UnlockFunctionType": 20,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"Vip\",\"Frames\":[{\"Text\":\"pico-picoon! Did VIP Rank catch your interest!?\\nAt higher VIP Ranks, you can obtain perks and rewards corresponding to your rank!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/102\"},{\"Text\":\"VIP Rank increases by making purchases in the Shop!\\nHere are the main perks! I'll explain each of them!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guidePerkHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"The amount of funds obtained from Mining will increase!\\nSince it's an AFK reward you can claim every day, every little bit adds up!!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideMoneyPerkHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"In addition, the amount of Training Reports obtained!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideTrainingReportPerkHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"And the amount of Technical Reports obtained!\\nThe efficiency of obtaining items indispensable for character growth will increase!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideTechnicalReportPerkHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Even if you miss a daily login bonus, don't worry!\\nThere's also an increase in missed login compensation claim attempts!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideLoginBonusPerkHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"The number of quick claim attempts for Mining will also\\nincrease as you raise your VIP Rank!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideMiningPerkHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Weekly perks reset every Monday at 5:00,\\nso make sure to claim them so you don't forget!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideWeeklyPerkHole\",\"Block\":1,\"ArrowDirection\":0},\"Hole2\":{\"Name\":\"guideWeeklyProductHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Making purchases will permanently enhance Master's support,\\nbut please view this as an added bonus for shopping!!\",\"Character\":\"n10001\"},{\"Text\":\"May Master's shopping experience be even more comfortable!\\nIf you ever run into trouble, please call for me!!\",\"Character\":\"n10001\"}],\"CallbackAtStart\":\"GUIDE_DisableScroll\",\"CallbackAtEnd\":\"GUIDE_EnableScroll\"}],\"EnableAutoPlayUnlockFunction\":1}"
+  },
+  {
+    "Id": 20,
+    "Name": "Student Info",
+    "Description": "Unlocked: Student Info",
+    "UnlockFunctionType": 21,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 21,
+    "Name": "Breakthrough",
+    "Description": "Unlocked: Breakthrough",
+    "UnlockFunctionType": 22,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 22,
+    "Name": "Skill Power-Up",
+    "Description": "Unlocked: Skill Power-Up",
+    "UnlockFunctionType": 23,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 23,
+    "Name": "Affection",
+    "Description": "Unlocked: Affection",
+    "UnlockFunctionType": 24,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"Affection\",\"Frames\":[{\"Text\":\"picoon! About Affection!\\nFirst, you can select and give gifts from here!\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/68\",\"Hole1\":{\"Name\":\"guideItemViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"By giving gifts, you can raise Affection and weave episodes with the Students!\",\"Character\":\"n10001\"},{\"Text\":\"If you don't know what to give, Master, just rely on pico!\",\"Character\":\"n10001\"},{\"Text\":\"If you leave it to pico with 'Auto', I'll prioritize what the Student likes\\nand select gifts to raise Affection by 1 tier!!\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAutoPresentHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"Now, let's send Master's feelings along with the gifts!\",\"Character\":\"n10001\"}]}]}"
+  },
+  {
+    "Id": 24,
+    "Name": "7-Day Mission",
+    "Description": "Unlocked: 7-Day Mission",
+    "UnlockFunctionType": 25,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 25,
+    "Name": "Group Battle",
+    "Description": "Unlocked: Group Battle",
+    "UnlockFunctionType": 26,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 26,
+    "Name": "Memory",
+    "Description": "Unlocked: Memory slot",
+    "UnlockFunctionType": 27,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 27,
+    "Name": "Memory",
+    "Description": "Memory slot increased by 1",
+    "UnlockFunctionType": 28,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 28,
+    "Name": "Memory",
+    "Description": "Memory slot increased by 1",
+    "UnlockFunctionType": 29,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 29,
+    "Name": "Memory",
+    "Description": "Memory slot increased by 1",
+    "UnlockFunctionType": 30,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 30,
+    "Name": "Memory",
+    "Description": "Memory slot increased by 1",
+    "UnlockFunctionType": 31,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 31,
+    "Name": "Memory",
+    "Description": "Memory slot increased by 1",
+    "UnlockFunctionType": 32,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 32,
+    "Name": "Battle Speed ​​Changer",
+    "Description": "Unlocked: Battle Speed ​​Changer",
+    "UnlockFunctionType": 33,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 33,
+    "Name": "Battle Camera Angle",
+    "Description": "Unlocked: Battle Camera Angle",
+    "UnlockFunctionType": 34,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 34,
+    "Name": "Cockpit Camera",
+    "Description": "Unlocked: Cockpit Camera",
+    "UnlockFunctionType": 35,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 35,
+    "Name": "Events",
+    "Description": "Unlocked: Events",
+    "UnlockFunctionType": 36,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 36,
+    "Name": "MG Comp.",
+    "Description": "Unlocked: MG Comp.",
+    "UnlockFunctionType": 37,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 37,
+    "Name": "Uncharted Area",
+    "Description": "Unlocked: Uncharted Area",
+    "UnlockFunctionType": 38,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 38,
+    "Name": "P-1 Grand Prix",
+    "Description": "Unlocked: P-1 Grand Prix",
+    "UnlockFunctionType": 39,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 39,
+    "Name": "Skip Exercise (First Time)",
+    "Description": "Unlocked: Skip Exercise (First Time)",
+    "UnlockFunctionType": 40,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 40,
+    "Name": "Joint Tactical Drill",
+    "Description": "【Joint Tactical Drill】has been unlocked!",
+    "UnlockFunctionType": 41,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  },
+  {
+    "Id": 41,
+    "Name": "Eve Festival MG Zenya Cider",
+    "Description": "[Eve Festival Event] unlocked!",
+    "UnlockFunctionType": 42,
+    "JumpType": null,
+    "JumpTargetId": null,
+    "EffectJson": ""
+  }
+]

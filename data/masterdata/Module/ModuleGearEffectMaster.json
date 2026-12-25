@@ -1,0 +1,218 @@
+[
+  {
+    "Id": 11,
+    "ModuleGearMasterId": 1,
+    "EffectValue": 0.085,
+    "Rank": 1
+  },
+  {
+    "Id": 12,
+    "ModuleGearMasterId": 1,
+    "EffectValue": 0.08,
+    "Rank": 2
+  },
+  {
+    "Id": 13,
+    "ModuleGearMasterId": 1,
+    "EffectValue": 0.0725,
+    "Rank": 3
+  },
+  {
+    "Id": 14,
+    "ModuleGearMasterId": 1,
+    "EffectValue": 0.065,
+    "Rank": 4
+  },
+  {
+    "Id": 15,
+    "ModuleGearMasterId": 1,
+    "EffectValue": 0.05,
+    "Rank": 5
+  },
+  {
+    "Id": 21,
+    "ModuleGearMasterId": 2,
+    "EffectValue": 0.0333,
+    "Rank": 1
+  },
+  {
+    "Id": 22,
+    "ModuleGearMasterId": 2,
+    "EffectValue": 0.0275,
+    "Rank": 2
+  },
+  {
+    "Id": 23,
+    "ModuleGearMasterId": 2,
+    "EffectValue": 0.0216,
+    "Rank": 3
+  },
+  {
+    "Id": 24,
+    "ModuleGearMasterId": 2,
+    "EffectValue": 0.0158,
+    "Rank": 4
+  },
+  {
+    "Id": 25,
+    "ModuleGearMasterId": 2,
+    "EffectValue": 0.01,
+    "Rank": 5
+  },
+  {
+    "Id": 31,
+    "ModuleGearMasterId": 3,
+    "EffectValue": 0.0333,
+    "Rank": 1
+  },
+  {
+    "Id": 32,
+    "ModuleGearMasterId": 3,
+    "EffectValue": 0.0275,
+    "Rank": 2
+  },
+  {
+    "Id": 33,
+    "ModuleGearMasterId": 3,
+    "EffectValue": 0.0216,
+    "Rank": 3
+  },
+  {
+    "Id": 34,
+    "ModuleGearMasterId": 3,
+    "EffectValue": 0.0158,
+    "Rank": 4
+  },
+  {
+    "Id": 35,
+    "ModuleGearMasterId": 3,
+    "EffectValue": 0.01,
+    "Rank": 5
+  },
+  {
+    "Id": 41,
+    "ModuleGearMasterId": 4,
+    "EffectValue": 0.0333,
+    "Rank": 1
+  },
+  {
+    "Id": 42,
+    "ModuleGearMasterId": 4,
+    "EffectValue": 0.0275,
+    "Rank": 2
+  },
+  {
+    "Id": 43,
+    "ModuleGearMasterId": 4,
+    "EffectValue": 0.0216,
+    "Rank": 3
+  },
+  {
+    "Id": 44,
+    "ModuleGearMasterId": 4,
+    "EffectValue": 0.0158,
+    "Rank": 4
+  },
+  {
+    "Id": 45,
+    "ModuleGearMasterId": 4,
+    "EffectValue": 0.01,
+    "Rank": 5
+  },
+  {
+    "Id": 51,
+    "ModuleGearMasterId": 5,
+    "EffectValue": 0.072,
+    "Rank": 1
+  },
+  {
+    "Id": 52,
+    "ModuleGearMasterId": 5,
+    "EffectValue": 0.06,
+    "Rank": 2
+  },
+  {
+    "Id": 53,
+    "ModuleGearMasterId": 5,
+    "EffectValue": 0.045,
+    "Rank": 3
+  },
+  {
+    "Id": 54,
+    "ModuleGearMasterId": 5,
+    "EffectValue": 0.035,
+    "Rank": 4
+  },
+  {
+    "Id": 55,
+    "ModuleGearMasterId": 5,
+    "EffectValue": 0.02,
+    "Rank": 5
+  },
+  {
+    "Id": 61,
+    "ModuleGearMasterId": 6,
+    "EffectValue": 0.07,
+    "Rank": 1
+  },
+  {
+    "Id": 62,
+    "ModuleGearMasterId": 6,
+    "EffectValue": 0.06,
+    "Rank": 2
+  },
+  {
+    "Id": 63,
+    "ModuleGearMasterId": 6,
+    "EffectValue": 0.048,
+    "Rank": 3
+  },
+  {
+    "Id": 64,
+    "ModuleGearMasterId": 6,
+    "EffectValue": 0.035,
+    "Rank": 4
+  },
+  {
+    "Id": 65,
+    "ModuleGearMasterId": 6,
+    "EffectValue": 0.02,
+    "Rank": 5
+  },
+  {
+    "Id": 71,
+    "ModuleGearMasterId": 7,
+    "EffectValue": 0.165,
+    "Rank": 1
+  },
+  {
+    "Id": 72,
+    "ModuleGearMasterId": 7,
+    "EffectValue": 0.14,
+    "Rank": 2
+  },
+  {
+    "Id": 73,
+    "ModuleGearMasterId": 7,
+    "EffectValue": 0.115,
+    "Rank": 3
+  },
+  {
+    "Id": 74,
+    "ModuleGearMasterId": 7,
+    "EffectValue": 0.085,
+    "Rank": 4
+  },
+  {
+    "Id": 75,
+    "ModuleGearMasterId": 7,
+    "EffectValue": 0.05,
+    "Rank": 5
+  },
+  {
+    "Id": 81,
+    "ModuleGearMasterId": 8,
+    "EffectValue": 0,
+    "Rank": 0
+  }
+]

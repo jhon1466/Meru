@@ -1,0 +1,41 @@
+[
+  {
+    "Id": 1,
+    "EventMasterId": 6004,
+    "GrandPrixScheduleGroupMasterId": 100,
+    "EpisodeMasterId": 300901,
+    "RewardPackageId": 50000,
+    "GroupCount": 10,
+    "ItemMasterId": 110022,
+    "BetHighRate": 1.8,
+    "BetLowRate": 1.2,
+    "GrandPrixPhaseRewardGroupMasterId": 100,
+    "OutrightBetItemMasterId": null
+  },
+  {
+    "Id": 2,
+    "EventMasterId": 6006,
+    "GrandPrixScheduleGroupMasterId": 101,
+    "EpisodeMasterId": 300901,
+    "RewardPackageId": 50000,
+    "GroupCount": 10,
+    "ItemMasterId": 110022,
+    "BetHighRate": 1.8,
+    "BetLowRate": 1.2,
+    "GrandPrixPhaseRewardGroupMasterId": 101,
+    "OutrightBetItemMasterId": null
+  },
+  {
+    "Id": 3,
+    "EventMasterId": 6009,
+    "GrandPrixScheduleGroupMasterId": 102,
+    "EpisodeMasterId": 300901,
+    "RewardPackageId": 50000,
+    "GroupCount": 10,
+    "ItemMasterId": 110022,
+    "BetHighRate": 1.8,
+    "BetLowRate": 1.2,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "OutrightBetItemMasterId": 110038
+  }
+]

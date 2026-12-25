@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 1,
+    "Title": "Attrib. DMG+",
+    "EffectType": 2
+  },
+  {
+    "Id": 2,
+    "Title": "HP+",
+    "EffectType": 3
+  },
+  {
+    "Id": 3,
+    "Title": "ATK+",
+    "EffectType": 4
+  },
+  {
+    "Id": 4,
+    "Title": "DEF+",
+    "EffectType": 5
+  },
+  {
+    "Id": 5,
+    "Title": "SPD+",
+    "EffectType": 6
+  },
+  {
+    "Id": 6,
+    "Title": "CRT+",
+    "EffectType": 7
+  },
+  {
+    "Id": 7,
+    "Title": "CRT DMG+",
+    "EffectType": 8
+  },
+  {
+    "Id": 8,
+    "Title": "None",
+    "EffectType": 1
+  }
+]

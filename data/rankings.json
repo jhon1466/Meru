@@ -1,0 +1,2704 @@
+[
+ {
+  "Id": 11,
+  "Category": 1,
+  "Title": "PWR",
+  "SubTitle": "PWR",
+  "Attribute": 99,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach PWR: 5,500,000",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach PWR: 6,000,000",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach PWR: 6,500,000",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach PWR: 7,000,000",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Reach PWR: 7,500,000",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Reach PWR: 8,000,000",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Reach PWR: 8,500,000",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Reach PWR: 9,000,000",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Reach PWR: 10,000,000",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Reach PWR: 11,000,000",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Reach PWR: 12,000,000",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Reach PWR: 13,000,000",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Reach PWR: 14,000,000",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Reach PWR: 15,000,000",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Reach PWR: 16,000,000",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Reach PWR: 17,000,000",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Reach PWR: 18,000,000",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Reach PWR: 19,000,000",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Reach PWR: 20,000,000",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Reach PWR: 22,000,000",
+    "Target": 22000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Reach PWR: 24,000,000",
+    "Target": 24000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Reach PWR: 26,000,000",
+    "Target": 26000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Reach PWR: 28,000,000",
+    "Target": 28000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Reach PWR: 30,000,000",
+    "Target": 30000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 36,
+    "Description": "Reach PWR: 32,000,000",
+    "Target": 32000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 37,
+    "Description": "Reach PWR: 34,000,000",
+    "Target": 34000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 38,
+    "Description": "Reach PWR: 36,000,000",
+    "Target": 36000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 39,
+    "Description": "Reach PWR: 38,000,000",
+    "Target": 38000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 40,
+    "Description": "Reach PWR: 40,000,000",
+    "Target": 40000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 41,
+    "Description": "Reach PWR: 42,000,000",
+    "Target": 42000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 42,
+    "Description": "Reach PWR: 44,000,000",
+    "Target": 44000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 43,
+    "Description": "Reach PWR: 46,000,000",
+    "Target": 46000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 44,
+    "Description": "Reach PWR: 48,000,000",
+    "Target": 48000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 45,
+    "Description": "Reach PWR: 50,000,000",
+    "Target": 50000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 46,
+    "Description": "Reach PWR: 52,000,000",
+    "Target": 52000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 47,
+    "Description": "Reach PWR: 54,000,000",
+    "Target": 54000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 48,
+    "Description": "Reach PWR: 56,000,000",
+    "Target": 56000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 49,
+    "Description": "Reach PWR: 58,000,000",
+    "Target": 58000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 50,
+    "Description": "Reach PWR: 60,000,000",
+    "Target": 60000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 51,
+    "Description": "Reach 62,000,000 Total Power.",
+    "Target": 62000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 52,
+    "Description": "Reach 64,000,000 Total Power.",
+    "Target": 64000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 53,
+    "Description": "Reach 66,000,000 Total Power.",
+    "Target": 66000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 54,
+    "Description": "Reach 68,000,000 Total Power.",
+    "Target": 68000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 55,
+    "Description": "Reach 70,000,000 Total Power.",
+    "Target": 70000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 56,
+    "Description": "Reach 72,000,000 Total Power.",
+    "Target": 72000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 57,
+    "Description": "Reach 74,000,000 Total Power.",
+    "Target": 74000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 58,
+    "Description": "Reach 76,000,000 Total Power.",
+    "Target": 76000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 59,
+    "Description": "Reach 78,000,000 Total Power.",
+    "Target": 78000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 60,
+    "Description": "Reach 80,000,000 Total Power.",
+    "Target": 80000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 61,
+    "Description": "Reach 82,000,000 Total Power.",
+    "Target": 82000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 62,
+    "Description": "Reach 84,000,000 Total Power.",
+    "Target": 84000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 63,
+    "Description": "Reach 86,000,000 Total Power.",
+    "Target": 86000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 64,
+    "Description": "Reach 88,000,000 Total Power.",
+    "Target": 88000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 65,
+    "Description": "Reach 90,000,000 Total Power.",
+    "Target": 90000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 66,
+    "Description": "Reach 92,000,000 Total Power.",
+    "Target": 92000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 67,
+    "Description": "Reach 94,000,000 Total Power.",
+    "Target": 94000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 68,
+    "Description": "Reach 96,000,000 Total Power.",
+    "Target": 96000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 69,
+    "Description": "Reach 98,000,000 Total Power.",
+    "Target": 98000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 70,
+    "Description": "Reach 100,000,000 Total Power.",
+    "Target": 100000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 71,
+    "Description": "Reach 102,000,000 Total Power.",
+    "Target": 102000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 72,
+    "Description": "Reach 104,000,000 Total Power.",
+    "Target": 104000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 73,
+    "Description": "Reach 106,000,000 Total Power.",
+    "Target": 106000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 74,
+    "Description": "Reach 108,000,000 Total Power.",
+    "Target": 108000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 75,
+    "Description": "Reach 110,000,000 Total Power.",
+    "Target": 110000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 76,
+    "Description": "Reach 112,000,000 Total Power.",
+    "Target": 112000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 77,
+    "Description": "Reach 114,000,000 Total Power.",
+    "Target": 114000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 78,
+    "Description": "Reach 116,000,000 Total Power.",
+    "Target": 116000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 79,
+    "Description": "Reach 118,000,000 Total Power.",
+    "Target": 118000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 80,
+    "Description": "Reach 120,000,000 Total Power.",
+    "Target": 120000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 81,
+    "Description": "Raise Total Power to 122,000,000.",
+    "Target": 122000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 82,
+    "Description": "Raise Total Power to 124,000,000.",
+    "Target": 124000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 83,
+    "Description": "Raise Total Power to 126,000,000.",
+    "Target": 126000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 84,
+    "Description": "Raise Total Power to 128,000,000.",
+    "Target": 128000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 85,
+    "Description": "Raise Total Power to 130,000,000.",
+    "Target": 130000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 21,
+  "Category": 2,
+  "Title": "Maze Quest: Hard",
+  "SubTitle": "Maze Quest: Hard",
+  "Attribute": null,
+  "LocationMasterId": 10002,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Main Quest Hard 1-1 (1-20)",
+    "Target": 20,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Main Quest Hard 1-2 (2-20)",
+    "Target": 40,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Main Quest Hard 1-3 (3-20)",
+    "Target": 60,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Main Quest Hard 2-1 (4-20)",
+    "Target": 80,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Main Quest Hard 2-2 (5-20)",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Main Quest Hard 2-3 (6-20)",
+    "Target": 120,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Main Quest Hard 3-1 (7-20)",
+    "Target": 140,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Main Quest Hard 3-2 (8-20)",
+    "Target": 160,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Main Quest Hard 3-3 (9-20)",
+    "Target": 180,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Main Quest Hard 4-1 (10-20)",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Clear Main Quest Hard 4-2 (11-20)",
+    "Target": 220,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Clear Main Quest Hard 4-3 (12-20)",
+    "Target": 240,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Clear Main Quest Hard 5-1 (13-20)",
+    "Target": 260,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Clear Main Quest Hard 5-2 (14-20)",
+    "Target": 280,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Clear Main Quest Hard 5-3 (15-20)",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Clear Main Quest Hard 6-1 (16-20)",
+    "Target": 320,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Clear Main Quest Hard 6-2 (17-20)",
+    "Target": 340,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Clear Main Quest Hard 6-3 (18-20)",
+    "Target": 360,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Clear Main Quest Hard 7-1 (19-20)",
+    "Target": 380,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Clear Main Quest Hard 7-2 (20-20)",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Clear Main Quest Hard 7-3 (21-20)",
+    "Target": 420,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Clear Main Quest Hard Chapter 8, Section 1 (22-20).",
+    "Target": 440,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Clear Main Quest Hard Chapter 8, Section 2 (23-20).",
+    "Target": 460,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Clear Main Quest Hard Chapter 8, Section 3 (24-20).",
+    "Target": 480,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Clear Main Quest Hard Chapter 9, Section 1 (25-20).",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Clear Main Quest Hard Chapter 9, Section 2 (26-20).",
+    "Target": 520,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Clear Main Quest - Hard 9-3 (27-20).",
+    "Target": 540,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Clear Main Quest - Hard 28-16 (Ch. 10, Sec. 1).",
+    "Target": 556,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Clear Main Quest - Hard 29-4 (Ch. 10, Sec. 2).",
+    "Target": 560,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Clear Main Quest - Hard 30-10 (Ch. 10, Sec. 3).",
+    "Target": 570,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Clear Main Quest - Hard 31-11 (EP Part 1).",
+    "Target": 581,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Clear Main Quest - Hard 32-19 (EP Part 2).",
+    "Target": 600,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 31,
+  "Category": 3,
+  "Title": "Maze Dive",
+  "SubTitle": "Maze Dive",
+  "Attribute": null,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Maze Dive Area 50",
+    "Target": 50,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Maze Dive Area 100",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Maze Dive Area 150",
+    "Target": 150,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Maze Dive Area 200",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Maze Dive Area 250",
+    "Target": 250,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Maze Dive Area 300",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Maze Dive Area 330",
+    "Target": 330,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Maze Area 400.",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Maze Dive Area 450.",
+    "Target": 450,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Maze Dive Area 500.",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 41,
+  "Category": 4,
+  "Title": "Attribute PWR",
+  "SubTitle": "Attribute PWR: Aggressive",
+  "Attribute": 1,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach Aggressive PWR: 100,000",
+    "Target": 100000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Reach Aggressive PWR: 200,000",
+    "Target": 200000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach Aggressive PWR: 300,000",
+    "Target": 300000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach Aggressive PWR: 400,000",
+    "Target": 400000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach Aggressive PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach Aggressive PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach Aggressive PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach Aggressive PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach Aggressive PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach Aggressive PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach Aggressive PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach Aggressive PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach Aggressive PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach Aggressive PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach Aggressive PWR: 5,500,000",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Reach Aggressive PWR: 6,000,000",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Reach Aggressive PWR: 6,500,000",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Reach Aggressive PWR: 7,000,000",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Reach Aggressive PWR: 7,500,000",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Reach Aggressive PWR: 8,000,000",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Reach Aggressive PWR: 8,500,000",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Reach Aggressive PWR: 9,000,000",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Reach Aggressive PWR: 9,500,000",
+    "Target": 9500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Reach Aggressive PWR: 10,000,000",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Reach Aggressive PWR: 11,000,000",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Reach Aggressive PWR: 12,000,000",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Raise Aggressive Total Power to 13,000,000.",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Raise Aggressive Total Power to 14,000,000.",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Raise Aggressive Total Power to 15,000,000.",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Raise Aggressive Total Power to 16,000,000.",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Raise Aggressive Total Power to 17,000,000.",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Raise Aggressive Total Power to 18,000,000.",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Raise Aggressive Total Power to 19,000,000.",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Raise Aggressive Total Power to 20,000,000.",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Raise Aggressive Total Power to 21,000,000.",
+    "Target": 21000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 36,
+    "Description": "Raise Aggressive Total Power to 22,000,000.",
+    "Target": 22000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 37,
+    "Description": "Raise Aggressive Total Power to 23,000,000.",
+    "Target": 23000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 38,
+    "Description": "Raise Aggressive Total Power to 24,000,000.",
+    "Target": 24000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 39,
+    "Description": "Raise Aggressive Total Power to 25,000,000.",
+    "Target": 25000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 40,
+    "Description": "Raise Aggressive Total Power to 26,000,000.",
+    "Target": 26000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 41,
+    "Description": "Raise Aggressive Total Power to 27,000,000.",
+    "Target": 27000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 42,
+    "Description": "Raise Aggressive Total Power to 28,000,000.",
+    "Target": 28000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 43,
+    "Description": "Raise Aggressive Total Power to 29,000,000.",
+    "Target": 29000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 44,
+    "Description": "Raise Aggressive Total Power to 30,000,000.",
+    "Target": 30000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 42,
+  "Category": 4,
+  "Title": "Attribute PWR",
+  "SubTitle": "Attribute PWR: Smart",
+  "Attribute": 2,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach Smart PWR: 100,000",
+    "Target": 100000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Reach Smart PWR: 200,000",
+    "Target": 200000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach Smart PWR: 300,000",
+    "Target": 300000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach Smart PWR: 400,000",
+    "Target": 400000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach Smart PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach Smart PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach Smart PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach Smart PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach Smart PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach Smart PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach Smart PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach Smart PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach Smart PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach Smart PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach Smart PWR: 5,500,000",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Reach Smart PWR: 6,000,000",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Reach Smart PWR: 6,500,000",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Reach Smart PWR: 7,000,000",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Reach Smart PWR: 7,500,000",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Reach Smart PWR: 8,000,000",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Reach Smart PWR: 8,500,000",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Reach Smart PWR: 9,000,000",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Reach Smart PWR: 9,500,000",
+    "Target": 9500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Reach Smart PWR: 10,000,000",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Reach Smart PWR: 11,000,000",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Reach Smart PWR: 12,000,000",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Raise Smart Total Power to 13,000,000.",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Raise Smart Total Power to 14,000,000.",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Raise Smart Total Power to 15,000,000.",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Raise Smart Total Power to 16,000,000.",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Raise Smart Total Power to 17,000,000.",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Raise Smart Total Power to 18,000,000.",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Raise Smart Total Power to 19,000,000.",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Raise Smart Total Power to 20,000,000.",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Raise Smart Total Power to 21,000,000.",
+    "Target": 21000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 36,
+    "Description": "Raise Smart Total Power to 22,000,000.",
+    "Target": 22000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 37,
+    "Description": "Raise Smart Total Power to 23,000,000.",
+    "Target": 23000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 38,
+    "Description": "Raise Smart Total Power to 24,000,000.",
+    "Target": 24000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 39,
+    "Description": "Raise Smart Total Power to 25,000,000.",
+    "Target": 25000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 40,
+    "Description": "Raise Smart Total Power to 26,000,000.",
+    "Target": 26000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 41,
+    "Description": "Raise Smart Total Power to 27,000,000.",
+    "Target": 27000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 42,
+    "Description": "Raise Smart Total Power to 28,000,000.",
+    "Target": 28000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 43,
+    "Description": "Raise Smart Total Power to 29,000,000.",
+    "Target": 29000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 44,
+    "Description": "Raise Smart Total Power to 30,000,000.",
+    "Target": 30000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 43,
+  "Category": 4,
+  "Title": "Attribute PWR",
+  "SubTitle": "Attribute PWR: Shy",
+  "Attribute": 3,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach Shy PWR: 100,000",
+    "Target": 100000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Reach Shy PWR: 200,000",
+    "Target": 200000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach Shy PWR: 300,000",
+    "Target": 300000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach Shy PWR: 400,000",
+    "Target": 400000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach Shy PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach Shy PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach Shy PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach Shy PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach Shy PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach Shy PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach Shy PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach Shy PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach Shy PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach Shy PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach Shy PWR: 5,500,000",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Reach Shy PWR: 6,000,000",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Reach Shy PWR: 6,500,000",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Reach Shy PWR: 7,000,000",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Reach Shy PWR: 7,500,000",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Reach Shy PWR: 8,000,000",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Reach Shy PWR: 8,500,000",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Reach Shy PWR: 9,000,000",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Reach Shy PWR: 9,500,000",
+    "Target": 9500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Reach Shy PWR: 10,000,000",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Reach Shy PWR: 11,000,000",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Reach Shy PWR: 12,000,000",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Raise Shy Total Power to 13,000,000.",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Raise Shy Total Power to 14,000,000.",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Raise Shy Total Power to 15,000,000.",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Raise Shy Total Power to 16,000,000.",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Raise Shy Total Power to 17,000,000.",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Raise Shy Total Power to 18,000,000.",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Raise Shy Total Power to 19,000,000.",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Raise Shy Total Power to 20,000,000.",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Raise Shy Total Power to 21,000,000.",
+    "Target": 21000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 36,
+    "Description": "Raise Shy Total Power to 22,000,000.",
+    "Target": 22000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 37,
+    "Description": "Raise Shy Total Power to 23,000,000.",
+    "Target": 23000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 38,
+    "Description": "Raise Shy Total Power to 24,000,000.",
+    "Target": 24000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 39,
+    "Description": "Raise Shy Total Power to 25,000,000.",
+    "Target": 25000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 40,
+    "Description": "Raise Shy Total Power to 26,000,000.",
+    "Target": 26000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 41,
+    "Description": "Raise Shy Total Power to 27,000,000.",
+    "Target": 27000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 42,
+    "Description": "Raise Shy Total Power to 28,000,000.",
+    "Target": 28000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 43,
+    "Description": "Raise Shy Total Power to 29,000,000.",
+    "Target": 29000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 44,
+    "Description": "Raise Shy Total Power to 30,000,000.",
+    "Target": 30000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 44,
+  "Category": 4,
+  "Title": "Attribute PWR",
+  "SubTitle": "Attribute PWR: Cute",
+  "Attribute": 4,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach Cute PWR: 100,000",
+    "Target": 100000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Reach Cute PWR: 200,000",
+    "Target": 200000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach Cute PWR: 300,000",
+    "Target": 300000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach Cute PWR: 400,000",
+    "Target": 400000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach Cute PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach Cute PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach Cute PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach Cute PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach Cute PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach Cute PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach Cute PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach Cute PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach Cute PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach Cute PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach Cute PWR: 5,500,000",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Reach Cute PWR: 6,000,000",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Reach Cute PWR: 6,500,000",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Reach Cute PWR: 7,000,000",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Reach Cute PWR: 7,500,000",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Reach Cute PWR: 8,000,000",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Reach Cute PWR: 8,500,000",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Reach Cute PWR: 9,000,000",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Reach Cute PWR: 9,500,000",
+    "Target": 9500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Reach Cute PWR: 10,000,000",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Reach Cute PWR: 11,000,000",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Reach Cute PWR: 12,000,000",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Raise Cute Total Power to 13,000,000.",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Raise Cute Total Power to 14,000,000.",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Raise Cute Total Power to 15,000,000.",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Raise Cute Total Power to 16,000,000.",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Raise Cute Total Power to 17,000,000.",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Raise Cute Total Power to 18,000,000.",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Raise Cute Total Power to 19,000,000.",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Raise Cute Total Power to 20,000,000.",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Raise Cute Total Power to 21,000,000.",
+    "Target": 21000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 36,
+    "Description": "Raise Cute Total Power to 22,000,000.",
+    "Target": 22000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 37,
+    "Description": "Raise Cute Total Power to 23,000,000.",
+    "Target": 23000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 38,
+    "Description": "Raise Cute Total Power to 24,000,000.",
+    "Target": 24000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 39,
+    "Description": "Raise Cute Total Power to 25,000,000.",
+    "Target": 25000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 40,
+    "Description": "Raise Cute Total Power to 26,000,000.",
+    "Target": 26000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 41,
+    "Description": "Raise Cute Total Power to 27,000,000.",
+    "Target": 27000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 42,
+    "Description": "Raise Cute Total Power to 28,000,000.",
+    "Target": 28000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 43,
+    "Description": "Raise Cute Total Power to 29,000,000.",
+    "Target": 29000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 44,
+    "Description": "Raise Cute Total Power to 30,000,000.",
+    "Target": 30000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 45,
+  "Category": 4,
+  "Title": "Attribute PWR",
+  "SubTitle": "Attribute PWR: Comical",
+  "Attribute": 5,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach Comical PWR: 100,000",
+    "Target": 100000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Reach Comical PWR: 200,000",
+    "Target": 200000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach Comical PWR: 300,000",
+    "Target": 300000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach Comical PWR: 400,000",
+    "Target": 400000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach Comical PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach Comical PWR: 800,000",
+    "Target": 800000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach Comical PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach Comical PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach Comical PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach Comical PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach Comical PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach Comical PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach Comical PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach Comical PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach Comical PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Raise Comical Total Power to 5,500,000.",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Raise Comical Total Power to 6,000,000.",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Raise Comical Total Power to 6,500,000.",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Raise Comical Total Power to 7,000,000.",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Raise Comical Total Power to 7,500,000.",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Raise Comical Total Power to 8,000,000.",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Raise Comical Total Power to 8,500,000.",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Raise Comical Total Power to 9,000,000.",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Raise Comical Total Power to 9,500,000.",
+    "Target": 9500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Raise Comical Total Power to 10,000,000.",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Raise Comical Total Power to 11,000,000.",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Raise Comical Total Power to 12,000,000.",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Raise Comical Total Power to 13,000,000.",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Raise Comical Total Power to 14,000,000.",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Raise Comical Total Power to 15,000,000.",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Raise Comical Total Power to 16,000,000.",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Raise Comical Total Power to 17,000,000.",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Raise Comical Total Power to 18,000,000.",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Raise Comical Total Power to 19,000,000.",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Raise Comical Total Power to 20,000,000.",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 46,
+  "Category": 4,
+  "Title": "Attribute PWR",
+  "SubTitle": "Attribute PWR: Clever",
+  "Attribute": 6,
+  "LocationMasterId": null,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Reach Clever PWR: 100,000",
+    "Target": 100000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Reach Clever PWR: 200,000",
+    "Target": 200000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Reach Clever PWR: 300,000",
+    "Target": 300000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Reach Clever PWR: 400,000",
+    "Target": 400000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Reach Clever PWR: 500,000",
+    "Target": 500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Reach Clever PWR: 800,000",
+    "Target": 800000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Reach Clever PWR: 1,000,000",
+    "Target": 1000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Reach Clever PWR: 1,500,000",
+    "Target": 1500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Reach Clever PWR: 2,000,000",
+    "Target": 2000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Reach Clever PWR: 2,500,000",
+    "Target": 2500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Reach Clever PWR: 3,000,000",
+    "Target": 3000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 12,
+    "Description": "Reach Clever PWR: 3,500,000",
+    "Target": 3500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 13,
+    "Description": "Reach Clever PWR: 4,000,000",
+    "Target": 4000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 14,
+    "Description": "Reach Clever PWR: 4,500,000",
+    "Target": 4500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 15,
+    "Description": "Reach Clever PWR: 5,000,000",
+    "Target": 5000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 16,
+    "Description": "Raise Clever Total Power to 5,500,000.",
+    "Target": 5500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 17,
+    "Description": "Raise Clever Total Power to 6,000,000.",
+    "Target": 6000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 18,
+    "Description": "Raise Clever Total Power to 6,500,000.",
+    "Target": 6500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 19,
+    "Description": "Raise Clever Total Power to 7,000,000.",
+    "Target": 7000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 20,
+    "Description": "Raise Clever Total Power to 7,500,000.",
+    "Target": 7500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 21,
+    "Description": "Raise Clever Total Power to 8,000,000.",
+    "Target": 8000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 22,
+    "Description": "Raise Clever Total Power to 8,500,000.",
+    "Target": 8500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 23,
+    "Description": "Raise Clever Total Power to 9,000,000.",
+    "Target": 9000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 24,
+    "Description": "Raise Clever Total Power to 9,500,000.",
+    "Target": 9500000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 25,
+    "Description": "Raise Clever Total Power to 10,000,000.",
+    "Target": 10000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 26,
+    "Description": "Raise Clever Total Power to 11,000,000.",
+    "Target": 11000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 27,
+    "Description": "Raise Clever Total Power to 12,000,000.",
+    "Target": 12000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 28,
+    "Description": "Raise Clever Total Power to 13,000,000.",
+    "Target": 13000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 29,
+    "Description": "Raise Clever Total Power to 14,000,000.",
+    "Target": 14000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 30,
+    "Description": "Raise Clever Total Power to 15,000,000.",
+    "Target": 15000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 31,
+    "Description": "Raise Clever Total Power to 16,000,000.",
+    "Target": 16000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 32,
+    "Description": "Raise Clever Total Power to 17,000,000.",
+    "Target": 17000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 33,
+    "Description": "Raise Clever Total Power to 18,000,000.",
+    "Target": 18000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 34,
+    "Description": "Raise Clever Total Power to 19,000,000.",
+    "Target": 19000000,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 35,
+    "Description": "Raise Clever Total Power to 20,000,000.",
+    "Target": 20000000,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 51,
+  "Category": 5,
+  "Title": "Battle Sim",
+  "SubTitle": "Battle Sim.: All",
+  "Attribute": 99,
+  "LocationMasterId": 11001,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Battle Simulation: All STAGE 50",
+    "Target": 50,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Battle Simulation: All STAGE 100",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Battle Simulation: All STAGE 150",
+    "Target": 150,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Battle Simulation: All STAGE 200",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Battle Simulation: All STAGE 250",
+    "Target": 250,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Battle Simulation: All STAGE 300",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Battle Simulation: All STAGE 350",
+    "Target": 350,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Battle Simulation: All STAGE 400",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Battle Simulation: All STAGE 450",
+    "Target": 450,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Battle Sim: Overall Stage 500.",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Clear Battle Sim.: All STAGE550.",
+    "Target": 550,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 52,
+  "Category": 5,
+  "Title": "Battle Sim",
+  "SubTitle": "Battle Sim.: Aggressive",
+  "Attribute": 1,
+  "LocationMasterId": 11002,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 50",
+    "Target": 50,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 100",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 150",
+    "Target": 150,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 200",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 250",
+    "Target": 250,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 300",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 350",
+    "Target": 350,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 400",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Battle Simulation: Aggressive STAGE 450",
+    "Target": 450,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Battle Sim: Aggressive Stage 500.",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Clear Battle Sim.: Aggressive STAGE550.",
+    "Target": 550,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 53,
+  "Category": 5,
+  "Title": "Battle Sim",
+  "SubTitle": "Battle Sim.: Smart",
+  "Attribute": 2,
+  "LocationMasterId": 11003,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Battle Simulation: Smart STAGE 50",
+    "Target": 50,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Battle Simulation: Smart STAGE 100",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Battle Simulation: Smart STAGE 150",
+    "Target": 150,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Battle Simulation: Smart STAGE 200",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Battle Simulation: Smart STAGE 250",
+    "Target": 250,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Battle Simulation: Smart STAGE 300",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Battle Simulation: Smart STAGE 350",
+    "Target": 350,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Battle Simulation: Smart STAGE 400",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Battle Simulation: Smart STAGE 450",
+    "Target": 450,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Battle Sim: Smart Stage 500.",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Clear Battle Sim.: Smart STAGE550.",
+    "Target": 550,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 54,
+  "Category": 5,
+  "Title": "Battle Sim",
+  "SubTitle": "Battle Sim.: Shy",
+  "Attribute": 3,
+  "LocationMasterId": 11004,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Battle Simulation: Shy STAGE 50",
+    "Target": 50,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Battle Simulation: Shy STAGE 100",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Battle Simulation: Shy STAGE 150",
+    "Target": 150,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Battle Simulation: Shy STAGE 200",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Battle Simulation: Shy STAGE 250",
+    "Target": 250,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Battle Simulation: Shy STAGE 300",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Battle Simulation: Shy STAGE 350",
+    "Target": 350,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Battle Simulation: Shy STAGE 400",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Battle Simulation: Shy STAGE 450",
+    "Target": 450,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Battle Sim: Shy Stage 500.",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Clear Battle Sim.: Shy STAGE550.",
+    "Target": 550,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ },
+ {
+  "Id": 55,
+  "Category": 5,
+  "Title": "Battle Sim",
+  "SubTitle": "Battle Sim.: Cute",
+  "Attribute": 4,
+  "LocationMasterId": 11005,
+  "Goals": [
+   {
+    "Order": 1,
+    "Description": "Clear Battle Simulation: Cute STAGE 50",
+    "Target": 50,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 2,
+    "Description": "Clear Battle Simulation: Cute STAGE 100",
+    "Target": 100,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 3,
+    "Description": "Clear Battle Simulation: Cute STAGE 150",
+    "Target": 150,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 4,
+    "Description": "Clear Battle Simulation: Cute STAGE 200",
+    "Target": 200,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 5,
+    "Description": "Clear Battle Simulation: Cute STAGE 250",
+    "Target": 250,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 6,
+    "Description": "Clear Battle Simulation: Cute STAGE 300",
+    "Target": 300,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 7,
+    "Description": "Clear Battle Simulation: Cute STAGE 350",
+    "Target": 350,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 8,
+    "Description": "Clear Battle Simulation: Cute STAGE 400",
+    "Target": 400,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 9,
+    "Description": "Clear Battle Simulation: Cute STAGE 450",
+    "Target": 450,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 10,
+    "Description": "Clear Battle Sim: Cute Stage 500.",
+    "Target": 500,
+    "RewardPackageMasterId": 300
+   },
+   {
+    "Order": 11,
+    "Description": "Clear Battle Sim.: Cute STAGE550.",
+    "Target": 550,
+    "RewardPackageMasterId": 300
+   }
+  ]
+ }
+]

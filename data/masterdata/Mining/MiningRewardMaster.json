@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 11,
+    "MiningMasterId": 1,
+    "RequiredMinutes": 1,
+    "AdditionalPerLevel": 3.918,
+    "ThingType": 7,
+    "ThingId": 30,
+    "ThingQuantity": 30
+  },
+  {
+    "Id": 12,
+    "MiningMasterId": 1,
+    "RequiredMinutes": 1,
+    "AdditionalPerLevel": 2.155,
+    "ThingType": 5,
+    "ThingId": 36,
+    "ThingQuantity": 36
+  },
+  {
+    "Id": 13,
+    "MiningMasterId": 1,
+    "RequiredMinutes": 1,
+    "AdditionalPerLevel": 24.21,
+    "ThingType": 1,
+    "ThingId": 30001,
+    "ThingQuantity": 73
+  },
+  {
+    "Id": 14,
+    "MiningMasterId": 1,
+    "RequiredMinutes": 60,
+    "AdditionalPerLevel": 0.025,
+    "ThingType": 1,
+    "ThingId": 30002,
+    "ThingQuantity": 43
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "TournamentPhase": 1,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 2,
+    "TournamentPhase": 2,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 3,
+    "TournamentPhase": 3,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 4,
+    "TournamentPhase": 4,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 5,
+    "TournamentPhase": 5,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 6,
+    "TournamentPhase": 6,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 7,
+    "TournamentPhase": 7,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  },
+  {
+    "Id": 8,
+    "TournamentPhase": 8,
+    "PreAnnouncementAmount": 3,
+    "PostAnnouncementAmount": 1
+  }
+]

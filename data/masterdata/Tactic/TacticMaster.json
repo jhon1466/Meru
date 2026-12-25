@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 16,
+    "LocationMasterId": 12001,
+    "Name": "Season 16",
+    "StartDate": [
+      "2026-12-01T12:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "LastReceiveDate": [
+      "2027-01-15T04:59:59.0000000Z",
+      540
+    ],
+    "IntroductionEpisodeMasterId": 300301
+  }
+]

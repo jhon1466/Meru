@@ -1,0 +1,642 @@
+[
+  {
+    "Id": 100011,
+    "MazeMissionMasterId": 10001,
+    "Order": 1,
+    "StageGoalValue": 6,
+    "Name": "New Relic Unlocked - Restore",
+    "Description": "Reach Commander Rank 6 to find the R Relic Restore while exploring."
+  },
+  {
+    "Id": 100012,
+    "MazeMissionMasterId": 10001,
+    "Order": 2,
+    "StageGoalValue": 10,
+    "Name": "New Relic Unlocked - Boost Gear",
+    "Description": "Reach Commander Rank 10 to find the R Relic Boost Gear while exploring."
+  },
+  {
+    "Id": 100013,
+    "MazeMissionMasterId": 10001,
+    "Order": 3,
+    "StageGoalValue": 14,
+    "Name": "New Relic Unlocked - Life-X",
+    "Description": "Reach Commander Rank 14 to find the R Relic Life-X while exploring."
+  },
+  {
+    "Id": 100014,
+    "MazeMissionMasterId": 10001,
+    "Order": 4,
+    "StageGoalValue": 17,
+    "Name": "New Relic Unlocked - Harvest",
+    "Description": "Reach Commander Rank 17 to find the R Relic Harvest while exploring."
+  },
+  {
+    "Id": 100015,
+    "MazeMissionMasterId": 10001,
+    "Order": 5,
+    "StageGoalValue": 20,
+    "Name": "New Relic Unlocked - Tatsumiya Core",
+    "Description": "Reach Commander Rank 20 to find the R Relic Tatsumiya Core while exploring."
+  },
+  {
+    "Id": 100016,
+    "MazeMissionMasterId": 10001,
+    "Order": 6,
+    "StageGoalValue": 20,
+    "Name": "New Relic Unlocked - Phase Shift",
+    "Description": "Reach Commander Rank 20 to find the R Relic Phase Shift while exploring."
+  },
+  {
+    "Id": 100017,
+    "MazeMissionMasterId": 10001,
+    "Order": 7,
+    "StageGoalValue": 26,
+    "Name": "New Relic Unlocked - Reflect",
+    "Description": "Reach Commander Rank 26 to find the R Relic Reflect while exploring."
+  },
+  {
+    "Id": 100018,
+    "MazeMissionMasterId": 10001,
+    "Order": 8,
+    "StageGoalValue": 30,
+    "Name": "New Relic Unlocked - Fast Code",
+    "Description": "Reach Commander Rank 30 to find the SR Relic Fast Code while exploring."
+  },
+  {
+    "Id": 100019,
+    "MazeMissionMasterId": 10001,
+    "Order": 9,
+    "StageGoalValue": 30,
+    "Name": "New Relic Unlocked - Revival",
+    "Description": "Reach Commander Rank 30 to find the SSR Relic Revival while exploring."
+  },
+  {
+    "Id": 200011,
+    "MazeMissionMasterId": 20001,
+    "Order": 1,
+    "StageGoalValue": 10,
+    "Name": "New Relic Unlocked - Omega Gate",
+    "Description": "Clear Maze Dive Area 10 to find the R Relic Omega Gate while exploring."
+  },
+  {
+    "Id": 200012,
+    "MazeMissionMasterId": 20001,
+    "Order": 2,
+    "StageGoalValue": 20,
+    "Name": "New Relic Unlocked - Hull Shield",
+    "Description": "Clear Maze Dive Area 20 to find the SR Relic Hull Shield while exploring."
+  },
+  {
+    "Id": 200013,
+    "MazeMissionMasterId": 20001,
+    "Order": 3,
+    "StageGoalValue": 30,
+    "Name": "New Relic Unlocked - Elite Boost",
+    "Description": "Clear Maze Dive Area 30 to find the SR Relic Elite Boost while exploring."
+  },
+  {
+    "Id": 200014,
+    "MazeMissionMasterId": 20001,
+    "Order": 4,
+    "StageGoalValue": 40,
+    "Name": "New Relic Unlocked - Armor Gear",
+    "Description": "Clear Maze Dive Area 40 to find the SSR Relic Armor Gear while exploring."
+  },
+  {
+    "Id": 200015,
+    "MazeMissionMasterId": 20001,
+    "Order": 5,
+    "StageGoalValue": 50,
+    "Name": "New Relic Unlocked - Exorcism",
+    "Description": "Clear Maze Dive Area 50 to find the SSR Relic Exorcism while exploring."
+  },
+  {
+    "Id": 200016,
+    "MazeMissionMasterId": 20001,
+    "Order": 6,
+    "StageGoalValue": 60,
+    "Name": "New Relic Unlocked - DMG Cut",
+    "Description": "Clear Maze Dive Area 60 to find the SSR Relic DMG Cut while exploring."
+  },
+  {
+    "Id": 200017,
+    "MazeMissionMasterId": 20001,
+    "Order": 7,
+    "StageGoalValue": 70,
+    "Name": "New Relic Unlocked - Gravion",
+    "Description": "Clear Maze Dive Area 70 to find the SSR Relic Gravion while exploring."
+  },
+  {
+    "Id": 200018,
+    "MazeMissionMasterId": 20001,
+    "Order": 9,
+    "StageGoalValue": 90,
+    "Name": "New Relic Unlocked - Eraser",
+    "Description": "Clear Maze Dive Area 90 to find the SSR Relic Eraser while exploring."
+  },
+  {
+    "Id": 200019,
+    "MazeMissionMasterId": 20001,
+    "Order": 10,
+    "StageGoalValue": 100,
+    "Name": "New Relic Unlocked - Neo Regen",
+    "Description": "Clear Maze Dive Area 100 to find the UR Relic Neo Regen while exploring."
+  },
+  {
+    "Id": 300011,
+    "MazeMissionMasterId": 30001,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Battle Sync",
+    "Description": "Clear Area 20+ and defeat the specified Maze Shifter to find the UR Relic Battle Sync after defeating a boss."
+  },
+  {
+    "Id": 300021,
+    "MazeMissionMasterId": 30002,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - EN-Link",
+    "Description": "Clear Area 20+ and defeat the specified Maze Shifter to find the UR Relic EN-Link after defeating a boss."
+  },
+  {
+    "Id": 300031,
+    "MazeMissionMasterId": 30003,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Omega Mine",
+    "Description": "Clear Area 30+ and collect 3000+ Tatsumiya Ore to find the UR Relic Omega Mine in the shop."
+  },
+  {
+    "Id": 300041,
+    "MazeMissionMasterId": 30004,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Pulse Gear",
+    "Description": "Clear Area 30+ and defeat the boss in 2 turns or less to find the UR Relic Pulse Gear after defeating a boss."
+  },
+  {
+    "Id": 300051,
+    "MazeMissionMasterId": 30005,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Force (Physical)",
+    "Description": "Clear Area 35+ with Physical characters only to find the UR Relic Force (Physical) in the shop."
+  },
+  {
+    "Id": 300061,
+    "MazeMissionMasterId": 30006,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Force (EN)",
+    "Description": "Clear Area 35+ with EN characters only to find the UR Relic Force (EN) in the shop."
+  },
+  {
+    "Id": 300071,
+    "MazeMissionMasterId": 30007,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Force (Agile)",
+    "Description": "Clear Area 35+ with Agile characters only to find the UR Relic Force (Agile) in the shop."
+  },
+  {
+    "Id": 300081,
+    "MazeMissionMasterId": 30008,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Boost (Aggressive)",
+    "Description": "Clear Area 35+ with Aggressive characters only to find the UR Relic Boost (Aggressive) in the shop."
+  },
+  {
+    "Id": 300091,
+    "MazeMissionMasterId": 30009,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Boost (Smart)",
+    "Description": "Clear Area 35+ with Smart characters only to find the UR Relic Boost (Smart) in the shop."
+  },
+  {
+    "Id": 300101,
+    "MazeMissionMasterId": 30010,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Boost (Shy)",
+    "Description": "Clear Area 35+ with Shy characters only to find the UR Relic Boost (Shy) in the shop."
+  },
+  {
+    "Id": 300111,
+    "MazeMissionMasterId": 30011,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Boost (Cute)",
+    "Description": "Clear Area 35+ with Cute characters only to find the UR Relic Boost (Cute) in the shop."
+  },
+  {
+    "Id": 300121,
+    "MazeMissionMasterId": 30012,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Boost (Comical)",
+    "Description": "Clear Area 35+ with Comical characters only to find the UR Relic Boost (Comical) in the shop."
+  },
+  {
+    "Id": 300131,
+    "MazeMissionMasterId": 30013,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Boost (Clever)",
+    "Description": "Clear Area 35+ with Clever characters only to find the UR Relic Boost (Clever) in the shop."
+  },
+  {
+    "Id": 300141,
+    "MazeMissionMasterId": 30014,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Furious Contract",
+    "Description": "Clear Area 310+ and collect 3000+ Tatsumiya Ore to find the Relic Furious Contract in the shop."
+  },
+  {
+    "Id": 300151,
+    "MazeMissionMasterId": 30015,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Relic Unlocked - Languorous Contract",
+    "Description": "Clear Area 310+ and defeat the specified Maze Shifter to find the Relic Languorous Contract while exploring."
+  },
+  {
+    "Id": 300161,
+    "MazeMissionMasterId": 30016,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "[New Relic Unlocked] Contract of Gluttony",
+    "Description": "Clearing Area 340 or higher with 6,000+ Tatsumiya Ore may reveal the Relic [Contract of Gluttony] during Maze Dives."
+  },
+  {
+    "Id": 300171,
+    "MazeMissionMasterId": 30017,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "[New Relic Unlocked] Necro-Alchemy",
+    "Description": "Clearing Area 370 or higher with 6,666+ Tatsumiya Ore may reveal the Relic [Necro-Alchemy] during Maze Dives."
+  },
+  {
+    "Id": 400011,
+    "MazeMissionMasterId": 40001,
+    "Order": 1,
+    "StageGoalValue": 20,
+    "Name": "New Route Unlocked - Shop",
+    "Description": "After clearing Area 20, \"Shop\" will be added as an option."
+  },
+  {
+    "Id": 400021,
+    "MazeMissionMasterId": 40002,
+    "Order": 1,
+    "StageGoalValue": 1,
+    "Name": "New Route Unlocked - Event",
+    "Description": "After clearing Area 1, \"Event\" will be added as a route option."
+  },
+  {
+    "Id": 400031,
+    "MazeMissionMasterId": 40003,
+    "Order": 1,
+    "StageGoalValue": 10,
+    "Name": "New Route Unlocked - Escape",
+    "Description": "After selecting Event Route 10 times, \"Escape\" will be added as an option."
+  },
+  {
+    "Id": 400041,
+    "MazeMissionMasterId": 40004,
+    "Order": 1,
+    "StageGoalValue": 20,
+    "Name": "New Route Unlocked - Random",
+    "Description": "After selecting Event Route 20 times, \"Random\" will be added as an option."
+  },
+  {
+    "Id": 1000110,
+    "MazeMissionMasterId": 10001,
+    "Order": 10,
+    "StageGoalValue": 34,
+    "Name": "New Relic Unlocked - Resonance",
+    "Description": "Reach Commander Rank 34 to find the SR Relic Resonance while exploring."
+  },
+  {
+    "Id": 1000111,
+    "MazeMissionMasterId": 10001,
+    "Order": 11,
+    "StageGoalValue": 37,
+    "Name": "New Relic Unlocked - Override",
+    "Description": "Reach Commander Rank 37 to find the SR Relic Override while exploring."
+  },
+  {
+    "Id": 1000112,
+    "MazeMissionMasterId": 10001,
+    "Order": 12,
+    "StageGoalValue": 40,
+    "Name": "New Relic Unlocked - Nova Recovery",
+    "Description": "Reach Commander Rank 40 to find the SR Relic Nova Recovery while exploring."
+  },
+  {
+    "Id": 1000113,
+    "MazeMissionMasterId": 10001,
+    "Order": 13,
+    "StageGoalValue": 47,
+    "Name": "New Relic Unlocked - AP Trinity",
+    "Description": "Reach Commander Rank 47 to find the SR Relic AP Trinity while exploring."
+  },
+  {
+    "Id": 1000114,
+    "MazeMissionMasterId": 10001,
+    "Order": 14,
+    "StageGoalValue": 50,
+    "Name": "New Relic Unlocked - Impulse",
+    "Description": "Reach Commander Rank 50 to find the SSR Relic Impulse while exploring."
+  },
+  {
+    "Id": 1000115,
+    "MazeMissionMasterId": 10001,
+    "Order": 16,
+    "StageGoalValue": 56,
+    "Name": "New Relic Unlocked - Downforce",
+    "Description": "Reach Commander Rank 56 to find the SR Relic Downforce while exploring."
+  },
+  {
+    "Id": 1000116,
+    "MazeMissionMasterId": 10001,
+    "Order": 18,
+    "StageGoalValue": 65,
+    "Name": "New Relic Unlocked - Legion Soul",
+    "Description": "Reach Commander Rank 65 to find the SR Relic Legion Soul while exploring."
+  },
+  {
+    "Id": 1000117,
+    "MazeMissionMasterId": 10001,
+    "Order": 19,
+    "StageGoalValue": 70,
+    "Name": "New Relic Unlocked - X-tome",
+    "Description": "Reach Commander Rank 70 to find the SSR Relic X-tome while exploring."
+  },
+  {
+    "Id": 1000118,
+    "MazeMissionMasterId": 10001,
+    "Order": 20,
+    "StageGoalValue": 75,
+    "Name": "New Relic Unlocked - Life Shell",
+    "Description": "Reach Commander Rank 75 to find the SSR Relic Life Shell while exploring."
+  },
+  {
+    "Id": 1000119,
+    "MazeMissionMasterId": 10001,
+    "Order": 21,
+    "StageGoalValue": 90,
+    "Name": "New Relic Unlocked - Omega Mineral",
+    "Description": "Reach Commander Rank 90 to find the SSR Relic Omega Mineral while exploring."
+  },
+  {
+    "Id": 1000120,
+    "MazeMissionMasterId": 10001,
+    "Order": 22,
+    "StageGoalValue": 95,
+    "Name": "New Relic Unlocked - Nova's End",
+    "Description": "Reach Commander Rank 95 to find the SSR Relic Nova's End while exploring."
+  },
+  {
+    "Id": 1000121,
+    "MazeMissionMasterId": 10001,
+    "Order": 23,
+    "StageGoalValue": 110,
+    "Name": "New Relic Unlocked - Collectors",
+    "Description": "Reach Commander Rank 110 to find the UR Relic Collectors while exploring."
+  },
+  {
+    "Id": 1000122,
+    "MazeMissionMasterId": 10001,
+    "Order": 24,
+    "StageGoalValue": 120,
+    "Name": "New Relic Unlocked - Armor Shell",
+    "Description": "Reach Commander Rank 120 to find the SSR Relic Armor Shell while exploring."
+  },
+  {
+    "Id": 1000123,
+    "MazeMissionMasterId": 10001,
+    "Order": 25,
+    "StageGoalValue": 130,
+    "Name": "New Relic Unlocked - Lost Gamble",
+    "Description": "Reach Commander Rank 130 to find the UR Relic Lost Gamble while exploring."
+  },
+  {
+    "Id": 1000124,
+    "MazeMissionMasterId": 10001,
+    "Order": 26,
+    "StageGoalValue": 145,
+    "Name": "New Relic Unlocked - Shield Zero",
+    "Description": "Reach Commander Rank 145 to find the SSR Relic Shield Zero while exploring."
+  },
+  {
+    "Id": 1000125,
+    "MazeMissionMasterId": 10001,
+    "Order": 27,
+    "StageGoalValue": 160,
+    "Name": "New Relic Unlocked - Absorb",
+    "Description": "Reach Commander Rank 160 to find the SSR Relic Absorb while exploring."
+  },
+  {
+    "Id": 1000126,
+    "MazeMissionMasterId": 10001,
+    "Order": 28,
+    "StageGoalValue": 180,
+    "Name": "New Relic Unlocked - Dynamo Flow",
+    "Description": "Reach Commander Rank 180 to find the UR Relic Dynamo Flow while exploring."
+  },
+  {
+    "Id": 1000127,
+    "MazeMissionMasterId": 10001,
+    "Order": 29,
+    "StageGoalValue": 200,
+    "Name": "New Relic Unlocked - Life Seal",
+    "Description": "Reach Commander Rank 200 to find the R Relic Life Seal while exploring."
+  },
+  {
+    "Id": 1000128,
+    "MazeMissionMasterId": 10001,
+    "Order": 30,
+    "StageGoalValue": 210,
+    "Name": "New Relic Unlocked - Boost Seal",
+    "Description": "Reach Commander Rank 210 to find the R Relic Boost Seal while exploring."
+  },
+  {
+    "Id": 1000129,
+    "MazeMissionMasterId": 10001,
+    "Order": 31,
+    "StageGoalValue": 230,
+    "Name": "New Relic Unlocked - Armor Seal",
+    "Description": "Reach Commander Rank 230 to find the R Relic Armor Seal while exploring."
+  },
+  {
+    "Id": 1000130,
+    "MazeMissionMasterId": 10001,
+    "Order": 32,
+    "StageGoalValue": 240,
+    "Name": "New Relic Unlocked - Speed Seal",
+    "Description": "Reach Commander Rank 240 to find the R Relic Speed Seal while exploring."
+  },
+  {
+    "Id": 1000131,
+    "MazeMissionMasterId": 10001,
+    "Order": 33,
+    "StageGoalValue": 250,
+    "Name": "New Relic Unlocked - Necro Seal",
+    "Description": "Reach Commander Rank 250 to find the SR Relic Necro Seal while exploring."
+  },
+  {
+    "Id": 1000132,
+    "MazeMissionMasterId": 10001,
+    "Order": 34,
+    "StageGoalValue": 270,
+    "Name": "New Relic Unlocked - Burning Meat",
+    "Description": "Reach Commander Rank 270 to find the SSR Relic Burning Meat while exploring."
+  },
+  {
+    "Id": 1000133,
+    "MazeMissionMasterId": 10001,
+    "Order": 35,
+    "StageGoalValue": 280,
+    "Name": "New Relic Unlocked - Frozen Meat",
+    "Description": "Reach Commander Rank 280 to find the SSR Relic Frozen Meat while exploring."
+  },
+  {
+    "Id": 1000134,
+    "MazeMissionMasterId": 10001,
+    "Order": 36,
+    "StageGoalValue": 300,
+    "Name": "New Relic Unlocked - Beast Meat",
+    "Description": "Reach Commander Rank 300 to find the SR Relic Beast Meat while exploring."
+  },
+  {
+    "Id": 2000110,
+    "MazeMissionMasterId": 20001,
+    "Order": 11,
+    "StageGoalValue": 210,
+    "Name": "New Relic Unlocked - Risky Slot Machine",
+    "Description": "Clear Maze Dive Area 210 to be able to make the Relic Risky Slot Machine with a Crafting Kit."
+  },
+  {
+    "Id": 2000111,
+    "MazeMissionMasterId": 20001,
+    "Order": 12,
+    "StageGoalValue": 220,
+    "Name": "New Relic Unlocked - Meat Platter",
+    "Description": "Clear Maze Dive Area 220 to be able to make the Relic Meat Platter with a Crafting Kit."
+  },
+  {
+    "Id": 2000112,
+    "MazeMissionMasterId": 20001,
+    "Order": 13,
+    "StageGoalValue": 230,
+    "Name": "New Relic Unlocked - Quartz Alchemy",
+    "Description": "Clear Maze Dive Area 230 to be able to make the Relic Quartz Alchemy with a Crafting Kit."
+  },
+  {
+    "Id": 2000113,
+    "MazeMissionMasterId": 20001,
+    "Order": 14,
+    "StageGoalValue": 240,
+    "Name": "New Relic Unlocked - Jack-o'-Lantern",
+    "Description": "Clear Maze Dive Area 240 to be able to make the Relic Jack-o'-Lantern with a Crafting Kit."
+  },
+  {
+    "Id": 2000114,
+    "MazeMissionMasterId": 20001,
+    "Order": 15,
+    "StageGoalValue": 250,
+    "Name": "New Relic Unlocked - Dual Elements",
+    "Description": "Clear Maze Dive Area 250 to be able to make the Relic Dual Elements with a Crafting Kit."
+  },
+  {
+    "Id": 2000115,
+    "MazeMissionMasterId": 20001,
+    "Order": 16,
+    "StageGoalValue": 310,
+    "Name": "New Relic Unlocked - Ancient Scroll",
+    "Description": "Clear Maze Dive Area 310 to find the Relic Ancient Scroll while exploring."
+  },
+  {
+    "Id": 2000116,
+    "MazeMissionMasterId": 20001,
+    "Order": 17,
+    "StageGoalValue": 320,
+    "Name": "New Relic Unlocked - Soul Contract",
+    "Description": "Clear Maze Dive Area 320 to find the Relic Soul Contract while exploring."
+  },
+  {
+    "Id": 2000117,
+    "MazeMissionMasterId": 20001,
+    "Order": 18,
+    "StageGoalValue": 340,
+    "Name": "[New Relic Unlocked] Contract of Greed",
+    "Description": "Clearing Maze Area 340 may reveal the Relic [Contract of Greed] during Maze Dives."
+  },
+  {
+    "Id": 2000118,
+    "MazeMissionMasterId": 20001,
+    "Order": 19,
+    "StageGoalValue": 350,
+    "Name": "[New Relic Unlocked] Contract of Lust",
+    "Description": "Clearing Maze Area 350 may reveal the Relic [Contract of Lust] during Maze Dives."
+  },
+  {
+    "Id": 2000119,
+    "MazeMissionMasterId": 20001,
+    "Order": 20,
+    "StageGoalValue": 370,
+    "Name": "[New Relic Unlocked] Contract of Pride",
+    "Description": "Clearing Maze Area 370 may reveal the Relic [Contract of Pride] during Maze Dives."
+  },
+  {
+    "Id": 2000120,
+    "MazeMissionMasterId": 20001,
+    "Order": 21,
+    "StageGoalValue": 390,
+    "Name": "[New Relic Unlocked] Contract of Envy",
+    "Description": "Clearing Maze Area 390 may reveal the Relic [Contract of Envy] during Maze Dives."
+  },
+  {
+    "Id": 2000121,
+    "MazeMissionMasterId": 20001,
+    "Order": 22,
+    "StageGoalValue": 420,
+    "Name": "[New Relic Unlocked] Aquatic Plant",
+    "Description": "Clear Area 420 of Maze Exploration to chance upon the Relic \"Aquatic Plant\" during future explorations."
+  },
+  {
+    "Id": 2000122,
+    "MazeMissionMasterId": 20001,
+    "Order": 23,
+    "StageGoalValue": 440,
+    "Name": "[New Relic Unlocked] Pretty Soap Bubbles",
+    "Description": "Clear Area 440 of Maze Exploration to chance upon the Relic \"Pretty Soap Bubbles\" during future explorations."
+  },
+  {
+    "Id": 2000123,
+    "MazeMissionMasterId": 20001,
+    "Order": 24,
+    "StageGoalValue": 460,
+    "Name": "[New Relic Unlocked] Fishing Rod",
+    "Description": "Clear Area 460 of Maze Exploration to chance upon the Relic \"Fishing Rod\" during future explorations."
+  },
+  {
+    "Id": 2000124,
+    "MazeMissionMasterId": 20001,
+    "Order": 25,
+    "StageGoalValue": 480,
+    "Name": "[New Relic Unlocked] Heavy Anchor",
+    "Description": "Clear Area 480 of Maze Exploration to chance upon the Relic \"Heavy Anchor\" during future explorations."
+  },
+  {
+    "Id": 2000125,
+    "MazeMissionMasterId": 20001,
+    "Order": 26,
+    "StageGoalValue": 500,
+    "Name": "[New Relic Unlocked] Sunken Treasure Chest",
+    "Description": "Clear Area 500 of Maze Exploration to chance upon the Relic \"Sunken Treasure Chest\" during future explorations."
+  }
+]

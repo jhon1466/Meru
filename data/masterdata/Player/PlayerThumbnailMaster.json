@@ -1,0 +1,10 @@
+[
+  {
+    "Id": 1,
+    "Order": 1,
+    "AssetId": "1",
+    "IsInitialOwnership": true,
+    "Name": "Commander icon",
+    "Description": "Usable as profile icon"
+  }
+]

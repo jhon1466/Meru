@@ -1,0 +1,1234 @@
+[
+  {
+    "Id": 1,
+    "Type": 3,
+    "DisplayName": "Zar'tum Academy",
+    "Name": "@ZartumIslandStaff",
+    "AssetId": "1",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 2,
+    "Type": 2,
+    "DisplayName": "%usernameusernameuserna%",
+    "Name": "@T_Commander",
+    "AssetId": "2",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 3,
+    "Type": 1,
+    "DisplayName": "Kagura",
+    "Name": "@Kagura_S",
+    "AssetId": "n10002",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 4,
+    "Type": 1,
+    "DisplayName": "Takeru",
+    "Name": "@Takeru_S",
+    "AssetId": "n10005",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 5,
+    "Type": 1,
+    "DisplayName": "Claudia",
+    "Name": "@Claudia_W",
+    "AssetId": "n10012",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 6,
+    "Type": 1,
+    "DisplayName": "Yuya Bridges",
+    "Name": "@Yuya_B",
+    "AssetId": "n10061",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 7,
+    "Type": 1,
+    "DisplayName": "Claudia Vagner",
+    "Name": "@Claudia_W",
+    "AssetId": "n10009",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 8,
+    "Type": 1,
+    "DisplayName": "Labrys Grunt 1",
+    "Name": "@Wakana",
+    "AssetId": "n20001",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 9,
+    "Type": 1,
+    "DisplayName": "Labrys Grunt 2",
+    "Name": "@Choco",
+    "AssetId": "n20002",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 10,
+    "Type": 1,
+    "DisplayName": "Nastassia Ivanova",
+    "Name": "@Nastassia_I",
+    "AssetId": "n10065",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 100001,
+    "Type": 1,
+    "DisplayName": "Meru",
+    "Name": "@Meru_M",
+    "AssetId": "100001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 100201,
+    "Type": 1,
+    "DisplayName": "Meru: Clumsy Future Ace",
+    "Name": "@Meru_M",
+    "AssetId": "100201",
+    "CharacterMasterId": 100201
+  },
+  {
+    "Id": 100301,
+    "Type": 1,
+    "DisplayName": "Meru: Sirius Sugar's Ace",
+    "Name": "@Meru_M",
+    "AssetId": "100301",
+    "CharacterMasterId": 100301
+  },
+  {
+    "Id": 100302,
+    "Type": 1,
+    "DisplayName": "Meru: Blue-Sky Spinner",
+    "Name": "@Meru_M",
+    "AssetId": "100302",
+    "CharacterMasterId": 100302
+  },
+  {
+    "Id": 100303,
+    "Type": 1,
+    "DisplayName": "Meru Momozono \"Feelings Walking Side-by-Side\"",
+    "Name": "@Meru_M",
+    "AssetId": "100303",
+    "CharacterMasterId": 100303
+  },
+  {
+    "Id": 101001,
+    "Type": 1,
+    "DisplayName": "Nanairo",
+    "Name": "@Nanairo_N",
+    "AssetId": "101001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 101201,
+    "Type": 1,
+    "DisplayName": "Nanairo: Ladylike Leader",
+    "Name": "@Nanairo_N",
+    "AssetId": "101201",
+    "CharacterMasterId": 101201
+  },
+  {
+    "Id": 101301,
+    "Type": 1,
+    "DisplayName": "Nanairo: Versatile Leader",
+    "Name": "@Nanairo_N",
+    "AssetId": "101301",
+    "CharacterMasterId": 101301
+  },
+  {
+    "Id": 101302,
+    "Type": 1,
+    "DisplayName": "Nanairo Narutaki \"Rainbow Command Ruling the Skies\"",
+    "Name": "@Nanairo_N",
+    "AssetId": "101302",
+    "CharacterMasterId": 101302
+  },
+  {
+    "Id": 102201,
+    "Type": 1,
+    "DisplayName": "Chiyuru: Maze Fanatic",
+    "Name": "@Chiyuru_T",
+    "AssetId": "102201",
+    "CharacterMasterId": 102201
+  },
+  {
+    "Id": 102301,
+    "Type": 1,
+    "DisplayName": "Chiyuru: Maze Enthusiast",
+    "Name": "@Chiyuru_T",
+    "AssetId": "102301",
+    "CharacterMasterId": 102301
+  },
+  {
+    "Id": 102302,
+    "Type": 1,
+    "DisplayName": "Chiyuru: New Year's Maze Expert",
+    "Name": "@Chiyuru_T",
+    "AssetId": "102302",
+    "CharacterMasterId": 102302
+  },
+  {
+    "Id": 102303,
+    "Type": 1,
+    "DisplayName": "Chiyuru Tsukigase \"Inquisitive Lore Flashing in the Sky\"",
+    "Name": "@Chiyuru_T",
+    "AssetId": "102303",
+    "CharacterMasterId": 102303
+  },
+  {
+    "Id": 103201,
+    "Type": 1,
+    "DisplayName": "Rami: Moneygrubbing Brat",
+    "Name": "@Rami_K",
+    "AssetId": "103201",
+    "CharacterMasterId": 103201
+  },
+  {
+    "Id": 103301,
+    "Type": 1,
+    "DisplayName": "Rami: Fierce Competitor",
+    "Name": "@Rami_K",
+    "AssetId": "103301",
+    "CharacterMasterId": 103301
+  },
+  {
+    "Id": 103302,
+    "Type": 1,
+    "DisplayName": "Rami: New Year's Lucky Charm",
+    "Name": "@Rami_K",
+    "AssetId": "103302",
+    "CharacterMasterId": 103302
+  },
+  {
+    "Id": 103303,
+    "Type": 1,
+    "DisplayName": "Rami Kuchiba \"Indomitable Wings Soaring the Sky\"",
+    "Name": "@Rami_K",
+    "AssetId": "103303",
+    "CharacterMasterId": 103303
+  },
+  {
+    "Id": 104001,
+    "Type": 1,
+    "DisplayName": "Shirona",
+    "Name": "@Shirona_I",
+    "AssetId": "104001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 104201,
+    "Type": 1,
+    "DisplayName": "Shirona: Mysterious Girl",
+    "Name": "@Shirona_I",
+    "AssetId": "104201",
+    "CharacterMasterId": 104201
+  },
+  {
+    "Id": 104301,
+    "Type": 1,
+    "DisplayName": "Shirona: Pristine Good Fortune",
+    "Name": "@Shirona_I",
+    "AssetId": "104301",
+    "CharacterMasterId": 104301
+  },
+  {
+    "Id": 104302,
+    "Type": 1,
+    "DisplayName": "Shirona: Radiant Ray of Hope",
+    "Name": "@Shirona_I",
+    "AssetId": "104302",
+    "CharacterMasterId": 104302
+  },
+  {
+    "Id": 105001,
+    "Type": 1,
+    "DisplayName": "Aoi",
+    "Name": "@Aoi_I",
+    "AssetId": "105001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 105301,
+    "Type": 1,
+    "DisplayName": "Aoi: Strict Disciplinarian",
+    "Name": "@Aoi_I",
+    "AssetId": "105301",
+    "CharacterMasterId": 105301
+  },
+  {
+    "Id": 105302,
+    "Type": 1,
+    "DisplayName": "Aoi Ikoma \"Elegant Flower of Discipline\"",
+    "Name": "@Aoi_I",
+    "AssetId": "105302",
+    "CharacterMasterId": 105302
+  },
+  {
+    "Id": 106001,
+    "Type": 1,
+    "DisplayName": "Uruu",
+    "Name": "@Uruu_N",
+    "AssetId": "106001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 106301,
+    "Type": 1,
+    "DisplayName": "Uruu: Timid Girl Seeking Praise",
+    "Name": "@Uruu_N",
+    "AssetId": "106301",
+    "CharacterMasterId": 106301
+  },
+  {
+    "Id": 106302,
+    "Type": 1,
+    "DisplayName": "Uruu Hase \"Summer-Colored Shy Girl\"",
+    "Name": "@Uruu_N",
+    "AssetId": "106302",
+    "CharacterMasterId": 106302
+  },
+  {
+    "Id": 107301,
+    "Type": 1,
+    "DisplayName": "Senka: Cutthroat Strategist",
+    "Name": "@Senka_H",
+    "AssetId": "107301",
+    "CharacterMasterId": 107301
+  },
+  {
+    "Id": 107302,
+    "Type": 1,
+    "DisplayName": "Senka: Christmas Strategist",
+    "Name": "@Senka_H",
+    "AssetId": "107302",
+    "CharacterMasterId": 107302
+  },
+  {
+    "Id": 108301,
+    "Type": 1,
+    "DisplayName": "Kurara: Forthright Tsundere",
+    "Name": "@Kurara_K",
+    "AssetId": "108301",
+    "CharacterMasterId": 108301
+  },
+  {
+    "Id": 108302,
+    "Type": 1,
+    "DisplayName": "Kurara: Christmas Singer",
+    "Name": "@Kurara_K",
+    "AssetId": "108302",
+    "CharacterMasterId": 108302
+  },
+  {
+    "Id": 109001,
+    "Type": 1,
+    "DisplayName": "Maia",
+    "Name": "@Maia_Y",
+    "AssetId": "109001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 109301,
+    "Type": 1,
+    "DisplayName": "Maia: Gentle Slacker",
+    "Name": "@Maia_Y",
+    "AssetId": "109301",
+    "CharacterMasterId": 109301
+  },
+  {
+    "Id": 109302,
+    "Type": 1,
+    "DisplayName": "Maia Yuunagi \"Sleeping High Society Lady\"",
+    "Name": "@Maia_Y",
+    "AssetId": "109302",
+    "CharacterMasterId": 109302
+  },
+  {
+    "Id": 110301,
+    "Type": 1,
+    "DisplayName": "Julia: Hedonistic Wild Card",
+    "Name": "@Julia_B",
+    "AssetId": "110301",
+    "CharacterMasterId": 110301
+  },
+  {
+    "Id": 110302,
+    "Type": 1,
+    "DisplayName": "Julia: Naughty in Yukata",
+    "Name": "@Julia_B",
+    "AssetId": "110302",
+    "CharacterMasterId": 110302
+  },
+  {
+    "Id": 110303,
+    "Type": 1,
+    "DisplayName": "Julia",
+    "Name": "@Julia_B",
+    "AssetId": "110001c",
+    "CharacterMasterId": 110301
+  },
+  {
+    "Id": 110304,
+    "Type": 1,
+    "DisplayName": "Julia Burns",
+    "Name": "@Julia_B",
+    "AssetId": "110003c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 110305,
+    "Type": 1,
+    "DisplayName": "Julia Barnes \"Freely Sparkling Joker Card\"",
+    "Name": "@Julia_B",
+    "AssetId": "110303",
+    "CharacterMasterId": 110303
+  },
+  {
+    "Id": 111001,
+    "Type": 1,
+    "DisplayName": "Liu",
+    "Name": "@L_Cuilan",
+    "AssetId": "111001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 111301,
+    "Type": 1,
+    "DisplayName": "Liu: Architect of Chaos",
+    "Name": "@L_Cuilan",
+    "AssetId": "111301",
+    "CharacterMasterId": 111301
+  },
+  {
+    "Id": 111302,
+    "Type": 1,
+    "DisplayName": "Liu: Shy Casino Bunny",
+    "Name": "@L_Cuilan",
+    "AssetId": "111302",
+    "CharacterMasterId": 111302
+  },
+  {
+    "Id": 112001,
+    "Type": 1,
+    "DisplayName": "Saya",
+    "Name": "@Saya_S",
+    "AssetId": "112001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 112301,
+    "Type": 1,
+    "DisplayName": "Saya: Secretly Yearning Lady",
+    "Name": "@Saya_S",
+    "AssetId": "112301",
+    "CharacterMasterId": 112301
+  },
+  {
+    "Id": 112302,
+    "Type": 1,
+    "DisplayName": "Saya: Bunny in Heat",
+    "Name": "@Saya_S",
+    "AssetId": "112302",
+    "CharacterMasterId": 112302
+  },
+  {
+    "Id": 113301,
+    "Type": 1,
+    "DisplayName": "Fee: Empty Actress",
+    "Name": "@Fee_D",
+    "AssetId": "113301",
+    "CharacterMasterId": 113301
+  },
+  {
+    "Id": 113302,
+    "Type": 1,
+    "DisplayName": "Fee: Shy and Steamy",
+    "Name": "@Fee_D",
+    "AssetId": "113302",
+    "CharacterMasterId": 113302
+  },
+  {
+    "Id": 113303,
+    "Type": 1,
+    "DisplayName": "Fee",
+    "Name": "@Fee_D",
+    "AssetId": "113001c",
+    "CharacterMasterId": 113302
+  },
+  {
+    "Id": 113304,
+    "Type": 1,
+    "DisplayName": "Fee Drese: Enthusiastic Executive Member",
+    "Name": "@Fee_D",
+    "AssetId": "113303",
+    "CharacterMasterId": 113303
+  },
+  {
+    "Id": 114001,
+    "Type": 1,
+    "DisplayName": "Anis",
+    "Name": "@Anis_B",
+    "AssetId": "114001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 114301,
+    "Type": 1,
+    "DisplayName": "Anis: Love-Hungry Tease",
+    "Name": "@Anis_B",
+    "AssetId": "114301",
+    "CharacterMasterId": 114301
+  },
+  {
+    "Id": 114302,
+    "Type": 1,
+    "DisplayName": "Anis",
+    "Name": "@Anis_B",
+    "AssetId": "114002c",
+    "CharacterMasterId": 114301
+  },
+  {
+    "Id": 114303,
+    "Type": 1,
+    "DisplayName": "Anis Bennett \"Beach Sweet Devil\"",
+    "Name": "@Anis_B",
+    "AssetId": "114302",
+    "CharacterMasterId": 114302
+  },
+  {
+    "Id": 115301,
+    "Type": 1,
+    "DisplayName": "Hiiro: Scarlet Lone Wolf",
+    "Name": "@Hiiro_S",
+    "AssetId": "115301",
+    "CharacterMasterId": 115301
+  },
+  {
+    "Id": 115302,
+    "Type": 1,
+    "DisplayName": "Hiiro Sakakino \"Sprinting Lone Wolf of Freedom\"",
+    "Name": "@Hiiro_S",
+    "AssetId": "115302",
+    "CharacterMasterId": 115302
+  },
+  {
+    "Id": 116301,
+    "Type": 1,
+    "DisplayName": "Flute: Gyaru Influencer",
+    "Name": "@Flute_M",
+    "AssetId": "116301",
+    "CharacterMasterId": 116301
+  },
+  {
+    "Id": 116302,
+    "Type": 1,
+    "DisplayName": "Flute: #CuteVampireStreamer",
+    "Name": "@Flute_M",
+    "AssetId": "116302",
+    "CharacterMasterId": 116302
+  },
+  {
+    "Id": 116303,
+    "Type": 1,
+    "DisplayName": "Flute: #Hype Christmas Santa Gyaru",
+    "Name": "@Flute_M",
+    "AssetId": "116303",
+    "CharacterMasterId": 116303
+  },
+  {
+    "Id": 117301,
+    "Type": 1,
+    "DisplayName": "Evi: Genius Hacker",
+    "Name": "@Evi_L",
+    "AssetId": "117301",
+    "CharacterMasterId": 117301
+  },
+  {
+    "Id": 117302,
+    "Type": 1,
+    "DisplayName": "Evi: Jiangshi Hacker",
+    "Name": "@Evi_L",
+    "AssetId": "117302",
+    "CharacterMasterId": 117302
+  },
+  {
+    "Id": 117303,
+    "Type": 1,
+    "DisplayName": "Evi Leenhardt",
+    "Name": "@Evi_L",
+    "AssetId": "117001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 117304,
+    "Type": 1,
+    "DisplayName": "Evi Leenhardt: Ideal-Seeking Executive Member",
+    "Name": "@Evi_L",
+    "AssetId": "117303",
+    "CharacterMasterId": 117303
+  },
+  {
+    "Id": 118301,
+    "Type": 1,
+    "DisplayName": "Sienna: Former Diva",
+    "Name": "@Sienna_C",
+    "AssetId": "118301",
+    "CharacterMasterId": 118301
+  },
+  {
+    "Id": 118302,
+    "Type": 1,
+    "DisplayName": "Sienna: Serene Diva",
+    "Name": "@Sienna_C",
+    "AssetId": "118302",
+    "CharacterMasterId": 118302
+  },
+  {
+    "Id": 118303,
+    "Type": 1,
+    "DisplayName": "Sienna Clark",
+    "Name": "@Sienna_C",
+    "AssetId": "118002c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 118304,
+    "Type": 1,
+    "DisplayName": "Sienna Clark",
+    "Name": "@Sienna_C",
+    "AssetId": "118003c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 119301,
+    "Type": 1,
+    "DisplayName": "Layla: Fighting Entrepreneur",
+    "Name": "@Layla_J",
+    "AssetId": "119301",
+    "CharacterMasterId": 119301
+  },
+  {
+    "Id": 119302,
+    "Type": 1,
+    "DisplayName": "Layla",
+    "Name": "@Layla_J",
+    "AssetId": "119001c",
+    "CharacterMasterId": 119301
+  },
+  {
+    "Id": 119303,
+    "Type": 1,
+    "DisplayName": "Layla Jenkins \"Savvy Angel Nurse\"",
+    "Name": "@Layla_J",
+    "AssetId": "119302",
+    "CharacterMasterId": 119302
+  },
+  {
+    "Id": 120001,
+    "Type": 1,
+    "DisplayName": "Rosie",
+    "Name": "@Rosie_H",
+    "AssetId": "120001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 120301,
+    "Type": 1,
+    "DisplayName": "Rosie: Fantasy Sculptor",
+    "Name": "@Rosie_H",
+    "AssetId": "120301",
+    "CharacterMasterId": 120301
+  },
+  {
+    "Id": 120302,
+    "Type": 1,
+    "DisplayName": "Rosie Hughes \"Bewitching Promo Girl\"",
+    "Name": "@Rosie_H",
+    "AssetId": "120302",
+    "CharacterMasterId": 120302
+  },
+  {
+    "Id": 120303,
+    "Type": 1,
+    "DisplayName": "Rosie Hughes \"Bewitching Promo Girl\"",
+    "Name": "@Rosie_H",
+    "AssetId": "120301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 121301,
+    "Type": 1,
+    "DisplayName": "Dorothea: Noble Grace",
+    "Name": "@Dorothea_K",
+    "AssetId": "121301",
+    "CharacterMasterId": 121301
+  },
+  {
+    "Id": 121302,
+    "Type": 1,
+    "DisplayName": "Dorothea: Herald of a New Era",
+    "Name": "@Dorothea_K",
+    "AssetId": "121302",
+    "CharacterMasterId": 121302
+  },
+  {
+    "Id": 121303,
+    "Type": 1,
+    "DisplayName": "Dorothea Kirkland",
+    "Name": "@Dorothea_K",
+    "AssetId": "121001c",
+    "CharacterMasterId": 121302
+  },
+  {
+    "Id": 122201,
+    "Type": 1,
+    "DisplayName": "Miriam: Sprightly Maid",
+    "Name": "@Miriam_H",
+    "AssetId": "122201",
+    "CharacterMasterId": 122201
+  },
+  {
+    "Id": 122301,
+    "Type": 1,
+    "DisplayName": "Miriam Hayward \"Energetic Grand Mage\"",
+    "Name": "@Miriam_H",
+    "AssetId": "122301",
+    "CharacterMasterId": 122301
+  },
+  {
+    "Id": 123201,
+    "Type": 1,
+    "DisplayName": "Harriet: Sharp-Tongued Maid",
+    "Name": "@Harriet_M",
+    "AssetId": "123201",
+    "CharacterMasterId": 123201
+  },
+  {
+    "Id": 123301,
+    "Type": 1,
+    "DisplayName": "Harriet Mills \"Foul-Mouthed Great Sage\"",
+    "Name": "@Harriet_M",
+    "AssetId": "123301",
+    "CharacterMasterId": 123301
+  },
+  {
+    "Id": 124201,
+    "Type": 1,
+    "DisplayName": "Kate: Timid Maid",
+    "Name": "@Kate_F",
+    "AssetId": "124201",
+    "CharacterMasterId": 124201
+  },
+  {
+    "Id": 124301,
+    "Type": 1,
+    "DisplayName": "Kate Fournier \"Shy Paladin\"",
+    "Name": "@Kate_F",
+    "AssetId": "124301",
+    "CharacterMasterId": 124301
+  },
+  {
+    "Id": 125001,
+    "Type": 1,
+    "DisplayName": "Julie",
+    "Name": "@Julie_S",
+    "AssetId": "125001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 125101,
+    "Type": 1,
+    "DisplayName": "Julie: Reckless Tomboy",
+    "Name": "@Julie_S",
+    "AssetId": "125101",
+    "CharacterMasterId": 125101
+  },
+  {
+    "Id": 125301,
+    "Type": 1,
+    "DisplayName": "Julie: Snowy Mountain Girl",
+    "Name": "@Julie_S",
+    "AssetId": "125301",
+    "CharacterMasterId": 125301
+  },
+  {
+    "Id": 126001,
+    "Type": 1,
+    "DisplayName": "Laura",
+    "Name": "@Laura_K",
+    "AssetId": "126001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 126101,
+    "Type": 1,
+    "DisplayName": "Laura: Pre-Class A's Big Sis",
+    "Name": "@Laura_K",
+    "AssetId": "126101",
+    "CharacterMasterId": 126101
+  },
+  {
+    "Id": 126301,
+    "Type": 1,
+    "DisplayName": "Laura",
+    "Name": "@Laura_K",
+    "AssetId": "126301",
+    "CharacterMasterId": 126301
+  },
+  {
+    "Id": 127001,
+    "Type": 1,
+    "DisplayName": "Shinka",
+    "Name": "@Shinka_H",
+    "AssetId": "127001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 127101,
+    "Type": 1,
+    "DisplayName": "Shinka: Stoic Hard Worker",
+    "Name": "@Shinka_H",
+    "AssetId": "127101",
+    "CharacterMasterId": 127101
+  },
+  {
+    "Id": 127301,
+    "Type": 1,
+    "DisplayName": "Shinka: Sports Fest Supporter",
+    "Name": "@Shinka_H",
+    "AssetId": "127301",
+    "CharacterMasterId": 127301
+  },
+  {
+    "Id": 128001,
+    "Type": 1,
+    "DisplayName": "Noelle",
+    "Name": "@Noelle_A",
+    "AssetId": "128001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 128101,
+    "Type": 1,
+    "DisplayName": "Noelle: Unstoppable Destroyer",
+    "Name": "@Noelle_A",
+    "AssetId": "128101",
+    "CharacterMasterId": 128101
+  },
+  {
+    "Id": 128301,
+    "Type": 1,
+    "DisplayName": "Noelle: Sports Fest Hooligan",
+    "Name": "@Noelle_A",
+    "AssetId": "128301",
+    "CharacterMasterId": 128301
+  },
+  {
+    "Id": 129301,
+    "Type": 1,
+    "DisplayName": "Lucie: Guard Dog Maid",
+    "Name": "@Lucie_M",
+    "AssetId": "129301",
+    "CharacterMasterId": 129301
+  },
+  {
+    "Id": 129302,
+    "Type": 1,
+    "DisplayName": "Lucie: Close Companion",
+    "Name": "@Lucie_M",
+    "AssetId": "129302",
+    "CharacterMasterId": 129302
+  },
+  {
+    "Id": 129303,
+    "Type": 1,
+    "DisplayName": "Lucie Moorcroft",
+    "Name": "@Lucie_M",
+    "AssetId": "129001c",
+    "CharacterMasterId": 129302
+  },
+  {
+    "Id": 130301,
+    "Type": 1,
+    "DisplayName": "Lilly: Hero of Justice",
+    "Name": "@Lilly_L",
+    "AssetId": "130301",
+    "CharacterMasterId": 130301
+  },
+  {
+    "Id": 130302,
+    "Type": 1,
+    "DisplayName": "Lilly: Heroic Singer",
+    "Name": "@Lilly_L",
+    "AssetId": "130302",
+    "CharacterMasterId": 130302
+  },
+  {
+    "Id": 130303,
+    "Type": 1,
+    "DisplayName": "Lilly Lavoix",
+    "Name": "@Lilly_L",
+    "AssetId": "130002c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 131301,
+    "Type": 1,
+    "DisplayName": "Jiang: Committee Strategist",
+    "Name": "@J_Xiaohua",
+    "AssetId": "131301",
+    "CharacterMasterId": 131301
+  },
+  {
+    "Id": 131302,
+    "Type": 1,
+    "DisplayName": "Jiang Xiaohua \"Beach Schemer\"",
+    "Name": "@J_Xiaohua",
+    "AssetId": "131302",
+    "CharacterMasterId": 131302
+  },
+  {
+    "Id": 132301,
+    "Type": 1,
+    "DisplayName": "Sumika: True Childhood Friend",
+    "Name": "@Sumika_K",
+    "AssetId": "132301",
+    "CharacterMasterId": 132301
+  },
+  {
+    "Id": 133301,
+    "Type": 1,
+    "DisplayName": "Meiya: Fated Swordsmaiden",
+    "Name": "@Meiya_M",
+    "AssetId": "133301",
+    "CharacterMasterId": 133301
+  },
+  {
+    "Id": 134301,
+    "Type": 1,
+    "DisplayName": "Miki: Peerless Sharpshooter",
+    "Name": "@Miki_T",
+    "AssetId": "134301",
+    "CharacterMasterId": 134301
+  },
+  {
+    "Id": 135001,
+    "Type": 1,
+    "DisplayName": "Chizuru: Domestic Leader",
+    "Name": "@Chizuru_S",
+    "AssetId": "135301",
+    "CharacterMasterId": 135301
+  },
+  {
+    "Id": 136001,
+    "Type": 1,
+    "DisplayName": "Mikoto: Natural Born Survivor",
+    "Name": "@Mikoto_Y",
+    "AssetId": "136301",
+    "CharacterMasterId": 136301
+  },
+  {
+    "Id": 137001,
+    "Type": 1,
+    "DisplayName": "Kei",
+    "Name": "@Kei_A",
+    "AssetId": "137301",
+    "CharacterMasterId": 137301
+  },
+  {
+    "Id": 138301,
+    "Type": 1,
+    "DisplayName": "Reivel: Noble Runway Model",
+    "Name": "@Reivel_B",
+    "AssetId": "138301",
+    "CharacterMasterId": 138301
+  },
+  {
+    "Id": 138302,
+    "Type": 1,
+    "DisplayName": "Reivel",
+    "Name": "@Reivel_B",
+    "AssetId": "138001c",
+    "CharacterMasterId": 138301
+  },
+  {
+    "Id": 139301,
+    "Type": 1,
+    "DisplayName": "Luna: Smart and Hungry",
+    "Name": "@Luna_M",
+    "AssetId": "139301",
+    "CharacterMasterId": 139301
+  },
+  {
+    "Id": 140301,
+    "Type": 1,
+    "DisplayName": "Lydia: Pure-Hearted Genius",
+    "Name": "@Lydia_E",
+    "AssetId": "140301",
+    "CharacterMasterId": 140301
+  },
+  {
+    "Id": 140302,
+    "Type": 1,
+    "DisplayName": "Lydia Eldridge \"Helping Stroll in Summer\"",
+    "Name": "@Lydia_E",
+    "AssetId": "140301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 140303,
+    "Type": 1,
+    "DisplayName": "Lydia Eldridge \"Helping Stroll in Summer\"",
+    "Name": "@Lydia_E",
+    "AssetId": "140302",
+    "CharacterMasterId": 140302
+  },
+  {
+    "Id": 141301,
+    "Type": 1,
+    "DisplayName": "Carina: Gyaru Vice Chair",
+    "Name": "@Carina_G",
+    "AssetId": "141301",
+    "CharacterMasterId": 141301
+  },
+  {
+    "Id": 141302,
+    "Type": 1,
+    "DisplayName": "Carina Gentile",
+    "Name": "@Carina_G",
+    "AssetId": "141001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 141303,
+    "Type": 1,
+    "DisplayName": "Carina Gentile \"Downer Santa Gyaru\"",
+    "Name": "@Carina_G",
+    "AssetId": "141302",
+    "CharacterMasterId": 141302
+  },
+  {
+    "Id": 142301,
+    "Type": 1,
+    "DisplayName": "Mao: Bumbling Chairwoman",
+    "Name": "@Mao_T",
+    "AssetId": "142301",
+    "CharacterMasterId": 142301
+  },
+  {
+    "Id": 142302,
+    "Type": 1,
+    "DisplayName": "Mao Ooga \"Midsummer Disciplinary Committee Chair\"",
+    "Name": "@Mao_T",
+    "AssetId": "142302",
+    "CharacterMasterId": 142302
+  },
+  {
+    "Id": 142303,
+    "Type": 1,
+    "DisplayName": "Mao Taiga",
+    "Name": "@Mao_T",
+    "AssetId": "142001c",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 143301,
+    "Type": 1,
+    "DisplayName": "Olga: Steely Veteran Mother",
+    "Name": "@Olga_V",
+    "AssetId": "143301",
+    "CharacterMasterId": 143301
+  },
+  {
+    "Id": 143302,
+    "Type": 1,
+    "DisplayName": "Olga Volkova \"Loving Mother of the Steamy Hot Springs\"",
+    "Name": "@Olga_V",
+    "AssetId": "143302",
+    "CharacterMasterId": 143302
+  },
+  {
+    "Id": 144301,
+    "Type": 1,
+    "DisplayName": "Nadja: Dazzling Prodigy",
+    "Name": "@Nadja_V",
+    "AssetId": "144301",
+    "CharacterMasterId": 144301
+  },
+  {
+    "Id": 145301,
+    "Type": 1,
+    "DisplayName": "Elena",
+    "Name": "@Elena_P",
+    "AssetId": "145301",
+    "CharacterMasterId": 145301
+  },
+  {
+    "Id": 145302,
+    "Type": 1,
+    "DisplayName": "Elena Pastelkova \"Refreshed Hard Worker\"",
+    "Name": "@Elena_P",
+    "AssetId": "145302",
+    "CharacterMasterId": 145302
+  },
+  {
+    "Id": 146301,
+    "Type": 1,
+    "DisplayName": "Tatyana",
+    "Name": "@Tatyana_D",
+    "AssetId": "146301",
+    "CharacterMasterId": 146301
+  },
+  {
+    "Id": 147301,
+    "Type": 1,
+    "DisplayName": "Nina Mishina \"Twin-Winged Frontrunners\"",
+    "Name": "@Nina_M",
+    "AssetId": "147301s",
+    "CharacterMasterId": 147301
+  },
+  {
+    "Id": 148301,
+    "Type": 1,
+    "DisplayName": "Takamura Yui \"Next Head of Fudai Samurai Family Takamura\"",
+    "Name": "@Yui_T",
+    "AssetId": "148301",
+    "CharacterMasterId": 148301
+  },
+  {
+    "Id": 149301,
+    "Type": 1,
+    "DisplayName": "Tarisa Manandal \"Innocent Troublemaker\"",
+    "Name": "@Tarisa_M",
+    "AssetId": "149301",
+    "CharacterMasterId": 149301
+  },
+  {
+    "Id": 150301,
+    "Type": 1,
+    "DisplayName": "Stella Bremer \"Statue Beauty\"",
+    "Name": "@Stella_B",
+    "AssetId": "150301",
+    "CharacterMasterId": 150301
+  },
+  {
+    "Id": 152301,
+    "Type": 1,
+    "DisplayName": "Cui Yifei \"Bao-Feng Squad Leader\"",
+    "Name": "@C_Yifei",
+    "AssetId": "152301",
+    "CharacterMasterId": 152301
+  },
+  {
+    "Id": 153301,
+    "Type": 1,
+    "DisplayName": "Fikatsia Latrova \"Ice Witch\"",
+    "Name": "@Ficarzia_R",
+    "AssetId": "153301",
+    "CharacterMasterId": 153301
+  },
+  {
+    "Id": 154301,
+    "Type": 1,
+    "DisplayName": "Kotoha: Rebel vs. the World",
+    "Name": "@Kotoha",
+    "AssetId": "154301",
+    "CharacterMasterId": 154301
+  },
+  {
+    "Id": 154302,
+    "Type": 1,
+    "DisplayName": "Kotoha \"A New Tomorrow Ahead\"",
+    "Name": "@Kotoha",
+    "AssetId": "154302",
+    "CharacterMasterId": 154302
+  },
+  {
+    "Id": 160301,
+    "Type": 1,
+    "DisplayName": "Vera Iskrova",
+    "Name": "@Vera_I",
+    "AssetId": "160301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 161301,
+    "Type": 1,
+    "DisplayName": "Isolde Falkenrath",
+    "Name": "@Isolde_F",
+    "AssetId": "161301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 162301,
+    "Type": 1,
+    "DisplayName": "Liliya Oriens \"Saint of the Holy Divine Realm\"",
+    "Name": "@Liliya_O",
+    "AssetId": "162301",
+    "CharacterMasterId": 162301
+  },
+  {
+    "Id": 163301,
+    "Type": 1,
+    "DisplayName": "Aya Monove \"Warrior of the Frontier Military Realm\"",
+    "Name": "@Aya_M",
+    "AssetId": "163301",
+    "CharacterMasterId": 163301
+  },
+  {
+    "Id": 164301,
+    "Type": 1,
+    "DisplayName": "Eva Prima",
+    "Name": "@Eva_P",
+    "AssetId": "164301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 500301,
+    "Type": 1,
+    "DisplayName": "Olga Volkova & Nadja Volkova \"Intertwined Mother-Daughter Bond\"",
+    "Name": "@Olga_V @Nadja_V",
+    "AssetId": "500301",
+    "CharacterMasterId": 500301
+  },
+  {
+    "Id": 500302,
+    "Type": 1,
+    "DisplayName": "Olga Volkova \"Intertwined Mother-Daughter Bond\"",
+    "Name": "@Olga_V",
+    "AssetId": "500302",
+    "CharacterMasterId": 500301
+  },
+  {
+    "Id": 500303,
+    "Type": 1,
+    "DisplayName": "Nadja Volkova \"Intertwined Mother-Daughter Bond\"",
+    "Name": "@Nadja_V",
+    "AssetId": "500303",
+    "CharacterMasterId": 500301
+  },
+  {
+    "Id": 501302,
+    "Type": 1,
+    "DisplayName": "Inia Sestina \"Scarlet Twins\"",
+    "Name": "@Inia_S",
+    "AssetId": "501302",
+    "CharacterMasterId": 501301
+  },
+  {
+    "Id": 501303,
+    "Type": 1,
+    "DisplayName": "Cryska Barchenowa \"Scarlet Twins\"",
+    "Name": "@Cryska_B",
+    "AssetId": "501303",
+    "CharacterMasterId": 501301
+  }
+]

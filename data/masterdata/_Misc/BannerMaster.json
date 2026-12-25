@@ -1,0 +1,129 @@
+[
+  {
+    "Id": 1,
+    "Order": 100,
+    "ImageStaticPath": "1_006",
+    "StartDate": [
+      "2025-04-01T00:00:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "JumpType": 2,
+    "JumpTargetId": 1,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2,
+    "Order": 99,
+    "ImageStaticPath": "subscription1",
+    "StartDate": [
+      "2025-04-01T00:00:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "JumpType": 39,
+    "JumpTargetId": 1,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 3,
+    "Order": 99,
+    "ImageStaticPath": "subscription2",
+    "StartDate": [
+      "2025-04-01T00:00:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "JumpType": 39,
+    "JumpTargetId": 2,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 1055,
+    "Order": 1,
+    "ImageStaticPath": "2045",
+    "StartDate": [
+      "2026-12-22T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "JumpType": 36,
+    "JumpTargetId": 54,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2076,
+    "Order": 72,
+    "ImageStaticPath": "20061",
+    "StartDate": [
+      "2026-12-15T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-30T04:59:59.0000000Z",
+      540
+    ],
+    "JumpType": 2,
+    "JumpTargetId": 20061,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2077,
+    "Order": 71,
+    "ImageStaticPath": "20062",
+    "StartDate": [
+      "2026-12-22T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "JumpType": 2,
+    "JumpTargetId": 20062,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 3022,
+    "Order": 2,
+    "ImageStaticPath": "1022_01",
+    "StartDate": [
+      "2026-12-17T12:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "JumpType": 14,
+    "JumpTargetId": 289,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 3029,
+    "Order": 1,
+    "ImageStaticPath": "1029",
+    "StartDate": [
+      "2026-12-24T12:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:00.0000000Z",
+      540
+    ],
+    "JumpType": 14,
+    "JumpTargetId": 375,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  }
+]

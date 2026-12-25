@@ -1,0 +1,3413 @@
+[
+  {
+    "Id": 1001,
+    "Names": {
+      "2": "Vital Core"
+    },
+    "Descriptions": {
+      "2": "The pulse of a soldier heals those around them. All allies recover <color=#27D327>4% HP</color> at battle start.",
+      "3": "The pulse of a soldier heals those around them. All allies recover <color=#27D327>15% HP</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1001"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1002,
+    "Names": {
+      "2": "Energy Cell"
+    },
+    "Descriptions": {
+      "2": "Restores <color=#27D327>30% more</color> HP when you rest.",
+      "3": "Restores <color=#27D327>100% more</color> HP when you rest."
+    },
+    "AssetIds": {
+      "2": "1002"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1003,
+    "Names": {
+      "2": "Worm Crush"
+    },
+    "Descriptions": {
+      "2": "Waves erode enemy lines. Enemies' ATK decreases at battle start by <color=#ff701a>10%</color>."
+    },
+    "AssetIds": {
+      "2": "1003"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 1004,
+    "Names": {
+      "2": "Power Force"
+    },
+    "Descriptions": {
+      "2": "The pressure is on! ATK increases by <color=#ff701a>5%</color> at battle start.",
+      "3": "The pressure is on! ATK increases by <color=#ff701a>28%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1004"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1005,
+    "Names": {
+      "2": "Double Strike"
+    },
+    "Descriptions": {
+      "2": "The blades wait for their time to strike. Every 3 AS uses, increases the following ATK by <color=#ff701a>50%</color>. (PP: -1)"
+    },
+    "AssetIds": {
+      "2": "1005"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 1006,
+    "Names": {
+      "3": "Explosion"
+    },
+    "Descriptions": {
+      "3": "Unstable particles move violently. The first ATK skill used deals <color=#ff701a>20%</color> more DMG.",
+      "4": "Unstable particles move violently. The first ATK skill used deals <color=#ff701a>63%</color> more DMG."
+    },
+    "AssetIds": {
+      "3": "1006"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1007,
+    "Names": {
+      "3": "Life Force"
+    },
+    "Descriptions": {
+      "3": "Activated cells wriggle with life. Max HP increases by <color=#ff701a>20%</color>."
+    },
+    "AssetIds": {
+      "3": "1007"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1008,
+    "Names": {
+      "3": "Absolute Force"
+    },
+    "Descriptions": {
+      "3": "Your true power is starting to shine! All allies' Skill Lv. <color=#ff701a>increase by 1</color> during dives. (Stackable)",
+      "4": "Your true power is starting to shine! All allies' Skill Lv. <color=#ff701a>increase by 3</color> during dives. (Stackable)"
+    },
+    "AssetIds": {
+      "3": "1008"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1009,
+    "Names": {
+      "2": "Restore"
+    },
+    "Descriptions": {
+      "2": "Small ature nanobot energy is your friend. <color=#27D327>Restores 30% HP</color> every time you visit the shop.",
+      "3": "Small ature nanobot energy is your friend. <color=#27D327>Restores 47% HP</color> every time you visit the shop.",
+      "4": "Small ature nanobot energy is your friend. <color=#27D327>Restores 64% HP</color> every time you visit the shop.",
+      "5": "Small ature nanobot energy is your friend. <color=#27D327>Restores 81% HP</color> every time you visit the shop.",
+      "6": "Small ature nanobot energy is your friend. <color=#27D327>Restores 100% HP</color> every time you visit the shop."
+    },
+    "AssetIds": {
+      "2": "1009"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1010,
+    "Names": {
+      "2": "Boost Gear"
+    },
+    "Descriptions": {
+      "2": "Unstable activation particles move rapidly. Allies SPD increases by <color=#ff701a>10%</color> at battle start.",
+      "3": "Unstable activation particles move rapidly. Allies SPD increases by <color=#ff701a>35%</color> at battle start.",
+      "4": "Unstable activation particles move rapidly. Allies SPD increases by <color=#ff701a>80%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1011,
+    "Names": {
+      "2": "Life-X"
+    },
+    "Descriptions": {
+      "2": "Sleeping life forces awaken, increasing max HP by <color=#ff701a>14%</color>."
+    },
+    "AssetIds": {
+      "2": "1011"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 1012,
+    "Names": {
+      "2": "Harvest"
+    },
+    "Descriptions": {
+      "2": "Life slowly takes shape… Obtain <color=#ff701a>1</color> random Relic during rest."
+    },
+    "AssetIds": {
+      "2": "1012"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 1013,
+    "Names": {
+      "2": "Tatsumiya Core"
+    },
+    "Descriptions": {
+      "2": "Shiny… Obtain <color=#ff701a>12% more</color>Ore, but it <color=#00aab9>loses its effects</color> when you enter the shop.",
+      "3": "Shiny… Obtain <color=#ff701a>59% more</color>Ore, but it <color=#00aab9>loses its effects</color> when you enter the shop.",
+      "4": "Shiny… Obtain <color=#ff701a>106% more</color>Ore, but it <color=#00aab9>loses its effects</color> when you enter the shop.",
+      "5": "Shiny… Obtain <color=#ff701a>153% more</color>Ore, but it <color=#00aab9>loses its effects</color> when you enter the shop.",
+      "6": "Shiny… Obtain <color=#ff701a>200% more</color>Ore, but it <color=#00aab9>loses its effects</color> when you enter the shop."
+    },
+    "AssetIds": {
+      "2": "1013"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1014,
+    "Names": {
+      "2": "Phase Shift"
+    },
+    "Descriptions": {
+      "2": "Dodge hits like a pro pilot! Decreases all enemies' SPD by <color=#ff701a>10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1014"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 1015,
+    "Names": {
+      "2": "Reflect"
+    },
+    "Descriptions": {
+      "2": "Barrier reflects attacks. Causes <color=#ff701a>50% Physical DMG</color> to enemies. (PP:1)",
+      "3": "Barrier reflects attacks. Causes <color=#ff701a>187% Physical DMG</color> to enemies. (PP:1)",
+      "4": "Barrier reflects attacks. Causes <color=#ff701a>324% Physical DMG</color> to enemies. (PP:1)"
+    },
+    "AssetIds": {
+      "2": "1015"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1016,
+    "Names": {
+      "3": "Fast Code"
+    },
+    "Descriptions": {
+      "3": "Systems accelerated! SPD increases by <color=#ff701a>10%</color> after 3 AS uses. (PP: -1)",
+      "4": "Systems accelerated! SPD increases by <color=#ff701a>47%</color> after 3 AS uses. (PP: -1)",
+      "5": "Systems accelerated! SPD increases by <color=#ff701a>94%</color> after 3 AS uses. (PP: -1)",
+      "6": "Systems accelerated! SPD increases by <color=#ff701a>150%</color> after 3 AS uses. (PP: -1)"
+    },
+    "AssetIds": {
+      "3": "1016"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1017,
+    "Names": {
+      "4": "Revival"
+    },
+    "Descriptions": {
+      "4": "System reboot. Feel the effects of <color=#27D327>Anticipation</color>. Restores <color=#27D327>50% HP</color>. (PP: -1/use)"
+    },
+    "AssetIds": {
+      "4": "1017"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1018,
+    "Names": {
+      "3": "Resonance"
+    },
+    "Descriptions": {
+      "3": "Resonance amplification! Each ally gains <color=#ff701a>+5% ATK</color> every 3 Active Skills used. (PP: -1)",
+      "4": "Resonance amplification! Each ally gains <color=#ff701a>+28% ATK</color> every 3 Active Skills used. (PP: -1)",
+      "5": "Resonance amplification! Each ally gains <color=#ff701a>+55% ATK</color> every 3 Active Skills used. (PP: -1)",
+      "6": "Resonance amplification! Each ally gains <color=#ff701a>+80% ATK</color> every 3 Active Skills used. (PP: -1)"
+    },
+    "AssetIds": {
+      "3": "1018"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1019,
+    "Names": {
+      "4": "Override"
+    },
+    "Descriptions": {
+      "4": "Calculated attack activated. Deals <color=#ff701a>40 DMG</color> to all enemies at the start of battle based on average ally ATK.",
+      "5": "ATK Calculation activated. <color=#ff701a>+145 DMG</color> based on allies' average ATK at battle start.",
+      "6": "ATK Calculation activated. <color=#ff701a>+250 DMG based on allies' average ATK</color>."
+    },
+    "AssetIds": {
+      "4": "1019"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1020,
+    "Names": {
+      "3": "Nova Recovery"
+    },
+    "Descriptions": {
+      "3": "Light shines upon those who need it. HP is <color=#27D327>restored by 50%</color> at the start of boss battles.",
+      "4": "Light shines upon those who need it. HP is <color=#27D327>restored by 100%</color> at the start of boss battles."
+    },
+    "AssetIds": {
+      "3": "1020"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1021,
+    "Names": {
+      "4": "AP Trinity"
+    },
+    "Descriptions": {
+      "4": "Control Cycle activated. All allies gain <color=#ff701a>+1 AP</color> every 3rd turn.",
+      "5": "Control Cycle activated. All allies gain <color=#ff701a>+3 AP</color> every 3rd turn.",
+      "6": "Control Cycle activated. All allies gain <color=#ff701a>+6 AP</color> every 3rd turn."
+    },
+    "AssetIds": {
+      "4": "1021"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1022,
+    "Names": {
+      "4": "Impulse"
+    },
+    "Descriptions": {
+      "4": "The output control layer provides protection, making you immune to <color=#ff701a>ATK reduction effects</color> during battle."
+    },
+    "AssetIds": {
+      "4": "1022"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1023,
+    "Names": {
+      "3": "Downforce"
+    },
+    "Descriptions": {
+      "3": "Buffer deploys. <color=#ff701a>-8% DMG</color> for 2 actions after using an Active Skill 3 times. (PP:1)",
+      "4": "Buffer deploys. <color=#ff701a>-35% DMG</color> for 2 actions after using an Active Skill 3 times. (PP:1)"
+    },
+    "AssetIds": {
+      "3": "1023"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1024,
+    "Names": {
+      "3": "Quad Selector (Unused)"
+    },
+    "Descriptions": {
+      "3": "Choice options expanded. You can now choose <color=#ff701a>1</color> more Relic. (Unstackable)"
+    },
+    "AssetIds": {
+      "3": "1024"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1025,
+    "Names": {
+      "3": "Legion Soul"
+    },
+    "Descriptions": {
+      "3": "Starting reconstruction… Heals <color=#27D327>24%</color> HP if the unit is below 50% at the end of the battle.",
+      "4": "Starting reconstruction… Heals <color=#27D327>72%</color> HP if the unit is below 50% at the end of the battle.",
+      "5": "Starting reconstruction… Heals <color=#27D327>72%</color> HP if the unit is below 75% at the end of the battle."
+    },
+    "AssetIds": {
+      "3": "1025"
+    },
+    "Rarity": 3,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1026,
+    "Names": {
+      "4": "X-tome"
+    },
+    "Descriptions": {
+      "4": "An extremely powerful barrier deploys, making DMG received <color=#ff701a>1</color> for 1 hit every 3 turns."
+    },
+    "AssetIds": {
+      "4": "1026"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1027,
+    "Names": {
+      "4": "Life Shell"
+    },
+    "Descriptions": {
+      "4": "As the bio armor takes shape, it increases max HP by <color=#ff701a>28%</color>."
+    },
+    "AssetIds": {
+      "4": "1027"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1028,
+    "Names": {
+      "4": "Omega Mineral"
+    },
+    "Descriptions": {
+      "4": "UnknownOre hit. All Tatsumiya Ore in your inventory <color=#ff701a>triples</color> when obtained."
+    },
+    "AssetIds": {
+      "4": "1028"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1029,
+    "Names": {
+      "4": "Nova's End"
+    },
+    "Descriptions": {
+      "4": "CRT EN unlocked. Deals <color=#ff701a>1040x allies' average ATK DMG</color> at the end of turn 3.",
+      "5": "CRT EN unlocked. Deals <color=#ff701a>1420x allies' average ATK DMG</color> at the end of turn 2.",
+      "6": "CRT EN unlocked. Deals <color=#ff701a>1800x allies' average ATK DMG</color> at the end of turn 1."
+    },
+    "AssetIds": {
+      "4": "1029"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1030,
+    "Names": {
+      "5": "Collectors"
+    },
+    "Descriptions": {
+      "5": "Long-lost memory unlocked. Risky Battles reward <color=#ff701a>1</color> Relic."
+    },
+    "AssetIds": {
+      "5": "1030"
+    },
+    "Rarity": 5,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1031,
+    "Names": {
+      "4": "Armor Shell"
+    },
+    "Descriptions": {
+      "4": "Auto barrier activated. DEF <color=#ff701a>increases by 8%</color> for every turn.",
+      "5": "Auto barrier activated. DEF <color=#ff701a>increases by 30%</color> for every turn."
+    },
+    "AssetIds": {
+      "4": "1031"
+    },
+    "Rarity": 4,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1032,
+    "Names": {
+      "5": "Lost Gamble"
+    },
+    "Descriptions": {
+      "5": "Systems unstable… Obtain <color=#ff701a>3</color> random Relics, but allies lose <color=#00aab9>10%</color> of their max HP."
+    },
+    "AssetIds": {
+      "5": "1032"
+    },
+    "Rarity": 5,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1033,
+    "Names": {
+      "4": "Shield Zero"
+    },
+    "Descriptions": {
+      "4": "DEF mechanism deployed. <color=#ff701a>Nullify</color> the first hit taken."
+    },
+    "AssetIds": {
+      "4": "1033"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1034,
+    "Names": {
+      "4": "Absorb"
+    },
+    "Descriptions": {
+      "4": "Tunable Absorption activated! Recover <color=#27D327>4% HP</color> whenever PS is activated.",
+      "5": "Tunable Absorption activated! Recover <color=#27D327>15% HP</color> whenever PS is activated.",
+      "6": "Resonant Absorption activated! Recover <color=#27D327>50% HP</color> whenever PS is activated."
+    },
+    "AssetIds": {
+      "4": "1034"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1035,
+    "Names": {
+      "5": "Dynamo Flow"
+    },
+    "Descriptions": {
+      "5": "Rotation process accelerated. All allies gain <color=#ff701a>+1 AP</color> every 2 turns.",
+      "6": "Rotation process accelerated. All allies gain <color=#ff701a>+3 AP</color> every 2 turns."
+    },
+    "AssetIds": {
+      "5": "1035"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1036,
+    "Names": {
+      "2": "Life Curse"
+    },
+    "Descriptions": {
+      "2": "This powerful curse decreases all allies' HP by <color=#ff701a>10%</color> at the start of battle.",
+      "3": "This powerful curse increases all allies' HP by <color=#ff701a>5%</color> at the start of battle.",
+      "4": "This powerful curse increases all allies' HP by <color=#ff701a>30%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "2": "1036"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1037,
+    "Names": {
+      "2": "Boost Curse"
+    },
+    "Descriptions": {
+      "2": "A powerful curse that decreases allies' ATK by <color=#ff701a>10%</color> at battle start.",
+      "3": "The strong can overcome any curse! All allies' ATK increases by <color=#ff701a>5%</color> at battle start.",
+      "4": "The strong can overcome any curse! All allies' ATK increases by <color=#ff701a>30%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1037"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1038,
+    "Names": {
+      "2": "Armor Curse"
+    },
+    "Descriptions": {
+      "2": "This powerful curse lowers allies' DEF by <color=#ff701a>10%</color> at battle start.",
+      "3": "This powerful curse lowers allies' DEF by <color=#ff701a>5%</color> at battle start.",
+      "4": "A powerful curse that increases all allies' DEF by <color=#ff701a>30%</color>."
+    },
+    "AssetIds": {
+      "2": "1038"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1039,
+    "Names": {
+      "2": "Speed Curse"
+    },
+    "Descriptions": {
+      "2": "This powerful curse decreases allies' SPD by <color=#ff701a>10%</color> at battle start.",
+      "3": "A powerful curse that increases all allies' SPD by <color=#ff701a>5%</color>.",
+      "4": "A powerful curse that increases all allies' SPD by <color=#ff701a>30%</color>."
+    },
+    "AssetIds": {
+      "2": "1039"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1040,
+    "Names": {
+      "3": "Necro Seal"
+    },
+    "Descriptions": {
+      "3": "A Cursed talisman. Deal <color=#ff701a>+200%</color> DMG for 2 actions, but HP decreases by <color=#00aab9>20%</color>.",
+      "4": "A Cursed talisman. Deal <color=#ff701a>+30%</color> DMG for 2 actions.",
+      "5": "A Cursed talisman. Deal <color=#ff701a>+125%</color> DMG for 2 actions.",
+      "6": "A Cursed talisman. Deal <color=#ff701a>+200%</color> DMG for 2 actions."
+    },
+    "AssetIds": {
+      "3": "1040"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1041,
+    "Names": {
+      "2": "Life Seal"
+    },
+    "Descriptions": {
+      "2": "A fair trade. Allies recover <color=#27D327>10% HP</color> at battle start, but deal <color=#00aab9>5% less DMG</color>.",
+      "3": "A fair trade. Allies recover <color=#27D327>10% HP</color> at battle start.",
+      "4": "A fair trade. Allies recover <color=#27D327>32% HP</color> at battle start.",
+      "5": "A fair trade. Allies recover <color=#27D327>100% HP</color> and deal <color=#ff701a>10% more DMG</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1041"
+    },
+    "Rarity": 2,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1042,
+    "Names": {
+      "2": "Boost Seal"
+    },
+    "Descriptions": {
+      "2": "Quid pro quo. Increases ally ATK by <color=#ff701a>10%</color> at start of battle but decreases DMG by <color=#00aab9>5%</color>.",
+      "3": "Quid pro quo. Increases ally ATK by <color=#ff701a>10%</color> at battle start.",
+      "4": "Quid pro quo. Increases ally ATK by <color=#ff701a>32%</color> at battle start.",
+      "5": "Quid pro quo. Increases ally ATK by <color=#ff701a>100%</color> at start of battle and increases DMG by <color=#ff701a>10%</color>."
+    },
+    "AssetIds": {
+      "2": "1042"
+    },
+    "Rarity": 2,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1043,
+    "Names": {
+      "2": "Armor Seal"
+    },
+    "Descriptions": {
+      "2": "Quid pro quo. Increases allies' DEF by <color=#ff701a>10%</color> at battle start, but decreases DMG by <color=#00aab9>5%</color>.",
+      "3": "Quid pro quo. Increases allies' DEF by <color=#ff701a>10%</color> at battle start.",
+      "4": "Quid pro quo. Increases allies' DEF by <color=#ff701a>32%</color> at battle start.",
+      "5": "Quid pro quo. Increases allies' DEF by <color=#ff701a>100%</color> at battle start and DMG by <color=#ff701a>10%</color>."
+    },
+    "AssetIds": {
+      "2": "1043"
+    },
+    "Rarity": 2,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1044,
+    "Names": {
+      "2": "Speed Seal"
+    },
+    "Descriptions": {
+      "2": "Quid pro quo. Increases ally SPD by <color=#ff701a>10%</color> at start of battle but decreases DMG by <color=#00aab9>5%</color>.",
+      "3": "Quid pro quo. Increases ally SPD by <color=#ff701a>10%</color> at start of battle.",
+      "4": "Quid pro quo. Increases ally SPD by <color=#ff701a>32%</color> at start of battle.",
+      "5": "Quid pro quo. Increases ally SPD by <color=#ff701a>10%</color> at start of battle and DMG dealt increases by <color=#ff701a>10%</color>."
+    },
+    "AssetIds": {
+      "2": "1044"
+    },
+    "Rarity": 2,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1045,
+    "Names": {
+      "3": "Healing Limit"
+    },
+    "Descriptions": {
+      "3": "A little power boost. Increases HLG by <color=#ff701a>15%</color> at battle start for 2 actions.",
+      "4": "A little power boost. Increases HLG by <color=#ff701a>50%</color> at battle start for 2 actions."
+    },
+    "AssetIds": {
+      "3": "1045"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1046,
+    "Names": {
+      "3": "Boost Limit"
+    },
+    "Descriptions": {
+      "3": "A little power boost. Increases ATK by <color=#ff701a>15%</color> at battle start for 2 actions.",
+      "4": "A little power boost. Increases ATK by <color=#ff701a>50%</color> at battle start for 2 actions."
+    },
+    "AssetIds": {
+      "3": "1046"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1047,
+    "Names": {
+      "3": "Armor Limit"
+    },
+    "Descriptions": {
+      "3": "A little power boost. Increases DEF by <color=#ff701a>15%</color> at battle start for 2 actions.",
+      "4": "A little power boost. Increases DEF by <color=#ff701a>50%</color> at battle start for 2 actions."
+    },
+    "AssetIds": {
+      "3": "1047"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1048,
+    "Names": {
+      "3": "Speed Limiter"
+    },
+    "Descriptions": {
+      "3": "A little power boost. Increases SPD by <color=#ff701a>15%</color> at battle start for 2 actions.",
+      "4": "A little power boost. Increases SPD by <color=#ff701a>50%</color> at battle start for 2 actions."
+    },
+    "AssetIds": {
+      "3": "1048"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 1049,
+    "Names": {
+      "4": "Burning Meat"
+    },
+    "Descriptions": {
+      "4": "Burning hot meat. Using it will <color=#00aab9>burn</color> you for 1 action, but your ATK power increases by <color=#ff701a>15%</color>.",
+      "5": "Burning hot meat. ATK power increases by <color=#ff701a>45%</color> at battle start.",
+      "6": "Burning hot meat. ATK power increases by <color=#ff701a>220%</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "1049"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1050,
+    "Names": {
+      "4": "Frozen Meat"
+    },
+    "Descriptions": {
+      "4": "Ice-cold meat. Inflicts <color=#ff701a>Freeze</color> for 1 action at battle start, but increases DMG dealt by <color=#00aab9>15%</color>.",
+      "5": "Ice-cold meat. ATK stats increase by <color=#ff701a>45%</color> at battle start.",
+      "6": "Ice-cold meat. ATK stats increase by <color=#ff701a>220%</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "1050"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1051,
+    "Names": {
+      "3": "Beast Meat"
+    },
+    "Descriptions": {
+      "3": "What kind of meat is this? You're <color=#00aab9>stunned</color> for 1 action, but recover <color=#27D327>50% HP</color>.",
+      "4": "Meat analysis successful. Recover <color=#27D327>50% HP</color>.",
+      "5": "Meat analysis successful. Recover <color=#27D327>80% HP</color>."
+    },
+    "AssetIds": {
+      "3": "1051"
+    },
+    "Rarity": 3,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1052,
+    "Names": {
+      "2": "Barrier Crash"
+    },
+    "Descriptions": {
+      "2": "Waves erode enemy lines, decreasing DEF at battle start by <color=#ff701a>10%</color>.",
+      "3": "Waves erode enemy lines, decreasing DEF at battle start by <color=#ff701a>36%</color>."
+    },
+    "AssetIds": {
+      "2": "1052"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1053,
+    "Names": {
+      "4": "Drive Elixir"
+    },
+    "Descriptions": {
+      "4": "Regeneration reversed. <color=#00aab9>-50%</color> HLG and <color=#ff701a>+300</color> SPD.",
+      "5": "Regeneration Factor activated. <color=#ff701a>+300</color> ACT SPD.",
+      "6": "Regeneration Factor activated. <color=#ff701a>+600</color> ACT SPD."
+    },
+    "AssetIds": {
+      "4": "1053"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1054,
+    "Names": {
+      "5": "Collectors"
+    },
+    "Descriptions": {
+      "5": "Long-lost memory unlocked. Risky Battles reward <color=#ff701a>1</color> Relic."
+    },
+    "AssetIds": {
+      "5": "1030"
+    },
+    "Rarity": 5,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 1055,
+    "Names": {
+      "3": "Nightmare Doll"
+    },
+    "Descriptions": {
+      "3": "A powerful curse unleashed… Decreases enemies' CRT by <color=#ff701a>10%</color> at battle start.",
+      "4": "A powerful curse unleashed… Decreases enemies' CRT by <color=#ff701a>40%</color> at battle start.",
+      "5": "A powerful curse unleashed… Decreases enemies' CRT by <color=#ff701a>70%</color> at battle start.",
+      "6": "A powerful curse unleashed… Decreases enemies' CRT by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "3": "1055"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1056,
+    "Names": {
+      "2": "Omega Stone (Aggressive)"
+    },
+    "Descriptions": {
+      "2": "The ultimate factor is activated… Boosts Aggressive allies' DEF by <color=#ff701a>10%</color> at battle start.",
+      "3": "The ultimate factor is activated… Boosts Aggressive allies' DEF by <color=#ff701a>32%</color> at battle start.",
+      "4": "The ultimate factor is activated… Boosts Aggressive allies' DEF by <color=#ff701a>54%</color> at battle start.",
+      "5": "The ultimate factor is activated… Boosts Aggressive allies' DEF by <color=#ff701a>76%</color> at battle start.",
+      "6": "The ultimate factor is activated… Boosts Aggressive allies' DEF by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1056"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1057,
+    "Names": {
+      "2": "Omega Stone (Smart)"
+    },
+    "Descriptions": {
+      "2": "Ultimate factor activated… Boosts Smart allies' DEF by <color=#ff701a>10%</color> at battle start.",
+      "3": "Ultimate factor activated… Boosts Smart allies' DEF by <color=#ff701a>32%</color> at battle start.",
+      "4": "Ultimate factor activated… Boosts Smart allies' DEF by <color=#ff701a>54%</color> at battle start.",
+      "5": "Ultimate factor activated… Boosts Smart allies' DEF by <color=#ff701a>76%</color> at battle start.",
+      "6": "Ultimate factor activated… Boosts Smart allies' DEF by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1057"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1058,
+    "Names": {
+      "2": "Omega Stone (Shy)"
+    },
+    "Descriptions": {
+      "2": "Ultimate factor is activated… Boosts Shy allies' DEF by <color=#ff701a>10%</color> at battle start.",
+      "3": "Ultimate factor is activated… Boosts Shy allies' DEF by <color=#ff701a>32%</color> at battle start.",
+      "4": "Ultimate factor is activated… Boosts Shy allies' DEF by <color=#ff701a>54%</color> at battle start.",
+      "5": "Ultimate factor is activated… Boosts Shy allies' DEF by <color=#ff701a>76%</color> at battle start.",
+      "6": "Ultimate factor is activated… Boosts Shy allies' DEF by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1058"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1059,
+    "Names": {
+      "2": "Omega Stone (Cute)"
+    },
+    "Descriptions": {
+      "2": "Ultimate Factor activated. Cute allies' DEF increases by <color=#ff701a>10%</color>.",
+      "3": "Ultimate Factor activated. Cute allies' DEF increases by <color=#ff701a>32%</color>.",
+      "4": "Ultimate Factor activated. Cute allies' DEF increases by <color=#ff701a>54%</color>.",
+      "5": "Ultimate Factor activated. Cute allies' DEF increases by <color=#ff701a>76%</color>.",
+      "6": "Ultimate Factor activated. Cute allies' DEF increases by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "2": "1059"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1060,
+    "Names": {
+      "2": "Omega Stone (Comical)"
+    },
+    "Descriptions": {
+      "2": "Ultimate factor is activated… Boosts Comical allies' DEF by <color=#ff701a>10%</color> at battle start.",
+      "3": "Ultimate factor is activated… Boosts Comical allies' DEF by <color=#ff701a>32%</color> at battle start.",
+      "4": "Ultimate factor is activated… Boosts Comical allies' DEF by <color=#ff701a>54%</color> at battle start.",
+      "5": "Ultimate factor is activated… Boosts Comical allies' DEF by <color=#ff701a>76%</color> at battle start.",
+      "6": "Ultimate factor is activated… Boosts Comical allies' DEF by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1060"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1061,
+    "Names": {
+      "2": "Omega Stone (Clever)"
+    },
+    "Descriptions": {
+      "2": "Ultimate Factor activated. Clever allies' DEF increases by <color=#ff701a>10%</color> at battle start.",
+      "3": "Ultimate Factor activated. Clever allies' DEF increases by <color=#ff701a>32%</color> at battle start.",
+      "4": "Ultimate Factor activated. Clever allies' DEF increases by <color=#ff701a>54%</color> at battle start.",
+      "5": "Ultimate Factor activated. Clever allies' DEF increases by <color=#ff701a>76%</color> at battle start.",
+      "6": "Ultimate Factor activated. Clever allies' DEF increases by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1061"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1062,
+    "Names": {
+      "3": "PWR-UP Energy Drink"
+    },
+    "Descriptions": {
+      "3": "An Energy drink. CRT decreases by <color=#00aab9>10%</color>, but EX Gauge increases by <color=#ff701a>1</color> at battle start.",
+      "4": "An Energy drink. EX Gauge increases by <color=#ff701a>1</color> at battle start.",
+      "5": "An Energy drink. EX Gauge increases by <color=#ff701a>3</color> at battle start.",
+      "6": "An Energy drink. EX Gauge increases by <color=#ff701a>7</color> at battle start."
+    },
+    "AssetIds": {
+      "3": "1062"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1063,
+    "Names": {
+      "4": "Berserk"
+    },
+    "Descriptions": {
+      "4": "You're overflowing with power. Allies SPD decreases by <color=#00aab9>100</color>, but PP increases by <color=#ff701a>1</color> at battle start.",
+      "5": "You're overflowing with power. Allies SPD decreases by <color=#00aab9>50</color>, but PP increases by <color=#ff701a>1</color> at battle start.",
+      "6": "You're overflowing with power. Allies gain <color=#ff701a>+1 PP</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "1063"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1064,
+    "Names": {
+      "5": "Collectors"
+    },
+    "Descriptions": {
+      "5": "Long-lost memory unlocked. Risky Battles reward <color=#ff701a>1</color> Relic.",
+      "6": "Long-lost memory unlocked. Risky Battles reward <color=#ff701a>2</color> Relics."
+    },
+    "AssetIds": {
+      "5": "1030"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1065,
+    "Names": {
+      "5": "Perfect Strike"
+    },
+    "Descriptions": {
+      "5": "A secret, ancient technique for accuracy. All ally hits <color=#ff701a>land for 1 skill use</color> at battle start.",
+      "6": "A secret, ancient technique for accuracy. All ally hits <color=#ff701a>land for 3 skill uses</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "1065"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1066,
+    "Names": {
+      "5": "Collectors"
+    },
+    "Descriptions": {
+      "5": "Long-lost memory unlocked. Risky Battles reward <color=#ff701a>1</color> Relic.",
+      "6": "Long-lost memory unlocked. Risky Battles reward <color=#ff701a>2</color> Relics."
+    },
+    "AssetIds": {
+      "5": "1030"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 1067,
+    "Names": {
+      "2": "Rusty Black Axe"
+    },
+    "Descriptions": {
+      "2": "Old battle axe. All Physical units CRT <color=#ff701a>decreases by 10%</color>.",
+      "3": "Old battle axe. All Physical units CRT <color=#ff701a>decreases by 35%</color>."
+    },
+    "AssetIds": {
+      "2": "9006"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 1068,
+    "Names": {
+      "2": "Key of Some Kind"
+    },
+    "Descriptions": {
+      "2": "A key with no effect."
+    },
+    "AssetIds": {
+      "2": "1068"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 1069,
+    "Names": {
+      "4": "Cinema Combo"
+    },
+    "Descriptions": {
+      "4": "A delicious treat bursting in the dark. Obtain 2 <color=#ff701a>SSR Crystals</color> every time you select an Event Route.",
+      "5": "A delicious treat bursting in the dark. Obtain 2 <color=#ff701a>UR Crystals</color> every time you select an Event Route.",
+      "6": "A delicious treat bursting in the dark. Obtain 2 <color=#ff701a>LR Crystals</color> every time you select an Event Route."
+    },
+    "AssetIds": {
+      "4": "9020"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2001,
+    "Names": {
+      "2": "Omega Gate"
+    },
+    "Descriptions": {
+      "2": "Restricted Area. Enemies start Risky Battles with <color=#ff701a>25% less</color> HP.",
+      "3": "Restricted Area. Enemies start Risky Battles with <color=#ff701a>37% less</color> HP.",
+      "4": "Restricted Area. Enemies start Risky Battles with <color=#ff701a>49% less</color> HP.",
+      "5": "Restricted Area. Enemies start Risky Battles with <color=#ff701a>61% less</color> HP.",
+      "6": "Restricted Area. Enemies start Risky Battles with <color=#ff701a>75% less</color> HP."
+    },
+    "AssetIds": {
+      "2": "2001"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2002,
+    "Names": {
+      "3": "Hull Shield"
+    },
+    "Descriptions": {
+      "3": "A thin layer of armor activates, lowering DMG taken by <color=#ff701a>20%</color> on your 2nd turn.",
+      "4": "A thin layer of armor activates, lowering DMG taken by <color=#ff701a>50%</color> on your 2nd turn."
+    },
+    "AssetIds": {
+      "3": "2002"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 2003,
+    "Names": {
+      "3": "Elite Boost"
+    },
+    "Descriptions": {
+      "3": "Amplifier activated. Playing a Risky Battle after getting a Relic rewards 1 <color=#ff701a>Elite Boost+</color>.",
+      "4": "Amplifier activated. Playing a Risky Battle after getting a Relic rewards 2 <color=#ff701a>Elite Boost+</color>."
+    },
+    "AssetIds": {
+      "3": "2003"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 2004,
+    "Names": {
+      "3": "Elite Boost+"
+    },
+    "Descriptions": {
+      "3": "Output Boost: ATK <color=#ff701a>+10%</color> at battle start.",
+      "4": "Output Boost: ATK <color=#ff701a>+35%</color> at battle start."
+    },
+    "AssetIds": {
+      "3": "2004"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 2005,
+    "Names": {
+      "4": "Amor Gear"
+    },
+    "Descriptions": {
+      "4": "Obtain <color=#ff701a>1 Armor Gear+</color> immediately, then obtain <color=#ff701a>1 more</color> during your next rest.",
+      "5": "Obtain <color=#ff701a>1 Armor Gear+</color> immediately, then obtain <color=#ff701a>2 more</color> during your next rest."
+    },
+    "AssetIds": {
+      "4": "2005"
+    },
+    "Rarity": 4,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 2006,
+    "Names": {
+      "4": "Armor Gear+"
+    },
+    "Descriptions": {
+      "4": "Defense stats increase by <color=#ff701a>5%</color> at battle start.",
+      "5": "Defense stats increase by <color=#ff701a>26%</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "2006"
+    },
+    "Rarity": 4,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 2007,
+    "Names": {
+      "4": "Exorcism"
+    },
+    "Descriptions": {
+      "4": "Suppression: Enemy <color=#ff701a>SP lowers by -20</color> when hit. (PP: -1)",
+      "5": "Suppression: Enemy <color=#ff701a>SP lowers by -45</color> when hit. (PP: -1)",
+      "6": "Suppression: Enemy <color=#ff701a>SP lowers by -70</color> when hit. (PP: -1)"
+    },
+    "AssetIds": {
+      "4": "2007"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2008,
+    "Names": {
+      "4": "DMG Cut"
+    },
+    "Descriptions": {
+      "4": "Defensive armor deployed. Take <color=#ff701a>-32% DMG</color> at the start of turn 3.",
+      "5": "Defensive armor deployed. Take <color=#ff701a>-55% DMG</color> at the start of turn 3.",
+      "6": "Defensive armor deployed. Take <color=#ff701a>-75% DMG</color> at the start of turn 3."
+    },
+    "AssetIds": {
+      "4": "2008"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2009,
+    "Names": {
+      "4": "Gravion"
+    },
+    "Descriptions": {
+      "4": "Gravity armor activates, changing <color=#ff701a>1 hit equal to 1 DMG</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "2009"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 2010,
+    "Names": {
+      "4": "Eraser"
+    },
+    "Descriptions": {
+      "4": "Eraser activated. Obtain <color=#ff701a>1 Eraser+</color>, then obtain 1 more at the start of the next battle.",
+      "5": "Eraser activated. Obtain <color=#ff701a>1 Eraser+</color>, then obtain 2 more at the start of the next battle."
+    },
+    "AssetIds": {
+      "4": "2010"
+    },
+    "Rarity": 4,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 2011,
+    "Names": {
+      "4": "Eraser+"
+    },
+    "Descriptions": {
+      "4": "Output boost activates, increasing ATK by <color=#ff701a>5%</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "2011"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 2012,
+    "Names": {
+      "5": "Neo Regen"
+    },
+    "Descriptions": {
+      "5": "Regenerative factor activated… Increases HLG by <color=#ff701a>2x</color>.",
+      "6": "Regenerative factor activated… Increases HLG by <color=#ff701a>4.5x</color>."
+    },
+    "AssetIds": {
+      "5": "2012"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2013,
+    "Names": {
+      "5": "Battle Sync"
+    },
+    "Descriptions": {
+      "5": "System Sync activates, increasing <color=#ff701a>AP by 1</color> for all allies. (Unstackable)",
+      "6": "System Sync activates, increasing <color=#ff701a>AP by 3</color> for all allies. (Unstackable)"
+    },
+    "AssetIds": {
+      "5": "2013"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2014,
+    "Names": {
+      "5": "EN-Link"
+    },
+    "Descriptions": {
+      "5": "Connection Factor activated. All allies <color=#ff701a>PP increases by 1</color>. (Unstackable)",
+      "6": "Connection Factor activated. All allies <color=#ff701a>PP increases by 3</color>. (Unstackable)"
+    },
+    "AssetIds": {
+      "5": "2014"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2015,
+    "Names": {
+      "5": "Omega Mine"
+    },
+    "Descriptions": {
+      "5": "Tatsumiya Ore obtained from Event Routes increases by <color=#ff701a>50%</color>.",
+      "6": "Tatsumiya Ore obtained from Event Routes increases by <color=#ff701a>200%</color>."
+    },
+    "AssetIds": {
+      "5": "2015"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2016,
+    "Names": {
+      "5": "Force (Physical)"
+    },
+    "Descriptions": {
+      "5": "Physical Control activated. Boosts Physical allies' ATK by <color=#ff701a>20%</color>.",
+      "6": "Physical Control activated. Boosts Physical allies' ATK by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "5": "2016"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2017,
+    "Names": {
+      "5": "Force (EN)"
+    },
+    "Descriptions": {
+      "5": "EN Control activated. EN allies' ATK increases by <color=#ff701a>20%</color>.",
+      "6": "EN Control activated. EN allies' ATK increases by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "5": "2017"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2018,
+    "Names": {
+      "5": "Force (Agile)"
+    },
+    "Descriptions": {
+      "5": "Agile Control activated. Boosts Agile allies' ATK by <color=#ff701a>20%</color> at battle start.",
+      "6": "Agile Control activated. Boosts Agile allies' ATK by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "2018"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2019,
+    "Names": {
+      "5": "Boost (Aggressive)"
+    },
+    "Descriptions": {
+      "5": "Attribute Control activated. Aggressive Allies' DEF increases by <color=#ff701a>20%</color>.",
+      "6": "Attribute Control activated. Aggressive Allies' DEF increases by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "5": "2019"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2020,
+    "Names": {
+      "5": "Boost (Smart)"
+    },
+    "Descriptions": {
+      "5": "Attribute Control activated. Boosts Smart allies' ATK by <color=#ff701a>20%</color>.",
+      "6": "Attribute Control activated. Boosts Smart allies' ATK by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "5": "2020"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2021,
+    "Names": {
+      "5": "Boost (Shy)"
+    },
+    "Descriptions": {
+      "5": "Attribute Control activated. Shy allies' ATK increases by <color=#ff701a>20%</color> at battle start.",
+      "6": "Attribute Control activated. Shy allies' ATK increases by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "2021"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2022,
+    "Names": {
+      "5": "Boost (Cute)"
+    },
+    "Descriptions": {
+      "5": "Attribute Control activated. Boosts Cute allies' ATK by <color=#ff701a>20%</color> at battle start.",
+      "6": "Attribute Control activated. Boosts Cute allies' ATK by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "2022"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2023,
+    "Names": {
+      "5": "Boost (Comical)"
+    },
+    "Descriptions": {
+      "5": "Attribute Control activated. Boosts Comical allies' ATK by <color=#ff701a>20%</color> at battle start.",
+      "6": "Attribute Control activated. Boosts Comical allies' ATK by <color=#ff701a>100%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "2023"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2024,
+    "Names": {
+      "5": "Boost (Clever)"
+    },
+    "Descriptions": {
+      "5": "Attribute Control activated. Clever allies' ATK increases by <color=#ff701a>20%</color>.",
+      "6": "Attribute Control activated. Clever allies' ATK increases by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "5": "2024"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2025,
+    "Names": {
+      "5": "Pulse Gear"
+    },
+    "Descriptions": {
+      "5": "Output Linkage System activated. Using AS increases DMG dealt by <color=#ff701a>50%</color>. (PP: -1)",
+      "6": "Output Linkage System activated. Using AS increases DMG dealt by <color=#ff701a>200%</color>. (PP: -1)"
+    },
+    "AssetIds": {
+      "5": "2025"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2026,
+    "Names": {
+      "4": "Risky Slot Machine"
+    },
+    "Descriptions": {
+      "4": "Twist fate. After obtaining a Relic, fighting a Risky Battle rewards <color=#ff701a>1</color> random Relic (Good: 50%, Bad: 50%).",
+      "5": "Twist fate. After obtaining a Relic, fighting a Risky Battle rewards a <color=#ff701a>2</color> random Relic (Good: 75%, Bad: 25%).",
+      "6": "Twist fate. After obtaining a Relic, fighting a Risky Battle rewards <color=#ff701a>3</color> random Relics (Good: 100%, Bad: 0%)."
+    },
+    "AssetIds": {
+      "4": "2026"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2027,
+    "Names": {
+      "5": "Meat Platter"
+    },
+    "Descriptions": {
+      "5": "Appetizing meat… Increases stats by <color=#ff701a>15%</color> at battle start.",
+      "6": "What a tempting dish. Base stats increase <color=#ff701a>50%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "2027"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2028,
+    "Names": {
+      "4": "Quartz Alchemy"
+    },
+    "Descriptions": {
+      "4": "Equal exchange. Each shop visit rewards <color=#ff701a>2</color> SSR Crystals.",
+      "5": "Equal exchange. Each shop visit rewards <color=#ff701a>2</color> UR Crystals.",
+      "6": "Equal exchange. Each shop visit rewards <color=#ff701a>2</color> LR Crystals."
+    },
+    "AssetIds": {
+      "4": "2028"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2029,
+    "Names": {
+      "4": "Jack-o'-Lantern"
+    },
+    "Descriptions": {
+      "4": "The light keeps evil at bay… Increases HLG by <color=#ff701a>20%</color> at end of turn and heals HP by <color=#27D327>50%</color>.",
+      "5": "The light keeps evil at bay… Increases HLG by <color=#ff701a>35%</color> at end of turn and heals HP by <color=#27D327>65%</color>.",
+      "6": "The light keeps evil at bay… Increases HLG by <color=#ff701a>50%</color> at end of turn and heals HP by <color=#27D327>80%</color>."
+    },
+    "AssetIds": {
+      "4": "2029"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2030,
+    "Names": {
+      "4": "Dual Elements"
+    },
+    "Descriptions": {
+      "4": "Fire and ice resonate… <color=#00aab9>Burns</color> all allies for 3 actions at battle start, but <color=#ff701a>freezes</color> all enemies for 1 action.",
+      "5": "Fire and ice resonate… <color=#00aab9>Burns</color> all allies for 1 action at battle start, but <color=#ff701a>freezes</color> all enemies for 2 actions.",
+      "6": "Fire and ice resonate… <color=#ff701a>Freezes</color> all enemies for 3 actions."
+    },
+    "AssetIds": {
+      "4": "2030"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2031,
+    "Names": {
+      "3": "Ancient Scroll"
+    },
+    "Descriptions": {
+      "3": "An ancient scroll with writing on it. Gain <color=#27D327>10% HP</color> from Event Routes.",
+      "4": "An ancient scroll with writing on it. Gain <color=#27D327>20% HP</color> from Event Routes."
+    },
+    "AssetIds": {
+      "3": "2031"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 2032,
+    "Names": {
+      "4": "Soul Contract"
+    },
+    "Descriptions": {
+      "4": "Binds the heart in chains, reducing allies' max HP at battle start by <color=#00aab9>50%</color>, but increases other stats by <color=#ff701a>30%</color>.",
+      "5": "Binds the heart in chains, reducing allies' max HP at battle start by <color=#00aab9>30%</color>, but increases other stats by <color=#ff701a>30%</color>.",
+      "6": "Binds the heart in chains, increasing all stats except HP by <color=#ff701a>40%</color>."
+    },
+    "AssetIds": {
+      "4": "2032"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2033,
+    "Names": {
+      "4": "Furious Contract"
+    },
+    "Descriptions": {
+      "4": "I'm so pissed off… Decreases allies' DEF by <color=#00aab9>20%</color> at start of battle but increases Attribute Advantage ATK by <color=#ff701a>25%</color>.",
+      "5": "I'm so pissed off… Decreases allies' DEF by <color=#00aab9>10%</color> at start of battle but increases Attribute Advantage ATK by <color=#ff701a>30%</color>.",
+      "6": "I'm so pissed off… Increases allies' Attribute Advantage ATK by <color=#ff701a>35%</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "2033"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2034,
+    "Names": {
+      "4": "Languorous Contract"
+    },
+    "Descriptions": {
+      "4": "I don't wanna do anything… Increases allies' DEF by <color=#ff701a>25%</color> at battle start, but decreases ATK by <color=#00aab9>20%</color>.",
+      "5": "So sleepy… Allies DEF increases <color=#ff701a>30%</color> at battle start, but ATK decreases <color=#00aab9>-10%</color>.",
+      "6": "So sleepy… Allies DEF increases <color=#ff701a>35%</color> at battle start."
+    },
+    "AssetIds": {
+      "4": "2034"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2035,
+    "Names": {
+      "4": "Contract of Greed"
+    },
+    "Descriptions": {
+      "4": "Everything is my possession. Reduces all allies' HP by <color=#00aab9>10%</color> after battle, but grants <color=#ff701a>444</color> Tatsumiya Ore.",
+      "5": "Everything is my possession. Reduces all allies' HP by <color=#00aab9>5%</color> after battle, but grants <color=#ff701a>555</color> Tatsumiya Ore.",
+      "6": "Everything is my possession. Grants <color=#ff701a>666</color> Tatsumiya Ore after battle."
+    },
+    "AssetIds": {
+      "4": "2035"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2036,
+    "Names": {
+      "4": "Contract of Gluttony"
+    },
+    "Descriptions": {
+      "4": "The strong consume all... Reduces all allies' SPD by <color=#00aab9>30%</color> at the start of battle, but grants <color=#ff701a>+1 AP</color>.",
+      "5": "The strong consume all... Reduces all allies' SPD by <color=#00aab9>15%</color> at the start of battle, but grants <color=#ff701a>+1 AP and PP</color>.",
+      "6": "The strong consume all... Grants <color=#ff701a>+2 AP and PP</color> at the start of battle."
+    },
+    "AssetIds": {
+      "4": "2036"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2037,
+    "Names": {
+      "4": "Contract of Lust"
+    },
+    "Descriptions": {
+      "4": "Love me... love me... Please... Restores all allies' HP by <color=#27D327>50%</color> when deploying into battle, but reduces all allies' HP by <color=#00aab9>20%</color> after battle.",
+      "5": "Love me... love me... Please... Restores all allies' HP by <color=#27D327>60%</color> when deploying into battle, but reduces all allies' HP by <color=#00aab9>10%</color> after battle.",
+      "6": "Love me... love me... Please... Restores all allies' HP by <color=#27D327>75%</color> when deploying into battle."
+    },
+    "AssetIds": {
+      "4": "2037"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2038,
+    "Names": {
+      "4": "Contract of Pride"
+    },
+    "Descriptions": {
+      "4": "Craving the taste of defeat... Reduces all allies' <color=#00aab9>AP and PP by 1</color> at the start of battle, but increases base stats by <color=#ff701a>20%</color>.",
+      "5": "Craving the taste of defeat... Reduces all allies' <color=#00aab9>PP by 1</color> at the start of battle, but increases base stats by <color=#ff701a>40%</color>.",
+      "6": "Craving the taste of defeat... Increases all allies' base stats by <color=#ff701a>60%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "4": "2038"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2039,
+    "Names": {
+      "4": "Contract of Envy"
+    },
+    "Descriptions": {
+      "4": "Hate, hate, hate... Reduces EX Gauge by <color=#00aab9>2</color> at the start of battle, but inflicts <color=#ff701a>Blind</color> on all enemies for 1 action. Skill accuracy during Blind is 50%.",
+      "5": "Hate, hate, hate... Reduces EX Gauge by <color=#00aab9>1</color> at the start of battle, but inflicts <color=#ff701a>Blind</color> on all enemies for 2 actions. Skill accuracy during Blind is 40%.",
+      "6": "Hate, hate, hate... Inflicts <color=#ff701a>Blind</color> on all enemies for 3 actions at the start of battle. Skill accuracy during Blind is 20%."
+    },
+    "AssetIds": {
+      "4": "2039"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2040,
+    "Names": {
+      "4": "Necro-Alchemy"
+    },
+    "Descriptions": {
+      "4": "Power comes at a price. Tatsumiya Ore is <color=#00aab9>reduced by 30%</color> after battle, but reduces all enemies' base stats by <color=#ff701a>10%</color> at the start of battle.",
+      "5": "Power comes at a price. Tatsumiya Ore is <color=#00aab9>reduced by 20%</color> after battle, but reduces all enemies' base stats by <color=#ff701a>20%</color> at the start of battle.",
+      "6": "Power comes at a price. Tatsumiya Ore is <color=#00aab9>reduced by 10%</color> after battle, but reduces all enemies' base stats by <color=#ff701a>30%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "4": "2040"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2041,
+    "Names": {
+      "2": "Aquatic Plant"
+    },
+    "Descriptions": {
+      "2": "Easier to move in aquatic areas when consumed; increases all allies' SPD by <color=#ff701a>15</color> at the start of battle.",
+      "3": "Easier to move in aquatic areas when consumed; increases all allies' SPD by <color=#ff701a>35</color> at the start of battle."
+    },
+    "AssetIds": {
+      "2": "2041"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 2042,
+    "Names": {
+      "3": "Pretty Soap Bubble"
+    },
+    "Descriptions": {
+      "3": "Bubbles envelop the area. At the start of battle, inflicts <color=#ff701a>Bewilderment</color> on all enemies for 1 action. Bewilderment converts damage effects into healing effects, restoring HP equal to <color=#ff701a>50%</color> of the original damage.",
+      "4": "Bubbles envelop the area. At the start of battle, inflicts <color=#ff701a>Bewilderment</color> on all enemies for 1 action. Bewilderment converts damage effects into healing effects, restoring HP equal to <color=#ff701a>80%</color> of the original damage.",
+      "5": "Bubbles envelop the area. At the start of battle, inflicts <color=#ff701a>Bewilderment</color> on all enemies for 2 actions. Bewilderment converts damage effects into healing effects, restoring HP equal to <color=#ff701a>80%</color> of the original damage.",
+      "6": "Bubbles envelop the area. At the start of battle, inflicts <color=#ff701a>Bewilderment</color> on all enemies for 3 actions. Bewilderment converts damage effects into healing effects, restoring HP equal to <color=#ff701a>100%</color> of the original damage."
+    },
+    "AssetIds": {
+      "3": "2042"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2043,
+    "Names": {
+      "3": "Fishing Rod"
+    },
+    "Descriptions": {
+      "4": "A fishing rod that guaranteed catches something... Grants <color=#ff701a>1</color> random Relic(s) whenever an Event route is selected.",
+      "5": "A fishing rod that guaranteed catches something... Grants <color=#ff701a>2</color> random Relic(s) whenever an Event route is selected.",
+      "6": "A fishing rod that guaranteed catches something... Grants <color=#ff701a>3</color> random Relic(s) whenever an Event route is selected."
+    },
+    "AssetIds": {
+      "3": "2043"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2044,
+    "Names": {
+      "4": "Heavy Anchor"
+    },
+    "Descriptions": {
+      "4": "An anchor sunk at the sea floor; reduces all allies' SPD by <color=#00aab9>30%</color>, but increases DEF by <color=#ff701a>40%</color> at the start of battle.",
+      "5": "An anchor sunk at the sea floor; reduces all allies' SPD by <color=#00aab9>10%</color>, but increases DEF by <color=#ff701a>75%</color> at the start of battle.",
+      "6": "An anchor sunk at the sea floor; increases all allies' DEF by <color=#ff701a>120%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "4": "2044"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 2045,
+    "Names": {
+      "4": "Sunken Treasure Chest"
+    },
+    "Descriptions": {
+      "4": "Grants <color=#ff701a>1</color> Crystal(s) when deploying into battle. *Rarity obtained varies depending on the battle.",
+      "5": "Grants <color=#ff701a>2</color> Crystal(s) when deploying into battle. *Rarity obtained varies depending on the battle.",
+      "6": "Grants <color=#ff701a>3</color> Crystal(s) when deploying into battle. *Rarity obtained varies depending on the battle."
+    },
+    "AssetIds": {
+      "4": "2045"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3001,
+    "Names": {
+      "3": "Death Code"
+    },
+    "Descriptions": {
+      "3": "You will not obtain any Relics during Normal Battles, but <color=#ff701a>all stats will double."
+    },
+    "AssetIds": {
+      "3": "3001"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 3002,
+    "Names": {
+      "3": "Void Armor"
+    },
+    "Descriptions": {
+      "3": "An extremely powerful armor deploys, reducing HP recovery by <color=#00aab9>100%</color>, but increasing DMG dealt by <color=#ff701a>100%</color>.",
+      "4": "An extremely powerful armor deploys, reducing HP recovery by <color=#00aab9>50%</color>, but increasing DMG dealt by <color=#ff701a>100%</color>.",
+      "5": "An extremely powerful armor deploys, increasing damage dealt by <color=#ff701a>120%</color>.",
+      "6": "An extremely powerful armor deploys, increasing DMG dealt by <color=#ff701a>150%</color>."
+    },
+    "AssetIds": {
+      "3": "3002"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3003,
+    "Names": {
+      "3": "Pump-Up the Battle"
+    },
+    "Descriptions": {
+      "3": "An auxiliary wave pulses as the battle starts, increasing ATK by <color=#ff701a>15%</color> for 1 action.",
+      "4": "An auxiliary wave pulses as the battle starts, increasing ATK by <color=#ff701a>60%</color> for 1 action."
+    },
+    "AssetIds": {
+      "3": "3003"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 3004,
+    "Names": {
+      "4": "Neg. Shift"
+    },
+    "Descriptions": {
+      "4": "Small injustices weaken foes. <color=#ff701a>-3%</color> ATK for all enemies each turn.",
+      "5": "Small injustices weaken foes. <color=#ff701a>-16%</color> ATK for all enemies each turn.",
+      "6": "Small injustices weaken foes. <color=#ff701a>-30%</color> ATK for all enemies each turn."
+    },
+    "AssetIds": {
+      "4": "3004"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3005,
+    "Names": {
+      "4": "Resonance Core"
+    },
+    "Descriptions": {
+      "4": "Subtle vibrations resonate, forming a new core. Gain <color=#ff701a>Resonance Core+</color> after the battle ends."
+    },
+    "AssetIds": {
+      "4": "3005"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 3006,
+    "Names": {
+      "4": "Resonance Core+"
+    },
+    "Descriptions": {
+      "4": "Slowly, you start to change… Squad max HP <color=#ff701a>increases by 2%</color>."
+    },
+    "AssetIds": {
+      "4": "3006"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 3007,
+    "Names": {
+      "5": "Tatsumiya Collector"
+    },
+    "Descriptions": {
+      "5": "Collect <color=#ff701a>25%</color> more Tatsumiya Ore from battles.",
+      "6": "Collect <color=#ff701a>100%</color> more Tatsumiya Ore from battles."
+    },
+    "AssetIds": {
+      "5": "3007"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3008,
+    "Names": {
+      "5": "Enigma Sphere"
+    },
+    "Descriptions": {
+      "5": "A mysterious perfect sphere. Increases allies' SPD by <color=#ff701a>15%</color> at the start of battle.",
+      "6": "A mysterious perfect sphere. Increases allies' SPD by <color=#ff701a>100%</color> at the start of battle. (<color=#ff701a>PP: +1</color>)"
+    },
+    "AssetIds": {
+      "5": "3008"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3009,
+    "Names": {
+      "5": "Blood Sphere"
+    },
+    "Descriptions": {
+      "5": "A mysterious sphere dyed red. Increases ATK power for all allies by <color=#ff701a>20%</color>, but reduces HP by <color=#ff701a>40%</color>.",
+      "6": "A mysterious sphere dyed red. Increases ATK by <color=#ff701a>100%</color>."
+    },
+    "AssetIds": {
+      "5": "3009"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3010,
+    "Names": {
+      "5": "Mystic Object"
+    },
+    "Descriptions": {
+      "5": "Gives off a mysterious energy… Increases ally DEF at battle start by <color=#ff701a>10%</color>.",
+      "6": "Gives off a mysterious energy… Increases ally DEF at battle start by <color=#ff701a>30%</color> and <color=#ff701a>increases AP by 1</color>."
+    },
+    "AssetIds": {
+      "5": "3010"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3011,
+    "Names": {
+      "5": "Gold Statue"
+    },
+    "Descriptions": {
+      "5": "All that glitters is gold… Increases CRT at battle start by <color=#ff701a>10%</color>.",
+      "6": "All that glitters is gold… Increases CRT Rate and CRT DMG by <color=#ff701a>30%</color>."
+    },
+    "AssetIds": {
+      "5": "3011"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3012,
+    "Names": {
+      "5": "Sloth"
+    },
+    "Descriptions": {
+      "5": "Man, this is annoying… Decreases SPD by <color=#00aab9>50%</color> at the start of battle, but increases ATK by <color=#ff701a>50%</color>.",
+      "6": "「あぁ、めんどくせぇ…」戦闘開始時、攻撃力が<color=#ff701a>75%アップ</color>する。"
+    },
+    "AssetIds": {
+      "5": "3012"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3013,
+    "Names": {
+      "5": "Lust"
+    },
+    "Descriptions": {
+      "5": "I just wanted to make you happy… <color=#00aab9>-50</color> HP, but your EX gauge <color=#ff701a>maxes out</color>.",
+      "6": "「……あなたに喜んでほしかった…」戦闘開始時、EXゲージが<color=#ff701a>最大</color>になる。"
+    },
+    "AssetIds": {
+      "5": "3013"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3014,
+    "Names": {
+      "5": "Wrath"
+    },
+    "Descriptions": {
+      "5": "The whole world pisses me off… Decreases DEF by <color=#00aab9>25%</color>, but increases ATK by <color=#ff701a>25%</color>.",
+      "6": "「まったくこの世の全てが腹立たしい…」戦闘開始時、攻撃力が<color=#ff701a>45%アップ</color>する。"
+    },
+    "AssetIds": {
+      "5": "3014"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3015,
+    "Names": {
+      "5": "Gluttony"
+    },
+    "Descriptions": {
+      "5": "Can I have some of that? <color=#ff701a>AP increases by 1</color>, but <color=#00aab9>PP decreases by 1</color> at battle start.",
+      "6": "「食べていい？」戦闘開始時、<color=#ff701a>APが+1</color>される。"
+    },
+    "AssetIds": {
+      "5": "3015"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3016,
+    "Names": {
+      "5": "Pride"
+    },
+    "Descriptions": {
+      "5": "I feel like I could do just about anything right now… Increases basic stats by <color=#ff701a>10%</color> at battle start.",
+      "6": "「今ならなんだって出来る気がするよ…」戦闘開始時、基本ステータスが<color=#ff701a>40%</color>アップする。"
+    },
+    "AssetIds": {
+      "5": "3016"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3017,
+    "Names": {
+      "5": "Greed"
+    },
+    "Descriptions": {
+      "5": "It's all mine… Increases DEF by <color=#ff701a>20%</color> and heals <color=#27D327>10%</color> of HP at battle start.",
+      "6": "「すべてオレの所有物だ」戦闘開始時、防御力が<color=#ff701a>40%</color>アップし、HPが<color=#27D327>30%</color>回復する。"
+    },
+    "AssetIds": {
+      "5": "3017"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3018,
+    "Names": {
+      "5": "Envy"
+    },
+    "Descriptions": {
+      "5": "Me? Jealous of my friends? Not a chance… <color=#ff701a>Adds 1 PP</color> at start of battle, but <color=#00aab9>subtracts 1 AP</color>.",
+      "6": "「…妬む？仲間に？まさかな…」戦闘開始時、<color=#ff701a>PPが+1</color>される。"
+    },
+    "AssetIds": {
+      "5": "3018"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3019,
+    "Names": {
+      "3": "Giant Toxic Wings"
+    },
+    "Descriptions": {
+      "3": "Poisonous can also be medicine. Each AS usage restores <color=#27D327>10% HP</color>, but you're <color=#ff701a>poisoned</color> for 2 actions. (PP: -1)",
+      "4": "Poisonous can also be medicine. Each AS usage restores <color=#27D327>10% HP</color>, but you're <color=#ff701a>poisoned</color> for 1 action. (PP: -1)",
+      "5": "Poisonous can also be medicine. Each AS usage restores <color=#27D327>20% HP</color>. (PP: -1)",
+      "6": "Poisonous can also be medicine. Each AS usage restores <color=#27D327>35% HP</color>. (PP: -1)"
+    },
+    "AssetIds": {
+      "3": "3019"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3020,
+    "Names": {
+      "5": "Shadow Robe"
+    },
+    "Descriptions": {
+      "5": "Darkness envelops you… Applies a buff to all allies that evades 2 hits at start of battle.",
+      "6": "Darkness envelops you… Applies a buff to all allies that evades 7 hits at start of battle."
+    },
+    "AssetIds": {
+      "5": "3020"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3021,
+    "Names": {
+      "4": "Kitty Cap"
+    },
+    "Descriptions": {
+      "4": "An attention-grabbing cap. Each crit<color=#ff701a>increases CRT by 20%</color> for 2 actions. (PP: -1)",
+      "5": "An attention-grabbing cap. Each crit<color=#ff701a>increases CRT by 25%</color> for 3 actions. (PP: -1)",
+      "6": "An attention-grabbing cap. Each crit<color=#ff701a>increases CRT by 30%</color> for 4 actions. (PP: -1)"
+    },
+    "AssetIds": {
+      "4": "3021"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3022,
+    "Names": {
+      "5": "Merman Scale"
+    },
+    "Descriptions": {
+      "5": "A scale with a strange pattern… Increases CRT DMG by <color=#ff701a>20%</color> at start of battle.",
+      "6": "A scale with a strange pattern… Increases CRT DMG by <color=#ff701a>65%</color> at start of battle."
+    },
+    "AssetIds": {
+      "5": "3022"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3023,
+    "Names": {
+      "6": "Inverted Gold Statue"
+    },
+    "Descriptions": {
+      "6": "An ominous light that brings misfortune. All allies <color=#00aab9>Freeze</color> for 1 action and are <color=#00aab9>Poisoned</color> for 3 actions at battle start. (Goes away after one battle)"
+    },
+    "AssetIds": {
+      "6": "3023"
+    },
+    "Rarity": 6,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3024,
+    "Names": {
+      "4": "Faded Wings",
+      "5": "Shimmering Wings",
+      "6": "Shimmering Wings"
+    },
+    "Descriptions": {
+      "4": "Filthy, faded wings. They seem to be useless in this state…",
+      "5": "Holy, golden wings. Allies gain <color=#ff701a>Poison Immunity</color> for 2 actions.",
+      "6": "A light that never burns out. Allies gain <color=#ff701a>Poison & Freeze Immunity</color> for 2 actions."
+    },
+    "AssetIds": {
+      "4": "3024",
+      "5": "3024_1",
+      "6": "3024_1"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3025,
+    "Names": {
+      "4": "Dull Scale",
+      "5": "Shiny Merman Scale"
+    },
+    "Descriptions": {
+      "4": "Just a dull, dirty scale. No effects.",
+      "5": "A pretty, golden scale. Obtain a <color=#ff701a>SSR Faded Merman Scale</color> after battle.",
+      "6": "Just look at the way it shines. There are so many… Obtain a <color=#ff701a>UR Shiny Merman Scale</color> after battle."
+    },
+    "AssetIds": {
+      "4": "3025",
+      "5": "3025_1",
+      "6": "3025_1"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3026,
+    "Names": {
+      "4": "Dull Sphere",
+      "5": "CHAOS Sphere",
+      "6": "CHAOS Sphere"
+    },
+    "Descriptions": {
+      "4": "A dull, slightly dirty sphere. Surely it doesn't do anything in its current state…",
+      "5": "Allies' EX gauges <color=#00aab9>decrease by 2</color>, but <color=#ff701a>AP and PP increase by 1</color>. ATK and DEF also <color=#ff701a>increase by 20%</color>.",
+      "6": "Grants all allies <color=#ff701a>+2 AP and PP</color> and increases their ATK and DEF by <color=#ff701a>50%</color>."
+    },
+    "AssetIds": {
+      "4": "3026",
+      "5": "3026_1",
+      "6": "3026_1"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3027,
+    "Names": {
+      "5": "Necronomicon",
+      "6": "Necronomicon"
+    },
+    "Descriptions": {
+      "5": "At battle start, all allies' Max HP decreases by <color=#00aab9>30%, but all enemies' base stats decrease by <color=#ff701a>15%.",
+      "6": "Allies' Max HP decreases by <color=#00aab9>10%</color>, and enemies' base stats decrease by <color=#ff701a>30%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "3027",
+      "6": "3027"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3028,
+    "Names": {
+      "3": "Azure Grass"
+    },
+    "Descriptions": {
+      "3": "Confuses living things with its strange scent… <color=#00aab9>Poisons allies for 2 actions</color> at the start of the battle, but <color=#27D327>heals 10%</color> HP every 3rd action.",
+      "4": "Confuses living things with its strange scent… <color=#00aab9>Poisons allies for 1 action</color> at the start of the battle, but <color=#27D327>heals 12%</color> HP every 3rd action.",
+      "5": "Confuses living things with its strange scent… Recovers HP by <color=#27D327>15%</color> for 3 actions at battle start.",
+      "6": "Confuses living things with its strange scent… Recovers HP by <color=#27D327>25%</color> for 3 actions at battle start."
+    },
+    "AssetIds": {
+      "3": "3028"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3029,
+    "Names": {
+      "2": "Verdant Seed"
+    },
+    "Descriptions": {
+      "2": "A spiky seed. Heals allies' HP by <color=#27D327>5%</color> at start of battle and increases ATK by <color=#ff701a>2%</color>.",
+      "3": "A spiky seed. Allies increase <color=#27D327>10% HP</color> and increase <color=#ff701a>+8% ATK</color>.",
+      "4": "A spiky seed. Allies increase <color=#27D327>10% HP</color> and increase <color=#ff701a>+24% ATK</color>.",
+      "5": "A spiky seed. Heals allies' HP by <color=#27D327>15%</color> at start of battle and increases ATK by <color=#ff701a>35%</color>."
+    },
+    "AssetIds": {
+      "2": "3029"
+    },
+    "Rarity": 2,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 3030,
+    "Names": {
+      "2": "Broken Gold Statue"
+    },
+    "Descriptions": {
+      "2": "A gold statue on the verge of crumbling. Gain <color=#ff701a>300 Tatsumiya Ore</color> when entering a Risky battle. (Not available in Normal battles)"
+    },
+    "AssetIds": {
+      "2": "3030"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 3031,
+    "Names": {
+      "4": "Weeping Statue"
+    },
+    "Descriptions": {
+      "4": "A merciful prayer to protect your loved ones. Allies obtain an <color=#ff701a>EN shield equal to 5% of their current HP average</color>.",
+      "5": "A merciful prayer to protect your loved ones. Allies obtain an <color=#ff701a>EN shield equal to 10% of the current HP average</color>.",
+      "6": "A merciful prayer to protect your loved ones. Allies obtain an <color=#ff701a>EN shield equal to 20% of the current HP average</color>."
+    },
+    "AssetIds": {
+      "4": "3031"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3032,
+    "Names": {
+      "3": "Eerie Anvil"
+    },
+    "Descriptions": {
+      "3": "An anvil shrouded in an eerie aura. <color=#ff701a>Powers up 1 random Relic</color> during rest."
+    },
+    "AssetIds": {
+      "3": "3032"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 3033,
+    "Names": {
+      "3": "Suspicious Hammer"
+    },
+    "Descriptions": {
+      "3": "An old hammer. Deals <color=#ff701a>3 hits (15 DMG)</color> based on allies' avg. ATK to all enemies at battle start.",
+      "4": "An old hammer. Deals <color=#ff701a>3 hits (30 DMG)</color> based on allies' avg. ATK to all enemies at battle start.",
+      "5": "An old hammer. Deals <color=#ff701a>3 hits (60 DMG)</color> based on allies' avg. ATK to all enemies at battle start.",
+      "6": "An old hammer. Deals <color=#ff701a>3 hits (90 DMG)</color> based on allies' avg. ATK to all enemies at battle start."
+    },
+    "AssetIds": {
+      "3": "3033"
+    },
+    "Rarity": 3,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3034,
+    "Names": {
+      "4": "Golden Naginata"
+    },
+    "Descriptions": {
+      "4": "A divine golden blade; inflicts <color=#ff701a>Blind</color> on all enemies for 1 action at the start of battle. Blinded targets have a 30% chance to miss skills.",
+      "5": "A divine golden blade; inflicts <color=#ff701a>Blind</color> on all enemies for 1 action at the start of battle. Blinded targets have a 40% chance to miss skills.",
+      "6": "A divine golden blade; inflicts <color=#ff701a>Blind</color> on all enemies for 2 actions at the start of battle. Blinded targets have a 50% chance to miss skills."
+    },
+    "AssetIds": {
+      "4": "3034"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3035,
+    "Names": {
+      "2": "Silver Naginata"
+    },
+    "Descriptions": {
+      "2": "A honed silver blade; reduces all enemies' healing effects by <color=#ff701a>10%</color> at the start of battle.",
+      "3": "A honed silver blade; reduces all enemies' DEF and healing effects by <color=#ff701a>20%</color> at the start of battle.",
+      "4": "A honed silver blade; reduces all enemies' DEF and healing effects by <color=#ff701a>35%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "2": "3035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 3036,
+    "Names": {
+      "2": "Clear Water",
+      "3": "Clear Water",
+      "4": "Refined Pure Water"
+    },
+    "Descriptions": {
+      "2": "Clear water unsuitable for drinking; reduces all allies' Max HP by <color=#00aab9>5%</color> at the start of battle.",
+      "3": "Water suitable for drinking; increases all allies' Max HP by <color=#ff701a>5%</color> and DEF by <color=#ff701a>10%</color> at the start of battle.",
+      "4": "Extremely clean pure water; increases all allies' Max HP by <color=#ff701a>30%</color> and DEF by <color=#ff701a>30%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "2": "3036"
+    },
+    "Rarity": 2,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 3037,
+    "Names": {
+      "4": "Praying Stone Statue"
+    },
+    "Descriptions": {
+      "4": "A stone statue in the likeness of a maiden. Grants <color=#ff701a>Burn Immunity</color> to all allies for 2 actions at the start of battle.",
+      "5": "A stone statue in the likeness of a maiden. Grants <color=#ff701a>Burn Immunity</color> to all allies for 3 actions at the start of battle.",
+      "6": "A stone statue in the likeness of a maiden. Grants <color=#ff701a>Burn Immunity</color> to all allies for 5 actions at the start of battle."
+    },
+    "AssetIds": {
+      "4": "3037"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3038,
+    "Names": {
+      "4": "Bonefish"
+    },
+    "Descriptions": {
+      "4": "Curious Fish Swimming as Bare Bones: At the start of battle, reduces all allies' DEF by <color=#00aab9>50%</color>, but grants a buff that <color=#ff701a>evades attacks for 1 hit</color>.",
+      "5": "Curious Fish Swimming as Bare Bones: At the start of battle, reduces all allies' DEF by <color=#00aab9>30%</color>, but grants a buff that <color=#ff701a>evades attacks for 5 hits</color>.",
+      "6": "Curious Fish Swimming as Bare Bones: At the start of battle, reduces all allies' DEF by <color=#00aab9>10%</color>, but grants a buff that <color=#ff701a>evades attacks for 10 hits</color>."
+    },
+    "AssetIds": {
+      "4": "3038"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 3039,
+    "Names": {
+      "3": "Rare Fossil"
+    },
+    "Descriptions": {
+      "3": "An extraordinarily rare fossil; grants <color=#ff701a>500 Tatsumiya Ore</color> every time you visit a shop.",
+      "4": "An extraordinarily rare fossil; grants <color=#ff701a>1600 Tatsumiya Ore</color> every time you visit a shop."
+    },
+    "AssetIds": {
+      "3": "3039"
+    },
+    "Rarity": 3,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 3040,
+    "Names": {
+      "4": "Mysterious Nugget"
+    },
+    "Descriptions": {
+      "4": "Gleaming Gold Ingot: When selecting Normal Battle, <color=#ff701a>Tatsumiya Ore gains increase by 30%</color>. When selecting Risky Battle, obtain <color=#ff701a>Relic: SSR Mysterious Gold Ingot</color>.",
+      "5": "Gleaming Gold Ingot: When selecting Normal Battle, <color=#ff701a>Tatsumiya Ore gains increase by 100%</color>. When selecting Risky Battle, obtain <color=#ff701a>Relic: SSR Mysterious Gold Ingot</color>."
+    },
+    "AssetIds": {
+      "4": "3040"
+    },
+    "Rarity": 4,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 3041,
+    "Names": {
+      "2": "Sticky Mud"
+    },
+    "Descriptions": {
+      "2": "A horribly sticky clump; reduces all allies' SPD by <color=#00aab9>10</color> at the start of battle."
+    },
+    "AssetIds": {
+      "2": "3041"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 3042,
+    "Names": {
+      "4": "Cryptic Shell"
+    },
+    "Descriptions": {
+      "4": "No one has ever seen it open... Increases all allies' DEF by <color=#ff701a>25%</color> every turn.",
+      "5": "No one has ever seen it open... Increases all allies' DEF by <color=#ff701a>60%</color> every turn.",
+      "6": "No one has ever seen it open... Increases all allies' DEF by <color=#ff701a>100%</color> every turn."
+    },
+    "AssetIds": {
+      "4": "3042"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 4001,
+    "Names": {
+      "3": "Anti-Debuff"
+    },
+    "Descriptions": {
+      "3": "A wave of purification rushes over you. Using EX removes <color=#ff701a>all debuffs</color> (PP: -1)."
+    },
+    "AssetIds": {
+      "3": "4001"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 4002,
+    "Names": {
+      "4": "Life Core"
+    },
+    "Descriptions": {
+      "4": "Light brings life to those who need it. <color=#27D327>Fully heals HP</color> and maxes it out by <color=#ff701a>+14%</color>."
+    },
+    "AssetIds": {
+      "4": "4002"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 4003,
+    "Names": {
+      "4": "Shop Sale (Unused)"
+    },
+    "Descriptions": {
+      "4": "Relic sale! All shop items are <color=#ff701a>50% off</color>!"
+    },
+    "AssetIds": {
+      "4": "4003"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 4004,
+    "Names": {
+      "5": "Absolute Cut"
+    },
+    "Descriptions": {
+      "5": "Strike them where it hurts! Enemy SP decreases by <color=#ff701a>20%</color> at battle start.",
+      "6": "Strike them where it hurts! Enemy SP decreases by <color=#ff701a>50%</color> at battle start."
+    },
+    "AssetIds": {
+      "5": "4004"
+    },
+    "Rarity": 5,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 4005,
+    "Names": {
+      "5": "Omega Plug"
+    },
+    "Descriptions": {
+      "5": "Hidden cables connect, increasing max <color=#ff701a>AP by +1</color>."
+    },
+    "AssetIds": {
+      "5": "4005"
+    },
+    "Rarity": 5,
+    "MaxRarity": 5
+  },
+  {
+    "Id": 5001,
+    "Names": {
+      "4": "Pulse Field"
+    },
+    "Descriptions": {
+      "4": "Physical allies with HP 50% or less gain <color=#ff701a>+100</color> Skill PWR at battle start! (Unstackable)",
+      "5": "Physical allies with HP 70% or less gain <color=#ff701a>+125</color> Skill PWR at battle start! (Unstackable)",
+      "6": "Physical allies with HP 90% or less gain <color=#ff701a>+150</color> Skill PWR at battle start! (Unstackable)"
+    },
+    "AssetIds": {
+      "4": "5001"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 5002,
+    "Names": {
+      "4": "Zero Flare"
+    },
+    "Descriptions": {
+      "4": "A beautiful, bright light shows the way. EN allies with HP of 100% gain <color=#ff701a>+100</color> Skill Power at battle start. (Unstackable)",
+      "5": "A beautiful, bright light shows the way. EN allies with HP of 75% or above gain <color=#ff701a>+150</color> Skill Power at battle start. (Unstackable)",
+      "6": "A beautiful, bright light shows the way. EN allies with HP of 50% or above gain <color=#ff701a>+150</color> Skill Power at battle start. (Unstackable)"
+    },
+    "AssetIds": {
+      "4": "5002"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 5003,
+    "Names": {
+      "4": "Tachyon Drive"
+    },
+    "Descriptions": {
+      "4": "Tachyon particles accelerate. Agile allies with an HP of 50% or less will get a SPD boost of <color=#ff701a>50% SPD</color>. (Unstackable)",
+      "5": "Tachyon particles accelerate. Agile allies with an HP of 75% or less will get a SPD boost of <color=#ff701a>75% SPD</color>. (Unstackable)",
+      "6": "Tachyon particles accelerate. Agile allies' SPD increases by <color=#ff701a>100%</color> at battle start. (Unstackable)"
+    },
+    "AssetIds": {
+      "4": "5003"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 5004,
+    "Names": {
+      "4": "Cursed Coil"
+    },
+    "Descriptions": {
+      "4": "This bent coil poisons all who touch it. <color=#ff701a>Poisons</color> all enemies on battle start for 3 actions.",
+      "5": "This bent coil poisons all who touch it. <color=#ff701a>Poisons</color> all enemies on battle start for 6 actions.",
+      "6": "This bent coil poisons all who touch it. <color=#ff701a>Poisons</color> all enemies on battle start for 10 actions."
+    },
+    "AssetIds": {
+      "4": "5004"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 5005,
+    "Names": {
+      "4": "Inferno"
+    },
+    "Descriptions": {
+      "4": "Unleashes a torrent of hellfire, <color=#ff701a>Burning</color> enemies for 3 actions at battle start.",
+      "5": "Unleashes a torrent of hellfire, <color=#ff701a>Burning</color> enemies for 6 actions at battle start.",
+      "6": "Unleashes a torrent of hellfire, <color=#ff701a>Burning</color> enemies for 10 actions at battle start."
+    },
+    "AssetIds": {
+      "4": "5005"
+    },
+    "Rarity": 4,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 5006,
+    "Names": {
+      "4": "Silent Device"
+    },
+    "Descriptions": {
+      "4": "A wave of silence crashes down hard, casting <color=#ff701a>Freeze</color> on all enemies at battle start."
+    },
+    "AssetIds": {
+      "4": "5006"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 7010,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7012,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7013,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7014,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7015,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7016,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7017,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7023,
+    "Names": {
+      "2": "Meru's Black Box"
+    },
+    "Descriptions": {
+      "2": "A recording of Meru repeatedly calling the commander's name."
+    },
+    "AssetIds": {
+      "2": "7023"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 7024,
+    "Names": {
+      "2": "Nanairo's Black Box"
+    },
+    "Descriptions": {
+      "2": "A recording of Nanairo worrying for everyone."
+    },
+    "AssetIds": {
+      "2": "7023"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 7025,
+    "Names": {
+      "2": "Chiyuru's Black Box"
+    },
+    "Descriptions": {
+      "2": "A recording of Chiyuru in agony."
+    },
+    "AssetIds": {
+      "2": "7023"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 7026,
+    "Names": {
+      "2": "Rami's Black Box"
+    },
+    "Descriptions": {
+      "2": "A recording of Rami screaming."
+    },
+    "AssetIds": {
+      "2": "7023"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 7027,
+    "Names": {
+      "2": "Shirona's Black Box"
+    },
+    "Descriptions": {
+      "2": "A recording of Shirona crying out for help."
+    },
+    "AssetIds": {
+      "2": "7023"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 7028,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7029,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7030,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7031,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7032,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7033,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7034,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "Material for upgrading and creating Relics."
+    },
+    "AssetIds": {
+      "2": "7028"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7035,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7036,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7037,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7038,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7039,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7040,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 7041,
+    "Names": {
+      "2": "Crystal"
+    },
+    "Descriptions": {
+      "2": "A material for enhancing and crafting Relics. Has no effect on its own."
+    },
+    "AssetIds": {
+      "2": "7035"
+    },
+    "Rarity": 2,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 8000,
+    "Names": {
+      "2": "Small Force (Physical)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Physical Control activated. Boosts Physical allies' ATK by <color=#ff701a>10%</color>."
+    },
+    "AssetIds": {
+      "2": "2016"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8001,
+    "Names": {
+      "2": "Small Force (EN)"
+    },
+    "Descriptions": {
+      "2": "Incomplete EN Control activated. Boosts EN allies' ATK by <color=#ff701a>10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2017"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8002,
+    "Names": {
+      "2": "Small Force (Agile)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Controller activated. Agile allies' ATK increases <color=#ff701a>+10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2018"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8003,
+    "Names": {
+      "2": "Small Boost (Aggressive)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Control activated. Aggresive allies' ATK increases <color=#ff701a>+10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2019"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8004,
+    "Names": {
+      "2": "Small Boost (Smart)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Control activated. Smart allies' ATK increases <color=#ff701a>10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2020"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8005,
+    "Names": {
+      "2": "Small Boost (Shy)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Control activated. Shy allies' ATK increases <color=#ff701a>10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2021"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8006,
+    "Names": {
+      "2": "Small Boost (Cute)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Control activated. Cute allies' ATK increases <color=#ff701a>+10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2022"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8007,
+    "Names": {
+      "2": "Small Boost (Comical)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Control activated. Comical allies' ATK increases <color=#ff701a>10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2023"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8008,
+    "Names": {
+      "2": "Small Boost (Clever)"
+    },
+    "Descriptions": {
+      "2": "Incomplete Control activated. Clever allies' ATK increases <color=#ff701a>10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2024"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8009,
+    "Names": {
+      "2": "Skirmish"
+    },
+    "Descriptions": {
+      "2": "Prepare yourself for battle! Allies ATK increases by <color=#ff701a>+3%</color> and DEF by <color=#ff701a>8%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1022"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8010,
+    "Names": {
+      "2": "HP+"
+    },
+    "Descriptions": {
+      "2": "MAX HP automatically increases by <color=#ff701a>10%</color>."
+    },
+    "AssetIds": {
+      "2": "1007"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8011,
+    "Names": {
+      "2": "Small Gear Boost"
+    },
+    "Descriptions": {
+      "2": "Unstable activation particles move rapidly. Allies SPD increases by <color=#ff701a>5%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1010"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8012,
+    "Names": {
+      "2": "Small Worm Crush"
+    },
+    "Descriptions": {
+      "2": "Oozing liquid erodes enemy lines, decreasing enemy ATK by <color=#ff701a>5%</color>."
+    },
+    "AssetIds": {
+      "2": "1003"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8013,
+    "Names": {
+      "2": "Small Phase Shift"
+    },
+    "Descriptions": {
+      "2": "Subtle shifts confuse enemies. Physical allies SPD <color=#ff701a>decreases by 5%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "1014"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8014,
+    "Names": {
+      "2": "Small Force (Physical)"
+    },
+    "Descriptions": {
+      "2": "Subtle shifts confuse enemies. Physical allies ATK <color=#ff701a>increases by 10%</color> at battle start."
+    },
+    "AssetIds": {
+      "2": "2016"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 8015,
+    "Names": {
+      "3": "Barrier Darkness"
+    },
+    "Descriptions": {
+      "3": "An unyielding defense that banishes the dark: grants all allies <color=#ff701a>Blind Immunity</color> for 2 actions at the start of battle."
+    },
+    "AssetIds": {
+      "3": "8015"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 8016,
+    "Names": {
+      "2": "Shield Force"
+    },
+    "Descriptions": {
+      "2": "Reinforces armor plating. Increases DEF by <color=#ff701a>5%</color> at the start of battle.",
+      "3": "Reinforces armor plating. Increases DEF by <color=#ff701a>28%</color> at the start of battle."
+    },
+    "AssetIds": {
+      "2": "8016"
+    },
+    "Rarity": 2,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 9000,
+    "Names": {
+      "6": "Pink Macaron"
+    },
+    "Descriptions": {
+      "6": "A popular city treat. Enemies are <color=#ff701a>stunned</color> for 1 action but allies are <color=#00aab9>poisoned</color> for 99 next battle."
+    },
+    "AssetIds": {
+      "6": "9001"
+    },
+    "Rarity": 6,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 9001,
+    "Names": {
+      "6": "Mysterious Liquid"
+    },
+    "Descriptions": {
+      "6": "Strange liquid with a hairpin inside. Ally <color=#ff701a>EX Gauges start off full</color>, but DEF <color=#00aab9>decreases by 30%</color>."
+    },
+    "AssetIds": {
+      "6": "9002"
+    },
+    "Rarity": 6,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 9002,
+    "Names": {
+      "6": "Scalar-style Tanghulu"
+    },
+    "Descriptions": {
+      "6": "A popular Scalar sweet. The highest HP ally will be <color=#00aab9>downed</color>, but all others will <color=#27D327>fully heal</color>."
+    },
+    "AssetIds": {
+      "6": "9003"
+    },
+    "Rarity": 6,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 9003,
+    "Names": {
+      "6": "The Chairwoman's Curry"
+    },
+    "Descriptions": {
+      "6": "Beef curry… Enemies <color=#ff701a>burn</color> for 3 actions, but their ATK <color=#00aab9>increases by 20%</color>."
+    },
+    "AssetIds": {
+      "6": "9004"
+    },
+    "Rarity": 6,
+    "MaxRarity": 6
+  },
+  {
+    "Id": 9006,
+    "Names": {
+      "2": "Silent Cuckoo Clock"
+    },
+    "Descriptions": {
+      "2": "This cuckoo doesn't make a sound. Decreases enemies' ATK by <color=#ff701a>100%</color> in the next battle, but also decreases allies' SPD by <color=#00aab9>78%</color>."
+    },
+    "AssetIds": {
+      "2": "9007"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 9007,
+    "Names": {
+      "2": "Unavoidable Knuckle"
+    },
+    "Descriptions": {
+      "2": "Offense is the best defense. Decreases enemies' and allies' DEF by <color=#ff701a>100%</color> in next battle."
+    },
+    "AssetIds": {
+      "2": "9008"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 9008,
+    "Names": {
+      "2": "Death Whistle"
+    },
+    "Descriptions": {
+      "2": "Those who hear the sound of this whistle are doomed. All units' max HP decreases by <color=#ff701a>99.9%</color>."
+    },
+    "AssetIds": {
+      "2": "9009"
+    },
+    "Rarity": 2,
+    "MaxRarity": 2
+  },
+  {
+    "Id": 9009,
+    "Names": {
+      "3": "Honeycomb"
+    },
+    "Descriptions": {
+      "3": "Erects a sturdy barrier. Shields allies for <color=#ff701a>15% of average DEF</color> in the next battle."
+    },
+    "AssetIds": {
+      "3": "9010"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 9010,
+    "Names": {
+      "3": "Necrocircle"
+    },
+    "Descriptions": {
+      "3": "The dark arts require adequate compensation. Lowers enemies' stats by <color=#ff701a>30%</color> in next battle, but <color=#00aab9>no Relics</color> will be obtained at battle end."
+    },
+    "AssetIds": {
+      "3": "9011"
+    },
+    "Rarity": 3,
+    "MaxRarity": 3
+  },
+  {
+    "Id": 9012,
+    "Names": {
+      "4": "50726F7665206974"
+    },
+    "Descriptions": {
+      "4": "A part of a Maze Shifter… Increases allies' ATK by <color=#ff701a>20%</color> in next battle and <color=#ff701a>nulls Stun</color>."
+    },
+    "AssetIds": {
+      "4": "9013"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 9015,
+    "Names": {
+      "4": "Mysterious Liquid X"
+    },
+    "Descriptions": {
+      "4": "A mysterious red liquid with someone's hair accessory buried in it; starts the next battle with allies' <color=#ff701a>EX Gauge full</color>, but ATK is <color=#00aab9>reduced by 30%</color>."
+    },
+    "AssetIds": {
+      "4": "9016"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 9017,
+    "Names": {
+      "4": "Colorful Macaron"
+    },
+    "Descriptions": {
+      "4": "A trendy new sweet in the city; inflicts <color=#ff701a>Stun</color> on all enemies for 1 action in the next battle, but <color=#00aab9>2 random Relics will be destroyed</color>."
+    },
+    "AssetIds": {
+      "4": "9015"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 9018,
+    "Names": {
+      "4": "Party Plate"
+    },
+    "Descriptions": {
+      "4": "Feast and celebrate; increases all allies' base stats by <color=#ff701a>15%</color> and grants <color=#ff701a>+1 AP and PP</color> in the next battle."
+    },
+    "AssetIds": {
+      "4": "9017"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 9019,
+    "Names": {
+      "4": "Countdown Whistle"
+    },
+    "Descriptions": {
+      "4": "A whistle signaling the start of something; reduces all enemies' ATK and DEF by <color=#ff701a>20%</color> every turn in the next battle."
+    },
+    "AssetIds": {
+      "4": "9018"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  },
+  {
+    "Id": 9022,
+    "Names": {
+      "4": "Gel Tanghulu"
+    },
+    "Descriptions": {
+      "4": "In the next battle, reduces DEF of the ally with the highest ATK by <color=#00aab9>100%</color>, but grants all other allies a buff that <color=#ff701a>evades 1 hit</color>."
+    },
+    "AssetIds": {
+      "4": "9021"
+    },
+    "Rarity": 4,
+    "MaxRarity": 4
+  }
+]

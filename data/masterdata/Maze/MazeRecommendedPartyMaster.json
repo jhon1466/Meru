@@ -1,0 +1,28 @@
+[
+  {
+    "Id": 1068,
+    "MazeMasterId": 1,
+    "StartDate": [
+      "2026-12-22T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-01T00:00:00.0000000Z",
+      540
+    ],
+    "CharacterMasterIds": [
+      141302,
+      116303,
+      142301,
+      130302,
+      131301
+    ],
+    "Buffs": [
+      "Tatsumiya Ore (+5%)",
+      "Deployed Units: +1 AP",
+      "Tatsumiya Ore (+10%)",
+      "Deployed Allies: +1 PP",
+      "Tatsumiya Ore (+20%)"
+    ]
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "Id": 1,
+    "UnlockFunctionMasterId": 1,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":40}",
+    "Description": "Clear Main Quest Pt.1 Ch1-2 2-7 to unlock"
+  },
+  {
+    "Id": 2,
+    "UnlockFunctionMasterId": 2,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":11001,\"Sequence\":50}",
+    "Description": "Clear Overall Simulation STAGE 50 to unlock"
+  },
+  {
+    "Id": 3,
+    "UnlockFunctionMasterId": 3,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":21}",
+    "Description": "Clear Main Quest Pt.1 Ch1-1 1-13 to unlock"
+  },
+  {
+    "Id": 4,
+    "UnlockFunctionMasterId": 4,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":85}",
+    "Description": "Clear Main Quest Pt.1 Ch1-3 3-21 to unlock"
+  },
+  {
+    "Id": 5,
+    "UnlockFunctionMasterId": 5,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
+    "Description": "Clear Main Quest Pt.1 Ch1-1 1-25 to unlock"
+  },
+  {
+    "Id": 6,
+    "UnlockFunctionMasterId": 6,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":11001,\"Sequence\":12}",
+    "Description": "Clear Overall Simulation STAGE 12 to unlock"
+  },
+  {
+    "Id": 7,
+    "UnlockFunctionMasterId": 7,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":59}",
+    "Description": "Clear Main Quest Pt.1 Ch1-2 2-26 to unlock"
+  },
+  {
+    "Id": 8,
+    "UnlockFunctionMasterId": 8,
+    "UnlockFunctionTriggerType": 3,
+    "Configuration": "{\"CharacterCount\":5,\"Level\":200}",
+    "Description": "Reach Level 200 with 5 characters to unlock"
+  },
+  {
+    "Id": 9,
+    "UnlockFunctionMasterId": 9,
+    "UnlockFunctionTriggerType": 5,
+    "Configuration": "{\"Count\":40,\"GachaId\":1}",
+    "Description": "Unlock after 40 Standard Recruits"
+  },
+  {
+    "Id": 10,
+    "UnlockFunctionMasterId": 10,
+    "UnlockFunctionTriggerType": 6,
+    "Configuration": "{\"ItemCategory\":7}",
+    "Description": "Obtain a Custom Item to unlock"
+  },
+  {
+    "Id": 11,
+    "UnlockFunctionMasterId": 11,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
+    "Description": "Clear Main Quest Pt.1 Ch1-1 1-25 to unlock"
+  },
+  {
+    "Id": 12,
+    "UnlockFunctionMasterId": 12,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":19}",
+    "Description": "Clear Main Quest Pt.1 Ch1-1 1-11 to unlock"
+  },
+  {
+    "Id": 13,
+    "UnlockFunctionMasterId": 13,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":16}",
+    "Description": "Clear Main Quest Pt.1 Ch1-8 to unlock the Skip feature."
+  },
+  {
+    "Id": 14,
+    "UnlockFunctionMasterId": 14,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":45}",
+    "Description": "Clear Main Quest Pt.1 Ch1-2 2-12 to unlock"
+  },
+  {
+    "Id": 15,
+    "UnlockFunctionMasterId": 15,
+    "UnlockFunctionTriggerType": 7,
+    "Configuration": "{\"Type\":4}",
+    "Description": "Clear Exercises on NORMAL to unlock"
+  },
+  {
+    "Id": 16,
+    "UnlockFunctionMasterId": 26,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
+    "Description": "Clear Main Quest Pt.1 Ch1-1 1-25 to unlock"
+  },
+  {
+    "Id": 17,
+    "UnlockFunctionMasterId": 27,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":64}",
+    "Description": "Clear Main Quest Pt.1 Ch1-2 2-31 to unlock"
+  },
+  {
+    "Id": 18,
+    "UnlockFunctionMasterId": 28,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":100}",
+    "Description": "Clear Main Quest Pt.1 Ch1-3 3-36 to unlock"
+  },
+  {
+    "Id": 19,
+    "UnlockFunctionMasterId": 29,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":136}",
+    "Description": "Clear Main Quest Pt.1 Ch2-1 4-36 to unlock"
+  },
+  {
+    "Id": 20,
+    "UnlockFunctionMasterId": 30,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":172}",
+    "Description": "Clear Main Quest Pt.1 Ch2-2 5-36 to unlock"
+  },
+  {
+    "Id": 21,
+    "UnlockFunctionMasterId": 31,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":209}",
+    "Description": "Clear Main Quest Pt.1 Ch2-3 6-37 to unlock"
+  },
+  {
+    "Id": 22,
+    "UnlockFunctionMasterId": 20,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":8}",
+    "Description": "Clear Main Quest Prologue 0-8 to unlock"
+  },
+  {
+    "Id": 23,
+    "UnlockFunctionMasterId": 32,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":10}",
+    "Description": "Clear Main Quest Pt.1 Ch1-2 to unlock the Battle Speed feature."
+  },
+  {
+    "Id": 24,
+    "UnlockFunctionMasterId": 33,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":10}",
+    "Description": "Clear Main Quest Pt.1 Ch1-2 to unlock the Battle Camera feature."
+  },
+  {
+    "Id": 25,
+    "UnlockFunctionMasterId": 34,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":12}",
+    "Description": "Clear Main Quest Pt.1 Ch1-4 to unlock the Cockpit Camera feature."
+  },
+  {
+    "Id": 26,
+    "UnlockFunctionMasterId": 35,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
+    "Description": "Clear Main Quest Pt.1 Ch1-1 1-25 to unlock"
+  },
+  {
+    "Id": 27,
+    "UnlockFunctionMasterId": 36,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":209}",
+    "Description": "Clear Main Quest Pt.1 Ch2-3 6-37 to unlock"
+  },
+  {
+    "Id": 28,
+    "UnlockFunctionMasterId": 37,
+    "UnlockFunctionTriggerType": 2,
+    "Configuration": "{\"Floor\":100}",
+    "Description": "Clear Maze Dive Area 100 to unlock"
+  },
+  {
+    "Id": 29,
+    "UnlockFunctionMasterId": 38,
+    "UnlockFunctionTriggerType": 1,
+    "Configuration": "{\"LocationId\":10001,\"Sequence\":209}",
+    "Description": "Clear Main Quest Pt.1 Ch2-3 6-37 to unlock"
+  },
+  {
+    "Id": 30,
+    "UnlockFunctionMasterId": 39,
+    "UnlockFunctionTriggerType": 8,
+    "Configuration": "{\"Order\":5,\"Score\":8000000}",
+    "Description": "Achieve a Score of 8,000,000 or higher on ENDLESS difficulty to unlock the First-Time Skip feature."
+  },
+  {
+    "Id": 31,
+    "UnlockFunctionMasterId": 40,
+    "UnlockFunctionTriggerType": 9,
+    "Configuration": "{\"Order\":4}",
+    "Description": "Clear Exercises on \"LEGEND\" to unlock"
+  },
+  {
+    "Id": 32,
+    "UnlockFunctionMasterId": 41,
+    "UnlockFunctionTriggerType": 10,
+    "Configuration": "{\"Floor\":20,\"StartDate\":\"2026-08-25T12:30:00\",\"EndDate\":\"2026-09-08T04:59:59\"}",
+    "Description": "Clear Maze Area 20 or higher to unlock"
+  }
+]

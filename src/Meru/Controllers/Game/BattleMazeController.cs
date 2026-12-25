@@ -1,0 +1,381 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using Microsoft.AspNetCore.Mvc;
+using Meru.Services.Game;
+
+namespace Meru.Controllers.Game;
+
+/// <summary>Quest battles (/api/battle/start) and the Maze run (start / command / state).</summary>
+[ApiController]
+public sealed class BattleMazeController(IServiceProvider services) : GameControllerBase(services)
+{
+    private BattleService Battle => HttpContext.RequestServices.GetRequiredService<BattleService>();
+
+    private const string FieldJson = "{\"FieldAssetId\":\"Maze_Green\",\"FieldVisualEffectsAssetIds\":[]}";
+
+    // ---- Quest battle ----
+
+    /// <summary>
+    /// StartBattlePayload = [UPartyId, MQuestId]. Simulates the fight against QuestMaster.EnemyPartyMasterId.
+    /// On victory: Location.ClearedSequence advances to the quest's node, first-clear (or repeat) package,
+    /// 150 rank points and 1 mining level point (both seen in every captured win), quest missions.
+    /// Result RealBattleResult = [Events, BattleResult, DebugData, IsSuccess, ExceptionMessage, Mg, GrandPrix, CircleBattle].
+    /// </summary>
+    [HttpPost("/api/battle/start")]
+    public async Task<IActionResult> Start(CancellationToken ct)
+    {
+        var body = await BodyAsync(ct);
+        return await Run(s =>
+        {
+            if (body is not { Length: >= 2 }) throw new GameRuleException("Petición inválida.");
+            var partyId = L(body[0]);
+            var questId = L(body[1]);
+            var quest = Data.Row("QuestMaster", questId) ?? throw new GameRuleException("Misión no encontrada.");
+            var players = PartyPawns(s, partyId);
+            if (players.Count == 0) throw new GameRuleException("El equipo está vacío.");
+            var enemies = EnemyPawns(GameData.L(quest["EnemyPartyMasterId"]), players.Count + 1);
+            var tactics = HttpContext.RequestServices.GetRequiredService<TacticService>();
+            var exercise = tactics.Cycle(questId);
+            var guestHp = enemies.Sum(e => e.MaxHp);
+            if (exercise is not null)
+            {
+                tactics.Check(s, exercise);
+                if (TacticService.IsEndless(exercise)) foreach (var e in enemies) e.Hp = e.MaxHp *= TacticService.EndlessHp;
+            }
+            var fullHp = enemies.Sum(e => e.MaxHp);
+            var (events, win) = Battle.Simulate(players, enemies, (int)(GameData.LN(quest["MaxTurn"]) ?? 10), FieldJson);
+
+            Missions.Progress(s, MissionCondition.PlayedQuestCount, 1);
+            Missions.Progress(s, MissionCondition.SpecificPlayedQuestCount, 1, questId);
+            if (exercise is not null)
+            {
+                var damage = fullHp - enemies.Sum(e => Math.Max(0, e.Hp));
+                var things = tactics.Complete(s, exercise, damage, guestHp);
+                if (win) Missions.Progress(s, MissionCondition.ClearedQuestCount, 1);
+                return new object?[] { events.ToArray(), new object?[] { win, things.ToArray() }, null, true, "", null, null, null };
+            }
+            if (win)
+            {
+                Missions.Progress(s, MissionCondition.ClearedQuestCount, 1);
+                Missions.Progress(s, MissionCondition.SpecificClearedQuestCount, 1, questId);
+                Missions.Progress(s, MissionCondition.EnemyKilledCount, enemies.Count);
+                var node = Data.Rows("LocationNodeMaster").FirstOrDefault(r => GameData.L(r["QuestMasterId"]) == questId);
+                var first = true;
+                if (node is not null)
+                {
+                    var locId = GameData.L(node["LocationMasterId"]);
+                    var seq = GameData.L(node["Sequence"]);
+                    var loc = s.Find("Location", "LocationMasterId", locId)
+                              ?? s.Create("Location", new() { ["LocationMasterId"] = locId, ["ClearedSequence"] = 0, ["LastViewedChangeStageSequence"] = 0, ["DailyTryCount"] = 0 });
+                    first = seq > s.GetL(loc, "ClearedSequence");
+                    if (first)
+                    {
+                        s.Set(loc, "ClearedSequence", (int)seq);
+                        s.Set(loc, "SequenceUpdatedAt", PlayerState.Timestamp(DateTimeOffset.UtcNow));
+                    }
+                    Missions.SetCount(s, MissionCondition.SpecificLocationStageClear, s.GetL(loc, "ClearedSequence"), locId);
+                }
+                MiscController.SaveClearParty(s, questId, partyId);
+                var pkg = first ? GameData.LN(quest["FirstClearRewardPackageMasterId"]) : GameData.LN(quest["RepeatableMRewardPackageId"]);
+                if (pkg is { } p) Rewards.GrantPackage(s, p);
+                Rewards.Grant(s, ThingType.PlayerRankPoint, 0, 150);
+                Rewards.Grant(s, ThingType.MiningLevelPoint, 0, 1);
+            }
+            // The official server answers BattleResult [false, []] even for wins (rewards come in Present).
+            return new object?[] { events.ToArray(), new object?[] { false, Array.Empty<object>() }, null, true, "", null, null, null };
+        }, ct);
+    }
+
+    private List<Pawn> PartyPawns(PlayerState s, long partyId, Func<long, double>? hpPercent = null)
+    {
+        var slots = s.All("PartyCharacter").Where(p => s.GetL(p, "PartyId") == partyId && s.Get(p, "CharacterId") is not null).ToList();
+        var zeroBased = slots.Any(p => s.GetL(p, "Position") == 0);
+        var pawns = new List<Pawn>();
+        foreach (var slot in slots.OrderBy(p => s.GetL(p, "Position")))
+        {
+            var ch = s.Find("Character", "Id", s.GetL(slot, "CharacterId"));
+            if (ch is null) continue;
+            var master = Data.Row("CharacterMaster", s.GetL(ch, "CharacterMasterId"));
+            if (master is null) continue;
+            var pos = (int)s.GetL(slot, "Position") - (zeroBased ? 0 : 1);
+            var pawn = Battle.CharacterPawn(pawns.Count + 1, pos < 3 ? 1 : 2, pos % 3 + 1, s.GetL(ch, "Id"), master,
+                LevelLinkService.EffectiveLevel(s, ch), s.GetL(ch, "CharacterRarity"), s.GetL(ch, "AffectionLevel"), s.GetL(ch, "CombatPower"));
+            Battle.ApplyModules(pawn, ModulesOf(s, s.GetL(ch, "Id")));
+            if (hpPercent is not null) pawn.Hp = Math.Max(0, (long)(pawn.MaxHp * hpPercent(s.GetL(ch, "Id")) / 100));
+            if (pawn.Hp > 0) pawns.Add(pawn);
+        }
+        return pawns;
+    }
+
+    /// <summary>The student's modules: (ModuleMasterId, Tier, Level, gear effect ids).</summary>
+    private static List<(long Module, long Tier, long Level, List<long> Effects)> ModulesOf(PlayerState s, long characterId) =>
+        s.All("Module").Where(m => s.GetL(m, "CharacterId") == characterId)
+            .Select(m => (s.GetL(m, "ModuleMasterId"), s.GetL(m, "Tier"), s.GetL(m, "Level"),
+                s.All("ModuleGear").Where(g => s.GetL(g, "ModuleId") == s.GetL(m, "Id")).Select(g => s.GetL(g, "ModuleGearEffectMasterId")).ToList())).ToList();
+
+    private List<Pawn> EnemyPawns(long enemyPartyId, long firstPawnId)
+    {
+        var party = Data.Row("EnemyPartyMaster", enemyPartyId) ?? throw new GameRuleException("Enemigos no encontrados.");
+        var list = new List<Pawn>();
+        for (var i = 1; i <= 6; i++)
+        {
+            if (GameData.LN(party[$"Enemy{i}MasterId"]) is not { } id || Data.Row("EnemyMaster", id) is not { } e) continue;
+            list.Add(Battle.EnemyPawn(firstPawnId + list.Count, i <= 3 ? 1 : 2, (i - 1) % 3 + 1, e, GameData.L(party[$"Enemy{i}Level"]), i));
+        }
+        return list;
+    }
+
+    // ---- Maze ----
+    // MazeState = [MazeLevelMasterId, Phase, PhaseData, OreAmount, BackgroundAssetId, BgmAssetId, PlayerModifiers, EnemyModifiers,
+    //              Characters, Memories, Relics, Progress, Items, MazeNotifications]
+    // Phase (MazePhases) and PhaseData union tags (IMazePhaseData) come from the client; the flow follows the captures:
+    // start → Battle → RelicSelection → RouteSelection → Battle … step 10 boss → SearchResults → TuneUp → NoActiveMaze.
+
+    private const int TotalSteps = 10;
+
+    private sealed class MazeRun
+    {
+        public long MazeId, LevelId, PartyId;
+        public int Step, Ore, Phase, Killed, BattleOre, RelicSeq;
+        public bool LastWin, Finished;
+        public Dictionary<long, double> Hp = new();
+        public Dictionary<long, double> Ep = new();
+        public List<long[]> Relics = new();           // [id, relicMasterId, rarity]
+        public List<long[]> RelicOptions = new();     // [optionId, relicMasterId, rarity]
+        public List<int> RouteOptions = new();        // MazeRouteTypes per option
+        public JsonNode? Events;                      // last battle events
+    }
+
+    [HttpPost("/api/maze/{mazeId:long}")]
+    public Task<IActionResult> MazeState(long mazeId, CancellationToken ct) => Run(s =>
+    {
+        var run = LoadRun(s, mazeId);
+        return run is null || run.Finished ? NoActive(false) : State(s, run);
+    }, ct);
+
+    /// <summary>StartMazeExplorationPayload = [PartyId, LevelNumber]; the run opens with a battle.</summary>
+    [HttpPost("/api/maze/{mazeId:long}/start")]
+    public async Task<IActionResult> MazeStart(long mazeId, CancellationToken ct)
+    {
+        var body = await BodyAsync(ct);
+        return await Run(s =>
+        {
+            var partyId = body is { Length: > 0 } ? L(body[0]) : s.All("Party").Select(p => s.GetL(p, "Id")).FirstOrDefault();
+            var levelNumber = body is { Length: > 1 } ? L(body[1]) : 1;
+            var level = Data.Rows("MazeLevelMaster").FirstOrDefault(r => GameData.L(r["MazeMasterId"]) == mazeId && GameData.L(r["LevelNumber"]) == levelNumber)
+                        ?? throw new GameRuleException("Nivel de laberinto no encontrado.");
+            var run = new MazeRun { MazeId = mazeId, LevelId = GameData.L(level["Id"]), PartyId = partyId };
+            Missions.Progress(s, MissionCondition.MazeSearchCount, 1);
+            Fight(s, run, 1);
+            SaveRun(s, run);
+            return State(s, run);
+        }, ct);
+    }
+
+    /// <summary>SendCommandPayload = [[tag, fields]] (IMazeCommand: 0 SelectOption, 1 GoNext, 2 Accept, 3 Decline, 4 Retrieve, 6 Cancel).</summary>
+    [HttpPost("/api/maze/{mazeId:long}/command")]
+    public async Task<IActionResult> MazeCommand(long mazeId, CancellationToken ct)
+    {
+        var body = await BodyAsync(ct);
+        return await Run(s =>
+        {
+            var run = LoadRun(s, mazeId);
+            if (run is null || run.Finished) return NoActive(false);
+            var cmd = Arr(body?.FirstOrDefault());
+            var tag = cmd.Length > 0 ? (int)L(cmd[0]) : 1;
+            var option = cmd.Length > 1 && Arr(cmd[1]) is { Length: > 0 } f ? (int)L(f[0]) : 1;
+
+            if (tag == 6) { run.Phase = 9; SaveRun(s, run); return State(s, run); }
+
+            switch (run.Phase)
+            {
+                case 3: // Battle → relics, or results after the boss / a defeat
+                    if (!run.LastWin || run.Step >= TotalSteps) run.Phase = 9;
+                    else OfferRelics(run);
+                    break;
+                case 4: // RelicSelection
+                    var pick = run.RelicOptions.FirstOrDefault(o => o[0] == option) ?? run.RelicOptions.FirstOrDefault();
+                    if (pick is not null && tag != 3) run.Relics.Add([++run.RelicSeq, pick[1], pick[2]]);
+                    run.Step++;
+                    run.RouteOptions = run.Step >= TotalSteps ? [3] : [1, 2];
+                    run.Phase = 2;
+                    break;
+                case 2: // RouteSelection → battle of the chosen type
+                    var type = option >= 1 && option <= run.RouteOptions.Count ? run.RouteOptions[option - 1] : run.RouteOptions[0];
+                    Fight(s, run, type);
+                    break;
+                case 9: // SearchResults → TuneUp
+                    run.Phase = 10;
+                    break;
+                default: // TuneUp / anything else → finish
+                    Finish(s, run);
+                    SaveRun(s, run);
+                    return NoActive(true);
+            }
+            SaveRun(s, run);
+            return State(s, run);
+        }, ct);
+    }
+
+    private void Fight(PlayerState s, MazeRun run, int routeType)
+    {
+        var players = PartyPawns(s, run.PartyId, id => run.Hp.GetValueOrDefault(id, 100));
+        if (players.Count == 0) { run.LastWin = false; run.Phase = 3; run.Events = new JsonArray(); return; }
+        foreach (var p in players) p.Ep = (float)(p.MaxEp * run.Ep.GetValueOrDefault(L(p.DataId[1]), 0) / 100);
+
+        // Enemy strength grows with the step; elite (2) and boss (3) are stronger.
+        var power = players.Sum(p => p.CombatPower) * (0.55 + run.Step * 0.04) * routeType switch { 2 => 1.25, 3 => 1.5, _ => 1.0 };
+        // Enemy level close to the party's level (EnemyPartyMaster.CombatPower alone is not comparable across levels).
+        var maxLevel = players.Average(p => p.Level) + 2 + run.Step / 2.0 + (routeType - 1) * 2;
+        static long MaxEnemyLevel(JsonObject r) => Enumerable.Range(1, 6).Select(i => GameData.LN(r[$"Enemy{i}Level"]) ?? 0).Max();
+        var party = Data.Rows("EnemyPartyMaster").Where(r => GameData.L(r["CombatPower"]) > 0 && MaxEnemyLevel(r) > 0 && MaxEnemyLevel(r) <= Math.Max(1, maxLevel))
+                        .OrderBy(r => Math.Abs(GameData.L(r["CombatPower"]) - power)).Take(8).OrderBy(_ => Random.Shared.Next()).FirstOrDefault()
+                    ?? Data.Rows("EnemyPartyMaster").Where(r => MaxEnemyLevel(r) > 0).OrderBy(MaxEnemyLevel).First();
+        var enemies = EnemyPawns(GameData.L(party["Id"]), players.Count + 1);
+        var (events, win) = Battle.Simulate(players, enemies, 10, FieldJson);
+
+        foreach (var p in players)
+        {
+            run.Hp[L(p.DataId[1])] = Math.Round(p.Hp * 100.0 / p.MaxHp, 4);
+            run.Ep[L(p.DataId[1])] = p.MaxEp == 0 ? 0 : Math.Round(p.Ep * 100.0 / p.MaxEp, 4);
+        }
+        var killed = enemies.Count(e => !e.Alive);
+        run.Killed += killed;
+        var ore = win ? routeType switch { 2 => 100, 3 => 150, _ => 50 } : 0;
+        run.Ore += ore;
+        run.BattleOre += ore;
+        run.LastWin = win;
+        run.Phase = 3;
+        run.Events = JsonSerializer.SerializeToNode(events);
+        Missions.Progress(s, MissionCondition.EnemyKilledCount, killed);
+    }
+
+    private void OfferRelics(MazeRun run)
+    {
+        var pool = Data.Rows("MazeRelicMaster").OrderBy(_ => Random.Shared.Next()).Take(3).ToList();
+        run.RelicOptions = pool.Select((r, i) => new long[] { i + 1, GameData.L(r["Id"]), GameData.L(r["Rarity"]) }).ToList();
+        run.Phase = 4;
+    }
+
+    private void Finish(PlayerState s, MazeRun run)
+    {
+        run.Finished = true;
+        if (!run.LastWin || run.Step < TotalSteps) return;
+        var maze = s.Find("Maze", "MazeMasterId", run.MazeId)
+                   ?? s.Create("Maze", new() { ["MazeMasterId"] = run.MazeId, ["CanReceiveDailyRewards"] = false });
+        var first = s.GetL(maze, "MaxClearedLevelMasterId") < run.LevelId;
+        if (first) s.Set(maze, "MaxClearedLevelMasterId", run.LevelId);
+        s.MarkChanged(maze);
+        if (first && GameData.LN(Data.Row("MazeLevelMaster", run.LevelId)?["RewardPackageId"]) is { } pkg) Rewards.GrantPackage(s, pkg);
+        // "Clear Maze Dive Area [:param]": the goal is the area number of the main maze
+        if (run.MazeId == 1) Missions.SetCount(s, MissionCondition.MazeAreaCleared, GameData.L(Data.Row("MazeLevelMaster", run.LevelId)?["LevelNumber"]));
+    }
+
+    private static object NoActive(bool justFinished) => new object?[]
+    {
+        null, 1, new object?[] { 1, new object?[] { false, Array.Empty<object>(), Array.Empty<object>(), Array.Empty<object>(), justFinished } },
+        0, "", "", Zero(), Zero(), Array.Empty<object>(), Array.Empty<object>(), Array.Empty<object>(), new object[] { 0, 0 },
+        Array.Empty<object>(), Array.Empty<object>()
+    };
+
+    private static object[] Zero() => [0, 0, 0, 0, 0f];
+
+    private object State(PlayerState s, MazeRun run)
+    {
+        object? phaseData = run.Phase switch
+        {
+            3 => new object?[] { 3, new object?[] { ToObj(run.Events) ?? Array.Empty<object>(), true, null, null } },
+            4 => new object?[] { 4, new object?[] { run.RelicOptions.Select(o => (object)RelicOption(o)).ToArray() } },
+            2 => new object?[] { 2, new object?[] { run.RouteOptions.Select((t, i) => (object)Route(i + 1, t)).ToArray(),
+                     new object[] { new object[] { run.RouteOptions.Select(t => (object)new object?[] { t, RouteAsset(t), RouteText(t), true }).ToArray() } } } },
+            9 => new object?[] { 5, new object?[] { new object[] { run.Killed, run.BattleOre, 0, 0, 0, 0, 0, 0, 0 }, false } },
+            10 => new object?[] { 6, new object?[] { Array.Empty<object>(), Array.Empty<object>(), false } },
+            _ => new object?[] { 0, Array.Empty<object>() }
+        };
+        var phase = run.Phase;
+        return new object?[]
+        {
+            run.LevelId, phase, phaseData, run.Ore, run.Step >= TotalSteps / 2 ? "60030" : "60020", run.Step >= TotalSteps ? "20002" : "10016",
+            Zero(), Zero(), Characters(s, run), Array.Empty<object>(), run.Relics.Select(r => (object)Relic(r)).ToArray(),
+            new object[] { run.Step, TotalSteps }, Array.Empty<object>(), Array.Empty<object>()
+        };
+    }
+
+    private object[] Characters(PlayerState s, MazeRun run)
+    {
+        var slots = s.All("PartyCharacter").Where(p => s.GetL(p, "PartyId") == run.PartyId && s.Get(p, "CharacterId") is not null).ToList();
+        var zeroBased = slots.Any(p => s.GetL(p, "Position") == 0);
+        var list = new List<object>();
+        foreach (var slot in slots.OrderBy(p => s.GetL(p, "Position")))
+        {
+            if (s.Find("Character", "Id", s.GetL(slot, "CharacterId")) is not { } ch) continue;
+            var id = s.GetL(ch, "Id");
+            var cmid = s.GetL(ch, "CharacterMasterId");
+            var skills = Data.Rows("CharacterSkillMaster").Where(r => GameData.L(r["CharacterMasterId"]) == cmid)
+                .Select(r => (object)new object[] { GameData.L(r["SkillMasterId"]),
+                    (int)(s.Find("CharacterSkill", "CharacterSkillMasterId", GameData.L(r["Id"])) is { } cs ? s.GetL(cs, "Level") : 1) }).ToArray();
+            var modules = s.All("Module").Where(m => s.GetL(m, "CharacterId") == id)
+                .Select(m => (object)new object[] { s.GetL(m, "ModuleMasterId"), (int)s.GetL(m, "Tier"), (int)s.GetL(m, "Level"),
+                    s.All("ModuleGear").Where(g => s.GetL(g, "ModuleId") == s.GetL(m, "Id")).OrderBy(g => s.GetL(g, "Order"))
+                        .Select(g => (object)new object[] { s.GetL(g, "ModuleGearEffectMasterId"), s.GetL(g, "ModuleGearItemMasterId") }).ToArray() }).ToArray();
+            list.Add(new object?[] { list.Count + 1, id, cmid, (int)s.GetL(slot, "Position") - (zeroBased ? 0 : 1), (float)run.Hp.GetValueOrDefault(id, 100),
+                (float)run.Ep.GetValueOrDefault(id, 0), (int)LevelLinkService.EffectiveLevel(s, ch), false, false, (int)s.GetL(ch, "CharacterRarity"), skills,
+                (int)s.GetL(ch, "AffectionLevel"), modules });
+        }
+        return list.ToArray();
+    }
+
+    private object?[] RelicOption(long[] o)
+    {
+        var (name, desc, asset) = RelicText(o[1], o[2]);
+        return [(int)o[0], name, asset, desc, (int)o[2], 1];
+    }
+
+    private object?[] Relic(long[] r)
+    {
+        var (name, desc, asset) = RelicText(r[1], r[2]);
+        return [r[0], r[1], name, desc, asset, (int)r[2], 1, 0];
+    }
+
+    private (string Name, string Desc, string Asset) RelicText(long relicMasterId, long rarity)
+    {
+        var m = Data.Row("MazeRelicMaster", relicMasterId);
+        string Pick(string field) => m?[field] is JsonObject o
+            ? (string?)(o[rarity.ToString()] ?? o.FirstOrDefault().Value) ?? ""
+            : "";
+        return (Pick("Names"), Pick("Descriptions"), Pick("AssetIds"));
+    }
+
+    private static object?[] Route(int optionId, int type) =>
+        [optionId, type, RouteAsset(type), RouteText(type), Array.Empty<object>(), type switch { 2 => 100, 3 => 150, _ => 50 }, Array.Empty<object>(), Array.Empty<object>()];
+
+    private static string RouteAsset(int type) => type switch { 2 => "elite_battle", 3 => "boss_battle", _ => "battle" };
+    private static string RouteText(int type) => type switch
+    {
+        2 => "An unusual Maze Shifter's wavelength has been detected.",
+        3 => "An extremely powerful Maze Shifter's wavelength has been detected.",
+        _ => "A Maze Shifter's wavelength has been detected."
+    };
+
+    private static MazeRun? LoadRun(PlayerState s, long mazeId) =>
+        s.GetFlag($"maze:{mazeId}") is { } json ? JsonSerializer.Deserialize<MazeRun>(json, Json) : null;
+
+    private static void SaveRun(PlayerState s, MazeRun run) => s.SetFlag($"maze:{run.MazeId}", JsonSerializer.Serialize(run, Json));
+
+    private static object? ToObj(JsonNode? n) => n switch
+    {
+        null => null,
+        JsonArray a => a.Select(ToObj).ToArray(),
+        JsonValue v => v.GetValueKind() switch
+        {
+            JsonValueKind.String => (string?)v,
+            JsonValueKind.True => true,
+            JsonValueKind.False => false,
+            JsonValueKind.Number => v.TryGetValue<long>(out var l) ? l : v.GetValue<double>(),
+            _ => null
+        },
+        _ => null
+    };
+
+    private static readonly JsonSerializerOptions Json = new() { IncludeFields = true };
+}

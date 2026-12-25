@@ -1,0 +1,124 @@
+[
+  {
+    "Id": 1016,
+    "Name": "December Monthly Login Bonus",
+    "Type": 1,
+    "Order": 1,
+    "StartDate": [
+      "2026-12-01T05:00:00.0000000Z",
+      540
+    ],
+    "StartDeadlineDate": null,
+    "EndDate": [
+      "2027-01-01T04:59:59.0000000Z",
+      540
+    ],
+    "ExtraLoginBonusMasterId": 1,
+    "IsLoop": false,
+    "AssetId": "1001",
+    "SpineAssetId": null,
+    "BackgroundAssetId": "1001"
+  },
+  {
+    "Id": 2073,
+    "Name": "PICKUP DAILY LOGIN",
+    "Type": 2,
+    "Order": 1,
+    "StartDate": [
+      "2026-12-15T12:30:00.0000000Z",
+      540
+    ],
+    "StartDeadlineDate": null,
+    "EndDate": [
+      "2026-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "4019",
+    "SpineAssetId": "116303s",
+    "BackgroundAssetId": "2001"
+  },
+  {
+    "Id": 2074,
+    "Name": "PICKUP DAILY LOGIN",
+    "Type": 2,
+    "Order": 1,
+    "StartDate": [
+      "2026-12-22T12:30:00.0000000Z",
+      540
+    ],
+    "StartDeadlineDate": null,
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "4020",
+    "SpineAssetId": "141302s",
+    "BackgroundAssetId": "2001"
+  },
+  {
+    "Id": 3002,
+    "Name": "Welcome Login Bonus",
+    "Type": 3,
+    "Order": 1,
+    "StartDate": [
+      "2025-10-07T12:30:00.0000000Z",
+      540
+    ],
+    "StartDeadlineDate": null,
+    "EndDate": null,
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "3002",
+    "SpineAssetId": null,
+    "BackgroundAssetId": "3002"
+  },
+  {
+    "Id": 4001,
+    "Name": "Welcome-Back Login Bonus",
+    "Type": 5,
+    "Order": 1,
+    "StartDate": [
+      "2025-10-28T12:30:00.0000000Z",
+      540
+    ],
+    "StartDeadlineDate": null,
+    "EndDate": null,
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "3005",
+    "SpineAssetId": null,
+    "BackgroundAssetId": "3005"
+  },
+  {
+    "Id": 9998,
+    "Name": "Login Pass 1",
+    "Type": 4,
+    "Order": 1,
+    "StartDate": null,
+    "StartDeadlineDate": null,
+    "EndDate": null,
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "9998",
+    "SpineAssetId": null,
+    "BackgroundAssetId": "9998"
+  },
+  {
+    "Id": 9999,
+    "Name": "Login Pass 2",
+    "Type": 4,
+    "Order": 1,
+    "StartDate": null,
+    "StartDeadlineDate": null,
+    "EndDate": null,
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "9999",
+    "SpineAssetId": null,
+    "BackgroundAssetId": "9999"
+  }
+]

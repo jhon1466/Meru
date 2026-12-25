@@ -1,0 +1,56 @@
+[
+  {
+    "Id": 1,
+    "Type": 1,
+    "UnlockAffectionLevel": null,
+    "Name": "Default"
+  },
+  {
+    "Id": 2,
+    "Type": 2,
+    "UnlockAffectionLevel": null,
+    "Name": "Embarrassed"
+  },
+  {
+    "Id": 3,
+    "Type": 3,
+    "UnlockAffectionLevel": null,
+    "Name": "Happy"
+  },
+  {
+    "Id": 4,
+    "Type": 4,
+    "UnlockAffectionLevel": null,
+    "Name": "Angry"
+  },
+  {
+    "Id": 5,
+    "Type": 5,
+    "UnlockAffectionLevel": null,
+    "Name": "Sad"
+  },
+  {
+    "Id": 6,
+    "Type": 6,
+    "UnlockAffectionLevel": null,
+    "Name": "Surprised"
+  },
+  {
+    "Id": 7,
+    "Type": 7,
+    "UnlockAffectionLevel": null,
+    "Name": "Troubled"
+  },
+  {
+    "Id": 8,
+    "Type": 8,
+    "UnlockAffectionLevel": null,
+    "Name": "Scared"
+  },
+  {
+    "Id": 9,
+    "Type": 9,
+    "UnlockAffectionLevel": 10,
+    "Name": "Unique"
+  }
+]

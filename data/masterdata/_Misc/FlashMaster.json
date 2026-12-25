@@ -1,0 +1,182 @@
+[
+  {
+    "Id": 1001,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1002,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1003,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1005,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1006,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1007,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1008,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1009,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1010,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1011,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1012,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1013,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1014,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1015,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1016,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1017,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1018,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1019,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1020,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1024,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1025,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1026,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1027,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1090,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1091,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1107,
+    "Type": 3,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1108,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1129,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1171,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  },
+  {
+    "Id": 1172,
+    "Type": 1,
+    "ActiveHours": 24,
+    "EffectType": 1
+  }
+]

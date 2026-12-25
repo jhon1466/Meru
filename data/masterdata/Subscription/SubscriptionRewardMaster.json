@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 11,
+    "Order": 1,
+    "Type": 1,
+    "Name": "On Purchase",
+    "Description": "Sub Points x10 on purchase",
+    "RewardPackageMasterId": 100,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 1,
+    "ReceivableDays": null
+  },
+  {
+    "Id": 12,
+    "Order": 2,
+    "Type": 1,
+    "Name": "On Purchase",
+    "Description": "Paid Gems x900 on purchase",
+    "RewardPackageMasterId": 101,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 1,
+    "ReceivableDays": null
+  },
+  {
+    "Id": 13,
+    "Order": 3,
+    "Type": 2,
+    "Name": "On Login",
+    "Description": "Free Gems x60 on login during period (15 days, max 900)",
+    "RewardPackageMasterId": 102,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 1,
+    "ReceivableDays": 15
+  },
+  {
+    "Id": 14,
+    "Order": 4,
+    "Type": 3,
+    "Name": "Bonus",
+    "Description": "Mining Skips +2/day\nMining Drops: Training Report, Technical Report, Funds +10%",
+    "RewardPackageMasterId": null,
+    "PerkGroupMasterId": 10000,
+    "AssetId": null,
+    "SubscriptionMasterId": 1,
+    "ReceivableDays": null
+  },
+  {
+    "Id": 21,
+    "Order": 1,
+    "Type": 1,
+    "Name": "On Purchase",
+    "Description": "Sub Points x20 on purchase",
+    "RewardPackageMasterId": 200,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 2,
+    "ReceivableDays": null
+  },
+  {
+    "Id": 22,
+    "Order": 2,
+    "Type": 1,
+    "Name": "On Purchase",
+    "Description": "Paid Gems x3000 on purchase",
+    "RewardPackageMasterId": 201,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 2,
+    "ReceivableDays": null
+  },
+  {
+    "Id": 23,
+    "Order": 3,
+    "Type": 2,
+    "Name": "On Login",
+    "Description": "Daily Login Bonus: Standard Recruit Ticket x1 (Max 10)",
+    "RewardPackageMasterId": 202,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 2,
+    "ReceivableDays": 10
+  },
+  {
+    "Id": 24,
+    "Order": 4,
+    "Type": 2,
+    "Name": "On Login",
+    "Description": "Daily Login Bonus: Special License x1 (Max 25)",
+    "RewardPackageMasterId": 203,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 2,
+    "ReceivableDays": 25
+  },
+  {
+    "Id": 25,
+    "Order": 5,
+    "Type": 2,
+    "Name": "On Login",
+    "Description": "Daily Login Bonus: Normal License x2 (Max 50)",
+    "RewardPackageMasterId": 204,
+    "PerkGroupMasterId": null,
+    "AssetId": null,
+    "SubscriptionMasterId": 2,
+    "ReceivableDays": 25
+  },
+  {
+    "Id": 26,
+    "Order": 6,
+    "Type": 3,
+    "Name": "Bonus",
+    "Description": "Mining Drops: Training Report, Technical Report, Funds +10%",
+    "RewardPackageMasterId": null,
+    "PerkGroupMasterId": 10001,
+    "AssetId": null,
+    "SubscriptionMasterId": 2,
+    "ReceivableDays": null
+  }
+]

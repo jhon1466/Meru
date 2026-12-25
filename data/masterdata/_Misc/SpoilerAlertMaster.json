@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "Text": "This event contains Ch. 2 spoilers.\nProceed?"
+  },
+  {
+    "Id": 2,
+    "Text": "This event contains Ch. 3 spoilers.\nProceed?"
+  },
+  {
+    "Id": 3,
+    "Text": "This event contains Ch. 4 spoilers.\nProceed?"
+  },
+  {
+    "Id": 4,
+    "Text": "This event contains Ch. 5 spoilers.\nProceed?"
+  },
+  {
+    "Id": 5,
+    "Text": "This event contains Ch. 6 spoilers.\nProceed?"
+  },
+  {
+    "Id": 6,
+    "Text": "This event contains Ch. 7 spoilers.\nProceed?"
+  },
+  {
+    "Id": 7,
+    "Text": "This event contains spoilers up to Chapter 8.\nAre you sure you want to participate?"
+  },
+  {
+    "Id": 8,
+    "Text": "This event contains spoilers up to Chapter 9.\nAre you sure you want to participate?"
+  },
+  {
+    "Id": 9,
+    "Text": "This event contains spoilers up to Chapter 10.\nAre you sure you want to participate?"
+  },
+  {
+    "Id": 10,
+    "Text": "This scenario contains spoilers for Part 1.\nAre you sure you want to proceed?"
+  },
+  {
+    "Id": 11,
+    "Text": "This scenario contains spoilers for the main episodes.\r\nAre you sure you want to view it?"
+  },
+  {
+    "Id": 1000,
+    "Text": "Event students cannot be removed.\nOnly their position can be changed.\nLv. set by Difficulty."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "Id": 1,
+    "Rarity": 1,
+    "MaxLevel": 120
+  },
+  {
+    "Id": 2,
+    "Rarity": 2,
+    "MaxLevel": 130
+  },
+  {
+    "Id": 3,
+    "Rarity": 3,
+    "MaxLevel": 140
+  },
+  {
+    "Id": 4,
+    "Rarity": 4,
+    "MaxLevel": 150
+  },
+  {
+    "Id": 5,
+    "Rarity": 5,
+    "MaxLevel": 160
+  },
+  {
+    "Id": 6,
+    "Rarity": 6,
+    "MaxLevel": 170
+  },
+  {
+    "Id": 7,
+    "Rarity": 7,
+    "MaxLevel": 180
+  },
+  {
+    "Id": 8,
+    "Rarity": 8,
+    "MaxLevel": 190
+  },
+  {
+    "Id": 9,
+    "Rarity": 9,
+    "MaxLevel": 200
+  },
+  {
+    "Id": 10,
+    "Rarity": 10,
+    "MaxLevel": 200
+  },
+  {
+    "Id": 11,
+    "Rarity": 11,
+    "MaxLevel": 200
+  },
+  {
+    "Id": 12,
+    "Rarity": 12,
+    "MaxLevel": 200
+  },
+  {
+    "Id": 13,
+    "Rarity": 13,
+    "MaxLevel": 200
+  },
+  {
+    "Id": 14,
+    "Rarity": 14,
+    "MaxLevel": 200
+  }
+]

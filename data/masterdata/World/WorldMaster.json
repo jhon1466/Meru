@@ -1,0 +1,51 @@
+[
+  {
+    "Id": 1,
+    "WorldGroupMasterId": 1,
+    "Name": "World 01-01",
+    "Order": 1,
+    "LogoAssetId": null
+  },
+  {
+    "Id": 2,
+    "WorldGroupMasterId": 1,
+    "Name": "World 01-02",
+    "Order": 2,
+    "LogoAssetId": null
+  },
+  {
+    "Id": 3,
+    "WorldGroupMasterId": 1,
+    "Name": "World 01-03",
+    "Order": 3,
+    "LogoAssetId": null
+  },
+  {
+    "Id": 4,
+    "WorldGroupMasterId": 2,
+    "Name": "World 02-01",
+    "Order": 1,
+    "LogoAssetId": null
+  },
+  {
+    "Id": 5,
+    "WorldGroupMasterId": 2,
+    "Name": "World 02-02",
+    "Order": 2,
+    "LogoAssetId": null
+  },
+  {
+    "Id": 6,
+    "WorldGroupMasterId": 2,
+    "Name": "World 02-03",
+    "Order": 3,
+    "LogoAssetId": null
+  },
+  {
+    "Id": 9991,
+    "WorldGroupMasterId": 999,
+    "Name": "World 999-01",
+    "Order": 9991,
+    "LogoAssetId": null
+  }
+]

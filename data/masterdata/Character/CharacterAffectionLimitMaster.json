@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 100,
+    "DefaultRarity": 1,
+    "Rarity": 1,
+    "MaxAffectionLevel": 10
+  },
+  {
+    "Id": 101,
+    "DefaultRarity": 1,
+    "Rarity": 2,
+    "MaxAffectionLevel": 20
+  },
+  {
+    "Id": 102,
+    "DefaultRarity": 1,
+    "Rarity": 3,
+    "MaxAffectionLevel": 30
+  },
+  {
+    "Id": 103,
+    "DefaultRarity": 1,
+    "Rarity": 4,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 104,
+    "DefaultRarity": 1,
+    "Rarity": 5,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 200,
+    "DefaultRarity": 3,
+    "Rarity": 3,
+    "MaxAffectionLevel": 10
+  },
+  {
+    "Id": 201,
+    "DefaultRarity": 3,
+    "Rarity": 4,
+    "MaxAffectionLevel": 20
+  },
+  {
+    "Id": 202,
+    "DefaultRarity": 3,
+    "Rarity": 5,
+    "MaxAffectionLevel": 30
+  },
+  {
+    "Id": 203,
+    "DefaultRarity": 3,
+    "Rarity": 6,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 204,
+    "DefaultRarity": 3,
+    "Rarity": 7,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 300,
+    "DefaultRarity": 5,
+    "Rarity": 5,
+    "MaxAffectionLevel": 10
+  },
+  {
+    "Id": 301,
+    "DefaultRarity": 5,
+    "Rarity": 6,
+    "MaxAffectionLevel": 20
+  },
+  {
+    "Id": 302,
+    "DefaultRarity": 5,
+    "Rarity": 7,
+    "MaxAffectionLevel": 30
+  },
+  {
+    "Id": 303,
+    "DefaultRarity": 5,
+    "Rarity": 8,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 304,
+    "DefaultRarity": 5,
+    "Rarity": 9,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 305,
+    "DefaultRarity": 5,
+    "Rarity": 10,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 306,
+    "DefaultRarity": 5,
+    "Rarity": 11,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 307,
+    "DefaultRarity": 5,
+    "Rarity": 12,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 308,
+    "DefaultRarity": 5,
+    "Rarity": 13,
+    "MaxAffectionLevel": 40
+  },
+  {
+    "Id": 309,
+    "DefaultRarity": 5,
+    "Rarity": 14,
+    "MaxAffectionLevel": 40
+  }
+]

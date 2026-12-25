@@ -1,0 +1,4550 @@
+[
+  {
+    "Id": 10001,
+    "Rarity": 1,
+    "Name": "Shopping for Three",
+    "Description": "Heck yes! I wanna get parfaits, pancakes, and steak! Everything!",
+    "AssetId": "10001",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10002,
+    "Rarity": 1,
+    "Name": "Group Photo Memories",
+    "Description": "Oh yeah, I just remembered. I'll show you something fun.\\nThis picture was taken just a while after we made the team. Aren't we cute?",
+    "AssetId": "10002",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10003,
+    "Rarity": 1,
+    "Name": "How to Stop the Drills",
+    "Description": "Hmm, it's really soft. Jiggle-jiggle.\\nAhh, mm, ngh… Ch-Chiyuru…",
+    "AssetId": "10003",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10004,
+    "Rarity": 1,
+    "Name": "Pre-Class A's Bond",
+    "Description": "Yay! We did it! We won! Great job, everyone! I'm so glad I'm on this team!",
+    "AssetId": "10004",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10005,
+    "Rarity": 1,
+    "Name": "Result of a Misunderstanding",
+    "Description": "An explanation? Uh, it's not an ordinary haunted house. It's a house of terror. It'll get your heart racing and then give you a good scare.",
+    "AssetId": "10009",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400072,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10006,
+    "Rarity": 1,
+    "Name": "Cooking & Girl Talk",
+    "Description": "I'll eat it! Give me a bite! Ahh!\\nWhoa! That's pretty bold of you, going \"Ahh\" like that…",
+    "AssetId": "10010",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400077,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10007,
+    "Rarity": 1,
+    "Name": "Help Stroll",
+    "Description": "I help people with requests so they smile for me.\\nTheir smiles are nice and warm.",
+    "AssetId": "10011",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        8,
+        0,
+        400091,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10008,
+    "Rarity": 1,
+    "Name": "Liu Is Julia's…",
+    "Description": "It's fine…\\nbut… how long are you going to keep squeezing, you perv?",
+    "AssetId": "10012",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        4,
+        0,
+        null,
+        0,
+        400095,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        16,
+        0,
+        null,
+        0,
+        400096,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10009,
+    "Rarity": 1,
+    "Name": "Year's End Reflections",
+    "Description": "Hehe… I don't often go to karaoke with others,\\nso I happened to recall it and got distracted.",
+    "AssetId": "10005",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10010,
+    "Rarity": 1,
+    "Name": "A Christmas Surprise",
+    "Description": "Liu said to give you the gift I most want to give!\\nSo I'm giving you me!",
+    "AssetId": "10014",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400105,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10011,
+    "Rarity": 1,
+    "Name": "Chaotic Past",
+    "Description": "You know, before I knew it…\\nChaos Maiden became the place where I belong.",
+    "AssetId": "10013",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400106,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10012,
+    "Rarity": 1,
+    "Name": "See You Anew",
+    "Description": "No one will figure everything out at once.\\nThey'll slowly get to know the real me…",
+    "AssetId": "10015",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400114,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10013,
+    "Rarity": 1,
+    "Name": "Another Mountain Rumor",
+    "Description": "There are still many sights I haven't seen.\\nWould you… like to go see them with me?",
+    "AssetId": "10016",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        32,
+        0,
+        400118,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10014,
+    "Rarity": 1,
+    "Name": "Proof of Grit",
+    "Description": "I simply determined that my abilities\\nwere a strong fit for Arcturus.",
+    "AssetId": "10017",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        8,
+        0,
+        400124,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10016,
+    "Rarity": 1,
+    "Name": "Bumbling Chairwoman",
+    "Description": "I really can't do anything right…\\nI was trying to help her, but you ended up helping both of us instead…",
+    "AssetId": "10019",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        32,
+        0,
+        400142,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10017,
+    "Rarity": 1,
+    "Name": "Live Mode",
+    "Description": "Yeah, it's much better than I imagined. You all look great. Really brings out your personalities.",
+    "AssetId": "10020",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400149,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10018,
+    "Rarity": 1,
+    "Name": "Lubed-Up Sumo",
+    "Description": "Super-Slippery Lube now on sale! This product was developed after a fateful meeting between two girls on the net, so give it a try in ladies' sumo!",
+    "AssetId": "10024",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10019,
+    "Rarity": 1,
+    "Name": "Maid Sleuths on the Case",
+    "Description": "I've got you, thief! Now give back what you stole!",
+    "AssetId": "10025",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400158,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10020,
+    "Rarity": 1,
+    "Name": "Lies Upon Loneliness",
+    "Description": "If I win, you have to whisper, \"I love you\" in my ear with all your heart!",
+    "AssetId": "10021",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400165,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10021,
+    "Rarity": 1,
+    "Name": "Indulge Me",
+    "Description": "Everyone demands too much from you. No one will berate you for the occasional break.",
+    "AssetId": "10022",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400171,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10022,
+    "Rarity": 1,
+    "Name": "If It's Something I Share with You",
+    "Description": "Th-Th-Th-That's...! Th-That's a maiden's secret!!",
+    "AssetId": "10023",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400178,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10024,
+    "Rarity": 1,
+    "Name": "Why Isn't It Working?!",
+    "Description": "Speak up!! Because I am \"small\"...\\nDid you think I was someone incapable of showing presence simply because of my stature?!",
+    "AssetId": "10038",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400289,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10025,
+    "Rarity": 1,
+    "Name": "An Unknown Girl in an Unknown World",
+    "Description": "I don't usually wear stuff like this, so you better burn this sight into your memory while you can~",
+    "AssetId": "10027",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        4,
+        400199,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10026,
+    "Rarity": 1,
+    "Name": "Keep It a Secret from Gina",
+    "Description": "Wh-What?! Are you still mad about getting dragged into that earlier?! Elena is just as much to blame for always standing right in my escape route...!",
+    "AssetId": "10028",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        2,
+        0,
+        null,
+        0,
+        400207,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10027,
+    "Rarity": 1,
+    "Name": "Dieting for Someone Special",
+    "Description": "The grilled squid is so rich and delicious, too...! Mmm, this chewy texture is to die for... Wait, ahh, it's gone already...?!",
+    "AssetId": "10029",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400213,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10028,
+    "Rarity": 1,
+    "Name": "Went on a Beach Date♪",
+    "Description": "I'm at the water sports tournament right now, but since we've got a little downtime, I'm gonna check out the beach huts and introduce their top menu picks~!",
+    "AssetId": "10030",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 10029,
+    "Rarity": 1,
+    "Name": "From the Child I Used to Be",
+    "Description": "W-Woah?! Hey, don't pull at the same time!\nSensei, I'm gonna get torn in half!",
+    "AssetId": "10031",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400230,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10030,
+    "Rarity": 1,
+    "Name": "Kotoha's Place to Belong",
+    "Description": "Fine, if you insist...\\nThen I'll just take one tiny bite to taste it for you.",
+    "AssetId": "10035",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400257,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10032,
+    "Rarity": 1,
+    "Name": "Magical Love Power!",
+    "Description": "Here, you can have one of Cuilan's special,\\nextra-prized octopus sausages!",
+    "AssetId": "10036",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        32,
+        0,
+        400277,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10033,
+    "Rarity": 1,
+    "Name": "Nadja's Chair",
+    "Description": "Ehehe, sitting on Father's lap... is way better than any chair♪",
+    "AssetId": "10037",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        4,
+        0,
+        null,
+        0,
+        400283,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10034,
+    "Rarity": 1,
+    "Name": "This Song Is for One Alone",
+    "Description": "Ah, it's coming undone...! I need to re-tie it...",
+    "AssetId": "10039",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400300,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20001,
+    "Rarity": 2,
+    "Name": "Private Tutor",
+    "Description": "It's just… I've been wondering if there's more I can do for everyone in Sirius Sugar…",
+    "AssetId": "100301",
+    "Highlights": [
+      [
+        null,
+        100,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400000,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20002,
+    "Rarity": 2,
+    "Name": "A New World",
+    "Description": "If you'd like, I'd be happy to teach you\\neverything from the beginning.",
+    "AssetId": "101301",
+    "Highlights": [
+      [
+        null,
+        101,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400001,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20003,
+    "Rarity": 2,
+    "Name": "Unchanging",
+    "Description": "Whoa, what a waste! Then come hang out with me! Yep, that's what we're doing. It's settled!",
+    "AssetId": "102301",
+    "Highlights": [
+      [
+        null,
+        102,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400002,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20004,
+    "Rarity": 2,
+    "Name": "Profits and Punishments",
+    "Description": "A cute girl like me is asking for your help. You should feel lucky!\\nWell? Are you coming or not?!",
+    "AssetId": "103301",
+    "Highlights": [
+      [
+        null,
+        103,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400003,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400026,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20005,
+    "Rarity": 2,
+    "Name": "The Real Me",
+    "Description": "I like silver pieces.\\nThey're subtle, and they match my hair color.",
+    "AssetId": "104301",
+    "Highlights": [
+      [
+        null,
+        104,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400004,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400027,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20006,
+    "Rarity": 2,
+    "Name": "Strictness and Kindness",
+    "Description": "If being the bad guy\\nkeeps everyone safe, so be it.",
+    "AssetId": "105301",
+    "Highlights": [
+      [
+        null,
+        105,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400005,
+        true
+      ],
+      [
+        null,
+        105,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400028,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20007,
+    "Rarity": 2,
+    "Name": "A Girl Who Wants to Be Praised",
+    "Description": "Oh… H-hello! I-I've been waiting for you!\\nI figured if I waited outside your room, you'd come out eventually…",
+    "AssetId": "106301",
+    "Highlights": [
+      [
+        null,
+        106,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400006,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400029,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20008,
+    "Rarity": 2,
+    "Name": "Planned Gratitude",
+    "Description": "Sh-shut up! Don't say that name!\\nDid you read it or not?!",
+    "AssetId": "107301",
+    "Highlights": [
+      [
+        null,
+        107,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400007,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20009,
+    "Rarity": 2,
+    "Name": "The Best of Me I Want to Show",
+    "Description": "H-hey! What are you laughing at?!\\nJust wait. I'll beat you yet!",
+    "AssetId": "108301",
+    "Highlights": [
+      [
+        null,
+        108,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400008,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20010,
+    "Rarity": 2,
+    "Name": "A Date My Way",
+    "Description": "I'll leave it at that for now. Why spoil all the fun? I'll save the rest for our next date. Tell me then, okay?",
+    "AssetId": "109301",
+    "Highlights": [
+      [
+        null,
+        109,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400009,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400032,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20011,
+    "Rarity": 2,
+    "Name": "Dangerous Feelings",
+    "Description": "Yep! These airsoft guns are the latest trend.\\nThey get you moving and help with pilot training!",
+    "AssetId": "110301",
+    "Highlights": [
+      [
+        null,
+        110,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400010,
+        true
+      ],
+      [
+        null,
+        110,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400033,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20012,
+    "Rarity": 2,
+    "Name": "Chaos Maiden's Support",
+    "Description": "Honestly… You're hopeless.\\nI'll show you the way out. Follow me.",
+    "AssetId": "111301",
+    "Highlights": [
+      [
+        null,
+        111,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400011,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400034,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20013,
+    "Rarity": 2,
+    "Name": "Facing My True Self",
+    "Description": "This pleasure… This thrill… This exhilaration… I want to make it all mine!",
+    "AssetId": "112301",
+    "Highlights": [
+      [
+        null,
+        112,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400012,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20014,
+    "Rarity": 2,
+    "Name": "Where Are My Emotions?",
+    "Description": "I looked around the shopping district, and this was what I wanted most.\\nI usually buy them myself, but having someone else buy one feels special.",
+    "AssetId": "113301",
+    "Highlights": [
+      [
+        null,
+        113,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400013,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400036,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20015,
+    "Rarity": 2,
+    "Name": "Scolding a Troublemaker",
+    "Description": "Please… Don't leave me! Don't leave me all alone… Please don't abandon me!",
+    "AssetId": "114301",
+    "Highlights": [
+      [
+        null,
+        114,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400014,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20016,
+    "Rarity": 2,
+    "Name": "Beyond the Limit",
+    "Description": "Mm… Mm… *Snore* *Snore*\\nI'm borrowing your bed.\nI can rest easy here.",
+    "AssetId": "115301",
+    "Highlights": [
+      [
+        null,
+        115,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400015,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        32,
+        null,
+        0,
+        400038,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20017,
+    "Rarity": 2,
+    "Name": "Flu-T's Super-Duper Cuteness",
+    "Description": "Hating anything uncool and always cherishing your friends…\\nThat's the kind of free, unbound gyaru vibe I love so much!",
+    "AssetId": "116301",
+    "Highlights": [
+      [
+        null,
+        116,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400016,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400039,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20018,
+    "Rarity": 2,
+    "Name": "Energy-Saving, Cost-Effective Principles",
+    "Description": "I'm not blushing! I-it's just the sunset!\\nHonestly… This isn't cost-efficient at all…",
+    "AssetId": "117301",
+    "Highlights": [
+      [
+        null,
+        117,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400017,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400040,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20019,
+    "Rarity": 2,
+    "Name": "What I Really Want",
+    "Description": "For now, I want to give it my all at the academy. After all, I can make my friends and so many others smile…",
+    "AssetId": "118301",
+    "Highlights": [
+      [
+        null,
+        118,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400018,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        8,
+        0,
+        400041,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20020,
+    "Rarity": 2,
+    "Name": "I Want to Know Your Secret",
+    "Description": "Besides, this is exactly the kind of fashion I love!\\nLeave it to me--I'll make sure you look great.",
+    "AssetId": "119301",
+    "Highlights": [
+      [
+        null,
+        119,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400019,
+        true
+      ],
+      [
+        null,
+        119,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400042,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20021,
+    "Rarity": 2,
+    "Name": "Fantasy Sculptor Rosie",
+    "Description": "Come on, hurry! Never mind that. Giddyup!",
+    "AssetId": "120301",
+    "Highlights": [
+      [
+        null,
+        120,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400020,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400043,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20022,
+    "Rarity": 2,
+    "Name": "Noblesse Oblige",
+    "Description": "These clothes are simply lovely! Look, they're all so cute! Hehe. Just looking at everything lifts my spirits.",
+    "AssetId": "121301",
+    "Highlights": [
+      [
+        null,
+        121,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400021,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        16,
+        null,
+        0,
+        400044,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20023,
+    "Rarity": 2,
+    "Name": "Ideal Maid",
+    "Description": "Haha, it's not like me to worry like this, is it?\\nSorry for the pathetic display.",
+    "AssetId": "129301",
+    "Highlights": [
+      [
+        null,
+        129,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400022,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400045,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20024,
+    "Rarity": 2,
+    "Name": "What Heroes Need!",
+    "Description": "Everyone gets into fights sometimes, even me.\\nBut you shouldn't hit people!",
+    "AssetId": "130301",
+    "Highlights": [
+      [
+        null,
+        130,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400061,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400027,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20025,
+    "Rarity": 2,
+    "Name": "Should Be, Want to Be",
+    "Description": "I got deceived again…\\nI don't think I'm cut out to be a spy.",
+    "AssetId": "131301",
+    "Highlights": [
+      [
+        null,
+        131,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400062,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400063,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20026,
+    "Rarity": 2,
+    "Name": "If It's for Everyone",
+    "Description": "Found you! Huh? I thought you'd be here for sure… Where are you? Hey, come out, will you?",
+    "AssetId": "128301",
+    "Highlights": [
+      [
+        null,
+        128,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400064,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400065,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20027,
+    "Rarity": 2,
+    "Name": "Me, Now",
+    "Description": "That's right. You won't be as tired if you run like that.\\nIf you don't get it, just come back and ask for advice whenever you want.",
+    "AssetId": "127301",
+    "Highlights": [
+      [
+        null,
+        127,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400066,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400067,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20028,
+    "Rarity": 2,
+    "Name": "Feelings of Gratitude",
+    "Description": "I wanted to express my gratitude for leading us, Commander! Please stay with us forever!",
+    "AssetId": "20001",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 20029,
+    "Rarity": 2,
+    "Name": "Mega-Cute Vampire Gyaru",
+    "Description": "I-I was just changing! It's seriously no biggie!",
+    "AssetId": "116302",
+    "Highlights": [
+      [
+        null,
+        116,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400071,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400073,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20030,
+    "Rarity": 2,
+    "Name": "Unmoving Jiangshi",
+    "Description": "Huh? Yep. That's why I've piled all this stuff on the bed.",
+    "AssetId": "117302",
+    "Highlights": [
+      [
+        null,
+        117,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400074,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400045,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20031,
+    "Rarity": 2,
+    "Name": "Our Diary",
+    "Description": "It's nice to relax like this… It's nice to hang out with everyone too.\\nBut I'm glad to get some private time with you, Takeru.",
+    "AssetId": "132301",
+    "Highlights": [
+      [
+        null,
+        132,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400078,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400079,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20032,
+    "Rarity": 2,
+    "Name": "Memories We Seek",
+    "Description": "The view from here is so peaceful…\\nI've never known a view like this… but I think it's what I've been fighting for.",
+    "AssetId": "133301",
+    "Highlights": [
+      [
+        null,
+        133,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400083,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400086,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20033,
+    "Rarity": 2,
+    "Name": "Things We Can Do Together",
+    "Description": "Huh? Wait, isn't this the plushie from the store?! Takeru… are you sure you want to give this to me?",
+    "AssetId": "134301",
+    "Highlights": [
+      [
+        null,
+        134,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400084,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        4,
+        400085,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20034,
+    "Rarity": 2,
+    "Name": "Reivel's Temp Manager",
+    "Description": "I usually do my own hair and makeup.\\nI always try to handle things myself if possible.",
+    "AssetId": "138301",
+    "Highlights": [
+      [
+        null,
+        138,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400087,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        8,
+        0,
+        400089,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20035,
+    "Rarity": 2,
+    "Name": "Our Big Diet Plan!",
+    "Description": "Mmmm… *Munch*\\nEhehe… So tasty… I can't… eat anymore…",
+    "AssetId": "139301",
+    "Highlights": [
+      [
+        null,
+        139,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400088,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400090,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20036,
+    "Rarity": 2,
+    "Name": "Special Feelings",
+    "Description": "Only the moon and the stars.\\nBut… I think I understand why looking at the sky together, all six of us, is special.",
+    "AssetId": "113302",
+    "Highlights": [
+      [
+        null,
+        113,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400013,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400094,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20037,
+    "Rarity": 2,
+    "Name": "No Pillow Fight Yet!",
+    "Description": "Bring it on, Fee!\\nTricked you! I was aiming for Anis all along!",
+    "AssetId": "110302",
+    "Highlights": [
+      [
+        null,
+        110,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400099,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400086,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20038,
+    "Rarity": 2,
+    "Name": "Sharing a Snow-Lit Night",
+    "Description": "I know I'm not playing fair…\\nbut can I at least have this moment with you?",
+    "AssetId": "107302",
+    "Highlights": [
+      [
+        null,
+        107,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400007,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400100,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20039,
+    "Rarity": 2,
+    "Name": "Flickering Flame",
+    "Description": "It really is beautiful how it flickers in the darkness.\\nThere's something so calming about it.",
+    "AssetId": "108302",
+    "Highlights": [
+      [
+        null,
+        108,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400008,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400101,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20040,
+    "Rarity": 2,
+    "Name": "Sarcastic Thanks",
+    "Description": "A loser like you can't do anything without me.\\nSo fine… I'll lend you a hand.",
+    "AssetId": "20002",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 20041,
+    "Rarity": 2,
+    "Name": "Come",
+    "Description": "It feels all warm and fuzzy…\\nYour head-pats are my favorite.",
+    "AssetId": "140301",
+    "Highlights": [
+      [
+        null,
+        140,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400107,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400108,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20042,
+    "Rarity": 2,
+    "Name": "Campus Tour for Rami's Siblings",
+    "Description": "Okay, that's enough, you two.\\nNo fighting on the side of the road. We've got other people walking with us, right?",
+    "AssetId": "103302",
+    "Highlights": [
+      [
+        null,
+        103,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400110,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400111,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20043,
+    "Rarity": 2,
+    "Name": "New Year's Mochi Party!",
+    "Description": "Hey, how do I look?\\nReally? You're not getting bored of me?",
+    "AssetId": "102302",
+    "Highlights": [
+      [
+        null,
+        102,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400112,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400113,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20044,
+    "Rarity": 2,
+    "Name": "Mountain Fun",
+    "Description": "Wh-what the heck?! I practiced so hard,\\nand I'm always doing drills too… Owwww!",
+    "AssetId": "125301",
+    "Highlights": [
+      [
+        null,
+        125,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400119,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400120,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20045,
+    "Rarity": 2,
+    "Name": "Heat, Humidity, and Care",
+    "Description": "As a big sister… I want to\\nlook cool for my little siblings.",
+    "AssetId": "126301",
+    "Highlights": [
+      [
+        null,
+        126,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400121,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        16,
+        0,
+        null,
+        0,
+        400096,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20046,
+    "Rarity": 2,
+    "Name": "A Momentary Break",
+    "Description": "I've never seen a noodle dish like this before.\\nWhy, just looking at it is making me excited!",
+    "AssetId": "121302",
+    "Highlights": [
+      [
+        null,
+        121,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400021,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        32,
+        0,
+        400125,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20047,
+    "Rarity": 2,
+    "Name": "Lucie's Landing",
+    "Description": "Oh, honestly…\\nI'll keep looking out for you until you don't need me anymore.",
+    "AssetId": "129302",
+    "Highlights": [
+      [
+        null,
+        129,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400126,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400127,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20051,
+    "Rarity": 2,
+    "Name": "Working Together",
+    "Description": "In some ways, this is more embarrassing than being naked.\\nI thought there had been some mistake at first, but…",
+    "AssetId": "100302",
+    "Highlights": [
+      [
+        null,
+        100,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400145,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20052,
+    "Rarity": 2,
+    "Name": "I'm Okay Now",
+    "Description": "In a real fight, I won't have time to hesitate…\\nso I have to master it now.",
+    "AssetId": "104302",
+    "Highlights": [
+      [
+        null,
+        104,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400139,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400086,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20053,
+    "Rarity": 2,
+    "Name": "Clumsy Kindness",
+    "Description": "You don't have anywhere to go, right?\\nSo I'll give you somewhere to go.",
+    "AssetId": "154301",
+    "Highlights": [
+      [
+        null,
+        154,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400140,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        32,
+        null,
+        0,
+        400141,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20054,
+    "Rarity": 2,
+    "Name": "Me, For Once",
+    "Description": "It's because I was selfish for the first time. I should've just said it earlier, huh?",
+    "AssetId": "118302",
+    "Highlights": [
+      [
+        null,
+        118,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400150,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400151,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20055,
+    "Rarity": 2,
+    "Name": "Tough Hurdle",
+    "Description": "Just like how Justion inspired me, I want to inspire her.",
+    "AssetId": "130302",
+    "Highlights": [
+      [
+        null,
+        130,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400152,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        8,
+        0,
+        null,
+        0,
+        400153,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20056,
+    "Rarity": 2,
+    "Name": "An Inappropriate Illustration",
+    "Description": "Carina: Nice drawing. So that's how we look, I guess.\\nMao: An inappropriate drawing like this is against the rules! Who uploaded this?!",
+    "AssetId": "20021",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 20057,
+    "Rarity": 2,
+    "Name": "PICO's Clean-Up",
+    "Description": "Master! I've done a clean-up!",
+    "AssetId": "20020",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        4,
+        0,
+        400155,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400157,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20058,
+    "Rarity": 2,
+    "Name": "Vice Chair Unmasked?",
+    "Description": "I make sure to slack off most of the time so I have plenty of energy to burn when it counts.",
+    "AssetId": "141301",
+    "Highlights": [
+      [
+        null,
+        141,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400159,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400027,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20059,
+    "Rarity": 2,
+    "Name": "Forgotten Words",
+    "Description": "I-I'm sorry for the trouble… Um, please don't move so much… o-or else…",
+    "AssetId": "142301",
+    "Highlights": [
+      [
+        null,
+        142,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400160,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400161,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20060,
+    "Rarity": 2,
+    "Name": "Gambling on Love",
+    "Description": "I'd sooner accept the challenge myself than trouble you to do it for me.",
+    "AssetId": "111302",
+    "Highlights": [
+      [
+        null,
+        111,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400166,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        4,
+        0,
+        null,
+        0,
+        400133,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20061,
+    "Rarity": 2,
+    "Name": "Lost Bunny",
+    "Description": "I don't think we needed to get into a single locker together…",
+    "AssetId": "112302",
+    "Highlights": [
+      [
+        null,
+        112,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400167,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400065,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20062,
+    "Rarity": 2,
+    "Name": "With Dad",
+    "Description": "Um… I, uh… well… I'm sorry… I can't really talk about it.",
+    "AssetId": "144301",
+    "Highlights": [
+      [
+        null,
+        144,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400172,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400173,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20063,
+    "Rarity": 2,
+    "Name": "Mama Bear and Her Beloved Daughter",
+    "Description": "I've transformed into Grizzly Moon for my daughter. In the name of the grizzly bear, I'll punish you.",
+    "AssetId": "143301",
+    "Highlights": [
+      [
+        null,
+        143,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400174,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20064,
+    "Rarity": 2,
+    "Name": "Nervous Performance",
+    "Description": "I'm not Harriet right now...\nSince I'm not Harriet, I'm not embarrassed...",
+    "AssetId": "123301",
+    "Highlights": [
+      [
+        null,
+        123,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400179,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400180,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20065,
+    "Rarity": 2,
+    "Name": "I don't want to have regrets.",
+    "Description": "I don't want to have any regrets! Kate and Harry.\nI don't want to leave anything unfinished with the friends who've become so important to me!",
+    "AssetId": "122301",
+    "Highlights": [
+      [
+        null,
+        122,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400181,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400182,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20066,
+    "Rarity": 2,
+    "Name": "Someday, to your sword...",
+    "Description": "『Upon this sword, I shall strike down all that assails you.\nUpon this heart, I shall remain by your side.』",
+    "AssetId": "124301",
+    "Highlights": [
+      [
+        null,
+        124,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400183,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400184,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20070,
+    "Rarity": 2,
+    "Name": "Rule-Breaker's Selfie",
+    "Description": "This document is strictly confidential!",
+    "AssetId": "20043",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 20071,
+    "Rarity": 2,
+    "Name": "Hardworking Class President",
+    "Description": "Prez is always working hard and never slacks off...\\nI'll definitely save her, no matter what—",
+    "AssetId": "20044",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400086,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400198,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20072,
+    "Rarity": 2,
+    "Name": "Violence strikes without warning.",
+    "Description": "It was—a ruthless strike. Its charm was truly infinite.",
+    "AssetId": "20045",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400182,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400027,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20073,
+    "Rarity": 2,
+    "Name": "I found myself captivated by an unfamiliar sight.",
+    "Description": "S-Stop it! Don't bring up embarrassing stories from so long ago I don't even remember them!",
+    "AssetId": "105302",
+    "Highlights": [
+      [
+        null,
+        105,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400200,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400149,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20074,
+    "Rarity": 2,
+    "Name": "When I'm dancing by your side",
+    "Description": "Fufu... Dancing isn't a competition, so there are no winners or losers.",
+    "AssetId": "109302",
+    "Highlights": [
+      [
+        null,
+        109,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400201,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400202,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20075,
+    "Rarity": 2,
+    "Name": "Let's spoil each other",
+    "Description": "You did well... I was watching over you the whole time...",
+    "AssetId": "146301",
+    "Highlights": [
+      [
+        null,
+        146,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400208,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        2,
+        400209,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20076,
+    "Rarity": 2,
+    "Name": "You who always look at me",
+    "Description": "Phew... Wow, you're so tense! You're rock hard! This is worth giving it my all!",
+    "AssetId": "145301",
+    "Highlights": [
+      [
+        null,
+        145,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400210,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400151,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20077,
+    "Rarity": 2,
+    "Name": "Kindness reflected in your eyes",
+    "Description": "...So Carina, I'll leave the rest to you. No slacking off anymore, okay?",
+    "AssetId": "142302",
+    "Highlights": [
+      [
+        null,
+        142,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400214,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400215,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20078,
+    "Rarity": 2,
+    "Name": "I reach out toward the dazzling light",
+    "Description": "Do I... even have the right to be with everyone?",
+    "AssetId": "131302",
+    "Highlights": [
+      [
+        null,
+        131,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400216,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400026,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20079,
+    "Rarity": 2,
+    "Name": "Dreaming is a freedom",
+    "Description": "I'm definitely going to lose so much weight on my next diet...! No, that's too hard to do right away, so maybe the one after that...",
+    "AssetId": "20047",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400219,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20080,
+    "Rarity": 2,
+    "Name": "My most precious thing",
+    "Description": "My, where on earth do you think you're touching? Scary... fufu♪",
+    "AssetId": "114302",
+    "Highlights": [
+      [
+        null,
+        114,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400222,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400223,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20081,
+    "Rarity": 2,
+    "Name": "Even on a day full of troubles",
+    "Description": "W-W-What should I... do...?! Ah, ah... wait, what?! Aaaahhhh~~~?!",
+    "AssetId": "106302",
+    "Highlights": [
+      [
+        null,
+        106,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400224,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        16,
+        null,
+        0,
+        400225,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20082,
+    "Rarity": 2,
+    "Name": "A helpful stroll and summer treasures",
+    "Description": "Reivel, Luna, Big Brother... Lydia. Being with everyone is definitely the best treasure of all.",
+    "AssetId": "140302",
+    "Highlights": [
+      [
+        null,
+        140,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400228,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400229,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20083,
+    "Rarity": 2,
+    "Name": "Coffee, memories, and...",
+    "Description": "Wanting this place to thrive and keep going...\nfor me, it's also a way of giving back♪",
+    "AssetId": "120302",
+    "Highlights": [
+      [
+        null,
+        120,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400231,
+        true
+      ],
+      [
+        120302,
+        null,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400232,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20084,
+    "Rarity": 2,
+    "Name": "The Business Circle I Dream Of",
+    "Description": "As that circle expands, everyone ends up with a smile in the end...\nThat kind of business is my dream.",
+    "AssetId": "119302",
+    "Highlights": [
+      [
+        null,
+        119,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400233,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20085,
+    "Rarity": 2,
+    "Name": "So We Can All Win",
+    "Description": "U-Um... I'm pretty sure I hung up the \"In Use\" sign, though...",
+    "AssetId": "101302",
+    "Highlights": [
+      [
+        null,
+        101,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400237,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        4,
+        0,
+        null,
+        0,
+        400238,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20086,
+    "Rarity": 2,
+    "Name": "First Feelings",
+    "Description": "Ahaha♪ From here on out, I'm getting serious too!\nLet's be great rivals, everyone!",
+    "AssetId": "110303",
+    "Highlights": [
+      [
+        null,
+        110,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400239,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400240,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20087,
+    "Rarity": 2,
+    "Name": "Visions of the Future",
+    "Description": "Leave it to me. Since I've relied on you all this time,\nI'm gonna pull my weight now too.",
+    "AssetId": "102303",
+    "Highlights": [
+      [
+        null,
+        102,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400241,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        32,
+        0,
+        400242,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20088,
+    "Rarity": 2,
+    "Name": "Muv-Luv Girls Garden Collab Café — Opening Celebration!",
+    "Description": "Meru: Welcome, Commander! Please eat up!\nRami: \"You're super lucky to get served by us, y'know. Cry tears of joy~!",
+    "AssetId": "20076",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400243,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400244,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20089,
+    "Rarity": 2,
+    "Name": "My Father's Wish — And Mine",
+    "Description": "...We talked about my dad earlier, right?\nAfter that, I just started feeling a bit lonely.",
+    "AssetId": "115302",
+    "Highlights": [
+      [
+        115302,
+        null,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400246,
+        true
+      ],
+      [
+        115302,
+        null,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400247,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20090,
+    "Rarity": 2,
+    "Name": "Amulet",
+    "Description": "W-Woah, hey!?\nHey! What are you doing out of nowhere? You're gonna mess up my hair!",
+    "AssetId": "103303",
+    "Highlights": [
+      [
+        null,
+        103,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400248,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20091,
+    "Rarity": 2,
+    "Name": "Now — This Moment Is Everything",
+    "Description": "Nina: \"Um... I thought Gina has been pushing herself too hard lately.\" \\nGina: \"I am merely fulfilling my duties as a pilot and a warrior.\"",
+    "AssetId": "147301",
+    "Highlights": [
+      [
+        null,
+        147,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400250,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20092,
+    "Rarity": 2,
+    "Name": "A New Power",
+    "Description": "Nadja: \"No matter how tough the battle is, we can definitely overcome it...!\"\\nOlga: \"I trust you as well. Together, I know we can...\"",
+    "AssetId": "500301",
+    "Highlights": [
+      [
+        500301,
+        null,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400255,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        18,
+        0,
+        400256,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20093,
+    "Rarity": 2,
+    "Name": "Sending My Thoughts to the Night Sky",
+    "Description": "I'm sorry... But, um...\\nPlease don't pay too much mind to what just happened...",
+    "AssetId": "100303",
+    "Highlights": [
+      [
+        null,
+        100,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400000,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400036,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20094,
+    "Rarity": 2,
+    "Name": "Thanks!",
+    "Description": "...It's actually pretty delicious, better than I thought.",
+    "AssetId": "154302",
+    "Highlights": [
+      [
+        null,
+        154,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400140,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400261,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20098,
+    "Rarity": 2,
+    "Name": "What I Want to Do",
+    "Description": "Whew... I practiced so hard.\\nI feel like I've gotten a little better at every event now.",
+    "AssetId": "113303",
+    "Highlights": [
+      [
+        null,
+        113,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400278,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400279,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20099,
+    "Rarity": 2,
+    "Name": "The Cost of Being Alone Together",
+    "Description": "What happened in there... What happened inside that storage room!\\nDon't you dare tell a single soul! Absolutely, positively, NEVER!",
+    "AssetId": "117303",
+    "Highlights": [
+      [
+        null,
+        117,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400074,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20100,
+    "Rarity": 2,
+    "Name": "You Look Prettier Than Usual",
+    "Description": "How exactly are you supposed to wear a yukata?\\nI figured out the sleeves, at least, but I'm lost on what to do once my arms are through...",
+    "AssetId": "143302",
+    "Highlights": [
+      [
+        null,
+        143,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400174,
+        true
+      ],
+      [
+        null,
+        143,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400284,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20101,
+    "Rarity": 2,
+    "Name": "A Reward for a Hard Worker",
+    "Description": "Ehehe, it's super easy once you get the hang of it!\\nYou don't even need to use much strength.",
+    "AssetId": "145302",
+    "Highlights": [
+      [
+        null,
+        145,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400285,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400286,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20102,
+    "Rarity": 2,
+    "Name": "A Saint's Duty",
+    "Description": "May I be of help to even one more person—\\nThat is what I always pray for.",
+    "AssetId": "162301",
+    "Highlights": [
+      [
+        null,
+        162,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400290,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        2,
+        400291,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20103,
+    "Rarity": 2,
+    "Name": "Aya's Flawless Plan",
+    "Description": "Stand back and watch.\\nI shall demonstrate the traditional kata passed down in Yashima.",
+    "AssetId": "163301",
+    "Highlights": [
+      [
+        null,
+        163,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400292,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400293,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20104,
+    "Rarity": 2,
+    "Name": "Unwind Your Heart",
+    "Description": "S-Sorry... I got... startled... I didn't think you'd hold me back like that...",
+    "AssetId": "116303",
+    "Highlights": [
+      [
+        null,
+        116,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400296,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400297,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20105,
+    "Rarity": 2,
+    "Name": "Christmas Showdown?",
+    "Description": "Phew... My hair doesn't look weird, right?\nAnd my outfit looks okay too...?",
+    "AssetId": "141302",
+    "Highlights": [
+      [
+        null,
+        141,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400298,
+        true
+      ],
+      [
+        null,
+        141,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400299,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20106,
+    "Rarity": 2,
+    "Name": "The Gift Is...?",
+    "Description": "We all talked things over and decided, but... \\nThe gift is... i-it's m-m— augh...",
+    "AssetId": "20077",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        1,
+        0,
+        400301,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400302,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20112,
+    "Rarity": 2,
+    "Name": "The year's last festival!",
+    "Description": "No matter the cold, everyone's passion warms you right up!",
+    "AssetId": "20086",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30001,
+    "Rarity": 3,
+    "Name": "Sirius Sugar",
+    "Description": "Led by Nanairo. No one can beat them at friendship!",
+    "AssetId": "30001",
+    "Highlights": [
+      [
+        null,
+        null,
+        101,
+        0,
+        0,
+        null,
+        0,
+        400049,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30002,
+    "Rarity": 3,
+    "Name": "Colorful Bouquet",
+    "Description": "Led by Aoi. Excels at precise team tactics.",
+    "AssetId": "30002",
+    "Highlights": [
+      [
+        null,
+        null,
+        102,
+        0,
+        0,
+        null,
+        0,
+        400050,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30003,
+    "Rarity": 3,
+    "Name": "Chaos Maiden",
+    "Description": "A top team that reflects the leader Julia's personality.",
+    "AssetId": "30003",
+    "Highlights": [
+      [
+        null,
+        null,
+        201,
+        0,
+        0,
+        null,
+        0,
+        400051,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30004,
+    "Rarity": 3,
+    "Name": "Pyxis Ma Soeur",
+    "Description": "Led by Dorothea. Efficient teamwork is their strength.",
+    "AssetId": "30004",
+    "Highlights": [
+      [
+        null,
+        null,
+        301,
+        0,
+        0,
+        null,
+        0,
+        400052,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30005,
+    "Rarity": 3,
+    "Name": "Treble Quintet",
+    "Description": "Led by Flute. They all have talents outside of piloting.",
+    "AssetId": "30005",
+    "Highlights": [
+      [
+        null,
+        null,
+        401,
+        0,
+        0,
+        null,
+        0,
+        400053,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30006,
+    "Rarity": 3,
+    "Name": "Encounter",
+    "Description": "Um, are you all right? Looks like you're finally awake. What a relief…\\nAlso, you're, umm… Here, take this towel.",
+    "AssetId": "30006",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30007,
+    "Rarity": 3,
+    "Name": "Some Intense Stretching…",
+    "Description": "Mm, ah, hah, hah… Hngggg! Ah, ahhh, I can't go any further than this…!",
+    "AssetId": "30007",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400069,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400070,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30008,
+    "Rarity": 3,
+    "Name": "The Shinobi Sisters' Adventure",
+    "Description": "I'm too scared to move! Please stay close to me!",
+    "AssetId": "30012",
+    "Highlights": [
+      [
+        null,
+        null,
+        301,
+        0,
+        0,
+        null,
+        0,
+        400075,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        1,
+        0,
+        null,
+        0,
+        400076,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30009,
+    "Rarity": 3,
+    "Name": "Equipment That's Caught My Eye",
+    "Description": "Hehe… It's so floppy… This is kinda fun… I could play with this forever… Poke, poke.",
+    "AssetId": "30013",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400081,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30010,
+    "Rarity": 3,
+    "Name": "Strangers",
+    "Description": "A Muv-Luv Alternative Collab Memory",
+    "AssetId": "30015",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30011,
+    "Rarity": 3,
+    "Name": "A Spicy Punishment Game",
+    "Description": "Hah… hah… D-don't\\nfilm me like this!",
+    "AssetId": "30011",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        16,
+        0,
+        null,
+        0,
+        400092,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        4,
+        0,
+        null,
+        0,
+        400093,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30012,
+    "Rarity": 3,
+    "Name": "Full-throttle Elopement!",
+    "Description": "Oh, Commander… Hehe, how forward.\\nDid you want to see me nude that badly?",
+    "AssetId": "30014",
+    "Highlights": [
+      [
+        null,
+        null,
+        201,
+        0,
+        0,
+        null,
+        0,
+        400097,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400098,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30013,
+    "Rarity": 3,
+    "Name": "The Eve of the Shy Reindeer",
+    "Description": "A-a sexy reindeer?!\\nN-no way!",
+    "AssetId": "30008",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400103,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30014,
+    "Rarity": 3,
+    "Name": "Trinity Jewel",
+    "Description": "A talented team led by Reivel. Three members, perfectly optimized.",
+    "AssetId": "30020",
+    "Highlights": [
+      [
+        null,
+        null,
+        402,
+        0,
+        0,
+        null,
+        0,
+        400109,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30015,
+    "Rarity": 3,
+    "Name": "New Year's at the Momozonos'",
+    "Description": "Mm, my mom's black bean stew is the best!\\nMom! Tell me your recipe later!",
+    "AssetId": "30016",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        1,
+        400115,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        4,
+        400116,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30016,
+    "Rarity": 3,
+    "Name": "New Year's Greetings",
+    "Description": "Happy New Year! At Zar'tum Academy, we're working hard to improve the school.\\nPlease continue supporting us in the new year!",
+    "AssetId": "30018",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30017,
+    "Rarity": 3,
+    "Name": "The Tent Incident: Too Close for Comfort!",
+    "Description": "Ahaha! That looks fun! Let me try!\\nOne, two, three, shove!",
+    "AssetId": "30017",
+    "Highlights": [
+      [
+        null,
+        null,
+        501,
+        0,
+        0,
+        null,
+        0,
+        400122,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400123,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30018,
+    "Rarity": 3,
+    "Name": "Three Maids' Hospitality?",
+    "Description": "Nothing's happening!\\nPerv! Creep! Peeping Tom! Scumbag",
+    "AssetId": "30019",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400128,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400129,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30020,
+    "Rarity": 3,
+    "Name": "Unhappy and Uncertain",
+    "Description": "You can't expect perfection with so little time!\\nStop acting like a know-it-all when all you do is whine!",
+    "AssetId": "30023",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400143,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400144,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30021,
+    "Rarity": 3,
+    "Name": "I'll Keep Walking With You",
+    "Description": "You're there when I look back… Nothing gives me more courage.\\nKeep supporting me, Commander!",
+    "AssetId": "30022",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        5,
+        0,
+        400146,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30022,
+    "Rarity": 3,
+    "Name": "A Brief Respite",
+    "Description": "Let the staff… handle the filming… Zzz… No entry…",
+    "AssetId": "30024",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400148,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400147,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30023,
+    "Rarity": 3,
+    "Name": "A Day at Euro Tower",
+    "Description": "What are you doing?! I never said you could stop! Keep doing push-ups for three minutes or until you drop!",
+    "AssetId": "30028",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        8,
+        0,
+        null,
+        0,
+        400162,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        48,
+        0,
+        400163,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30024,
+    "Rarity": 3,
+    "Name": "Disciplinary Committee",
+    "Description": "Run by the Student Council. Has members from various schools.",
+    "AssetId": "30029",
+    "Highlights": [
+      [
+        null,
+        null,
+        701,
+        0,
+        0,
+        null,
+        0,
+        400164,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30025,
+    "Rarity": 3,
+    "Name": "Absolute Authority!",
+    "Description": "Here! I put it all on the line! Let's raise those stakes!",
+    "AssetId": "30025",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        1,
+        0,
+        null,
+        0,
+        400168,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        1,
+        400169,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30026,
+    "Rarity": 3,
+    "Name": "Chaos Maiden Twintails Fest",
+    "Description": "Now we all match! Let's go show Commander! I'm sure he'll give us some super-nice compliments!",
+    "AssetId": "30030",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        2,
+        400170,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30027,
+    "Rarity": 3,
+    "Name": "Shaping a Family",
+    "Description": "Olga: Tell me the difference between fighting an MG and fighting a Maze Shifter.\nNadja: Y-yes, Mother!",
+    "AssetId": "30026",
+    "Highlights": [
+      [
+        null,
+        null,
+        601,
+        0,
+        0,
+        null,
+        0,
+        400176,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        16,
+        0,
+        null,
+        0,
+        400177,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30028,
+    "Rarity": 3,
+    "Name": "A Stray Cat with Panties in Its Mouth",
+    "Description": "Sigh... Well, as long as it's just an interview and I don't actually have to go up on stage,\nI guess I can deal with it. Photography for the campus magazine, though...",
+    "AssetId": "30027",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        2,
+        400186,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        2,
+        0,
+        null,
+        0,
+        400185,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30030,
+    "Rarity": 3,
+    "Name": "The school life we won back.",
+    "Description": "Geez, stop ganging up to tease me already~!",
+    "AssetId": "30043",
+    "Highlights": [
+      [
+        null,
+        null,
+        101,
+        0,
+        0,
+        null,
+        0,
+        400262,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        2,
+        0,
+        400263,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30031,
+    "Rarity": 3,
+    "Name": "Etiquette Lessons Straight from a Lady",
+    "Description": "Who are you calling Mom...? Come on, Chiyuru. Can you raise your hands higher?",
+    "AssetId": "30032",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400204,
+        false
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30032,
+    "Rarity": 3,
+    "Name": "Piko is always right by your side♪",
+    "Description": "Masteeeer! This is such wonderful news! I hope happy moments like this keep going on forever and ever!",
+    "AssetId": "30037",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        16,
+        0,
+        400205,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30033,
+    "Rarity": 3,
+    "Name": "A Comforting Scent",
+    "Description": "I knew it... When Mother is with everyone from Krasna, she seems strict, but she actually looks kind of relieved...",
+    "AssetId": "30033",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        2,
+        0,
+        null,
+        0,
+        400211,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        8,
+        0,
+        400212,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30034,
+    "Rarity": 3,
+    "Name": "Giddy Circumstances",
+    "Description": "Ahaha, at first glance it totally looks like just a bunch of strings, right? But I promise it's a real swimsuit~",
+    "AssetId": "30034",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        1,
+        null,
+        0,
+        400217,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        2,
+        null,
+        0,
+        400218,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30035,
+    "Rarity": 3,
+    "Name": "Something Like Friends",
+    "Description": "Hey, over here, Meru-chan! Let's go, let's go~!\\n\"W-Woah! Julia-san, please calm down...!\"",
+    "AssetId": "30035",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        48,
+        null,
+        0,
+        400226,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400227,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30036,
+    "Rarity": 3,
+    "Name": "The world is now charting a new path.",
+    "Description": "When they smile afterward and say it felt good, that alone makes me so happy.",
+    "AssetId": "30036",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30037,
+    "Rarity": 3,
+    "Name": "To Secure the Future",
+    "Description": "The bonds we've woven gather at the site of the final battle.\\nThe time has come to defy preordained fate and shatter the \"Miniature Garden.\"",
+    "AssetId": "30052",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30038,
+    "Rarity": 3,
+    "Name": "The greatest good fortune is",
+    "Description": "Yeah... Just soaking in the tub warms me up all over,\nit feels so nice...",
+    "AssetId": "30040",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        4,
+        null,
+        0,
+        400253,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        8,
+        null,
+        0,
+        400254,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30040,
+    "Rarity": 3,
+    "Name": "Krasna",
+    "Description": "A team led by Olga. Their teamwork and coordination are said to surpass any other squad.",
+    "AssetId": "30053",
+    "Highlights": [
+      [
+        null,
+        null,
+        601,
+        0,
+        0,
+        null,
+        0,
+        400252,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30041,
+    "Rarity": 3,
+    "Name": "Operation: Surprise!?",
+    "Description": "Thank you so much for helping Sirius Sugar!!",
+    "AssetId": "30054",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30042,
+    "Rarity": 3,
+    "Name": "A Small, Big, Precious Promise",
+    "Description": "From now on and for all time,\\nplease let me keep making countless memories right by your side.",
+    "AssetId": "30055",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400258,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400259,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30043,
+    "Rarity": 3,
+    "Name": "The Shape of Our Woven Bonds",
+    "Description": "Hey, Junior! Make sure this photo turns out absolutely amazing, okay?",
+    "AssetId": "30044",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        0,
+        400281,
+        false
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        4,
+        400282,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30044,
+    "Rarity": 3,
+    "Name": "The Strategist Is Always One Step Ahead",
+    "Description": "Here, how about something like this?",
+    "AssetId": "30045",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        4,
+        0,
+        null,
+        0,
+        400288,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30045,
+    "Rarity": 3,
+    "Name": "Peaceful Days",
+    "Description": "A sweet, defenseless naptime moment for Meru, tucked right in between her hardworking days.",
+    "AssetId": "30056",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30046,
+    "Rarity": 3,
+    "Name": "Gratitude for the Steps Taken, Blessings for the Journey Ahead",
+    "Description": "You're gonna keep showing it to me, right?\\nThat \"future\" we fought so hard to seize together.",
+    "AssetId": "30058",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        3,
+        0,
+        null,
+        0,
+        400260,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30047,
+    "Rarity": 3,
+    "Name": "Don't Set My Heart on Fire",
+    "Description": "Argh, fine... you caught me. Your words really did put me at ease.\nI was worried those girls were going to steal you away from me.",
+    "AssetId": "30046",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        56,
+        0,
+        400294,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400295,
+        true
+      ]
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30048,
+    "Rarity": 3,
+    "Name": "Glistening Sweat on a Holy Night",
+    "Description": "Did you hear all that applause and cheering?!\\nAnd the smiles on the kids' faces... We really pulled it off!",
+    "AssetId": "30047",
+    "Highlights": [
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        7,
+        0,
+        400303,
+        true
+      ],
+      [
+        null,
+        null,
+        null,
+        0,
+        0,
+        null,
+        1,
+        400304,
+        true
+      ]
+    ],
+    "IsReleased": true
+  }
+]

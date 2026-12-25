@@ -1,0 +1,74 @@
+[
+  {
+    "Id": 11,
+    "PartyBonusMasterId": 1,
+    "Priority": 1,
+    "Description": "Deploy 3 same-attrib. units",
+    "EffectText": "ATK +10%, HP +10%",
+    "AssetId": "3"
+  },
+  {
+    "Id": 12,
+    "PartyBonusMasterId": 1,
+    "Priority": 2,
+    "Description": "Deploy 2 same-attrib. + 3 units",
+    "EffectText": "ATK +15%, HP +15%",
+    "AssetId": "3_2"
+  },
+  {
+    "Id": 13,
+    "PartyBonusMasterId": 1,
+    "Priority": 3,
+    "Description": "Deploy 4 same-attrib. units",
+    "EffectText": "ATK +15%, HP +20%",
+    "AssetId": "4"
+  },
+  {
+    "Id": 14,
+    "PartyBonusMasterId": 1,
+    "Priority": 4,
+    "Description": "Deploy 5 same-attrib. units",
+    "EffectText": "ATK +25%, HP +25%",
+    "AssetId": "5"
+  },
+  {
+    "Id": 21,
+    "PartyBonusMasterId": 2,
+    "Priority": 1,
+    "Description": "1+",
+    "EffectText": "DEF +30%",
+    "AssetId": null
+  },
+  {
+    "Id": 22,
+    "PartyBonusMasterId": 2,
+    "Priority": 2,
+    "Description": "2+",
+    "EffectText": "ATK +10%, HP +10%",
+    "AssetId": null
+  },
+  {
+    "Id": 23,
+    "PartyBonusMasterId": 2,
+    "Priority": 3,
+    "Description": "3+",
+    "EffectText": "CRT +15%",
+    "AssetId": null
+  },
+  {
+    "Id": 24,
+    "PartyBonusMasterId": 2,
+    "Priority": 4,
+    "Description": "4+",
+    "EffectText": "ATK +15%, HP +15%",
+    "AssetId": null
+  },
+  {
+    "Id": 25,
+    "PartyBonusMasterId": 2,
+    "Priority": 5,
+    "Description": "5+",
+    "EffectText": "ATK +25%, HP +25%",
+    "AssetId": null
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "Id": 100,
+    "SpotAreaMasterId": 1,
+    "Name": "Hiiragi Classroom",
+    "ImagePath": "30012"
+  },
+  {
+    "Id": 101,
+    "SpotAreaMasterId": 1,
+    "Name": "Hiiragi Cafeteria",
+    "ImagePath": "30032"
+  },
+  {
+    "Id": 102,
+    "SpotAreaMasterId": 1,
+    "Name": "Hiiragi Rooftop",
+    "ImagePath": "30052"
+  },
+  {
+    "Id": 103,
+    "SpotAreaMasterId": 1,
+    "Name": "Sports Field",
+    "ImagePath": "30142"
+  },
+  {
+    "Id": 200,
+    "SpotAreaMasterId": 2,
+    "Name": "Scalar Classroom",
+    "ImagePath": "30062"
+  },
+  {
+    "Id": 201,
+    "SpotAreaMasterId": 2,
+    "Name": "Shopping District",
+    "ImagePath": "30102"
+  },
+  {
+    "Id": 202,
+    "SpotAreaMasterId": 2,
+    "Name": "Tea Room",
+    "ImagePath": "20062"
+  },
+  {
+    "Id": 203,
+    "SpotAreaMasterId": 2,
+    "Name": "Sports Field",
+    "ImagePath": "30142"
+  },
+  {
+    "Id": 300,
+    "SpotAreaMasterId": 3,
+    "Name": "Euro Tower Classroom",
+    "ImagePath": "30092"
+  },
+  {
+    "Id": 301,
+    "SpotAreaMasterId": 3,
+    "Name": "Mall",
+    "ImagePath": "40032"
+  },
+  {
+    "Id": 302,
+    "SpotAreaMasterId": 3,
+    "Name": "Arcade",
+    "ImagePath": "40022"
+  },
+  {
+    "Id": 303,
+    "SpotAreaMasterId": 3,
+    "Name": "Indoor Training Facility",
+    "ImagePath": "30162"
+  },
+  {
+    "Id": 400,
+    "SpotAreaMasterId": 4,
+    "Name": "LOC Classroom",
+    "ImagePath": "30112"
+  },
+  {
+    "Id": 401,
+    "SpotAreaMasterId": 4,
+    "Name": "Cafe",
+    "ImagePath": "40012"
+  },
+  {
+    "Id": 402,
+    "SpotAreaMasterId": 4,
+    "Name": "Simulation Room",
+    "ImagePath": "30130"
+  },
+  {
+    "Id": 403,
+    "SpotAreaMasterId": 4,
+    "Name": "Sports Field",
+    "ImagePath": "30142"
+  },
+  {
+    "Id": 500,
+    "SpotAreaMasterId": 5,
+    "Name": "Remedial Education Classroom",
+    "ImagePath": "30172"
+  },
+  {
+    "Id": 501,
+    "SpotAreaMasterId": 5,
+    "Name": "City Streets",
+    "ImagePath": "40042"
+  },
+  {
+    "Id": 502,
+    "SpotAreaMasterId": 5,
+    "Name": "Simulation Room",
+    "ImagePath": "30130"
+  },
+  {
+    "Id": 503,
+    "SpotAreaMasterId": 5,
+    "Name": "Sports Field",
+    "ImagePath": "30142"
+  },
+  {
+    "Id": 600,
+    "SpotAreaMasterId": 6,
+    "Name": "Bedroom",
+    "ImagePath": "20012"
+  },
+  {
+    "Id": 601,
+    "SpotAreaMasterId": 6,
+    "Name": "Student Council Hallway",
+    "ImagePath": "50022"
+  },
+  {
+    "Id": 602,
+    "SpotAreaMasterId": 6,
+    "Name": "Sports Field",
+    "ImagePath": "30142"
+  },
+  {
+    "Id": 603,
+    "SpotAreaMasterId": 6,
+    "Name": "City Streets",
+    "ImagePath": "40042"
+  },
+  {
+    "Id": 700,
+    "SpotAreaMasterId": 7,
+    "Name": "Zorya Classroom",
+    "ImagePath": "30322"
+  },
+  {
+    "Id": 701,
+    "SpotAreaMasterId": 7,
+    "Name": "Zorya City",
+    "ImagePath": "30312"
+  },
+  {
+    "Id": 702,
+    "SpotAreaMasterId": 7,
+    "Name": "Simulation Room",
+    "ImagePath": "30130"
+  },
+  {
+    "Id": 703,
+    "SpotAreaMasterId": 7,
+    "Name": "Sports Field",
+    "ImagePath": "30142"
+  },
+  {
+    "Id": 800,
+    "SpotAreaMasterId": 8,
+    "Name": "Guest Room",
+    "ImagePath": "20112"
+  },
+  {
+    "Id": 801,
+    "SpotAreaMasterId": 8,
+    "Name": "Student Council Hallway",
+    "ImagePath": "50022"
+  },
+  {
+    "Id": 802,
+    "SpotAreaMasterId": 8,
+    "Name": "City Streets",
+    "ImagePath": "40042"
+  },
+  {
+    "Id": 803,
+    "SpotAreaMasterId": 8,
+    "Name": "Behind the Administration Building",
+    "ImagePath": "80232"
+  }
+]

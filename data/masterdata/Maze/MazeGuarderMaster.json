@@ -1,0 +1,189 @@
+[
+  {
+    "Id": 100,
+    "Order": 1,
+    "Affiliation": "Zar'tum",
+    "Identification": "Maze Guarder",
+    "Name": "Kakou",
+    "Type": "Kakou",
+    "Height": "18m (With radome horizontal) / Max: 19m (At maximum radome tilt)",
+    "AssetId": "10",
+    "Description": "A deep Maze command unit named by Kagura Shiouten. Hastily deployed for trials, its fire control system is sealed. Unidentified mechanisms remain due to its unfinished state."
+  },
+  {
+    "Id": 101,
+    "Order": 2,
+    "Affiliation": "Amatsu",
+    "Identification": "Maze Guarder",
+    "Name": "Reimei",
+    "Type": "Reimei",
+    "Height": "18.5m",
+    "AssetId": "11",
+    "Description": "Amatsu's first original MG. After producing multiple licensed MGs from other districts, they decided Maze Dive MGs should be of their own design. Delays in the new model led to this prototype's temporary deployment. Its name, meaning \"Amatsu's dawn,\" reportedly sparked controversy."
+  },
+  {
+    "Id": 102,
+    "Order": 3,
+    "Affiliation": "Scalar",
+    "Identification": "Maze Guarder",
+    "Name": "Explorer",
+    "Type": "Explorer",
+    "Height": "18.3m",
+    "AssetId": "12",
+    "Description": "An MG created with cost efficiency in mind. Since it is unknown whether current MGs can handle uncharted areas, these low-cost units are used to test and adapt other units. Its lack of expandability is intentional. Small yet stylish, it stands out without looking cheap."
+  },
+  {
+    "Id": 103,
+    "Order": 4,
+    "Affiliation": "Liberty",
+    "Identification": "Maze Guarder",
+    "Name": "Frontier",
+    "Type": "Frontier",
+    "Height": "18.8m",
+    "AssetId": "13",
+    "Description": "An experimental prototype refined through repeated upgrades.\nDespite retaining the base model's appearance, its internal features vastly differ.\nThis unit is low-cost but strong."
+  },
+  {
+    "Id": 104,
+    "Order": 5,
+    "Affiliation": "Nova Ceres",
+    "Identification": "Maze Guarder",
+    "Name": "Cavalier",
+    "Type": "Cavalier",
+    "Height": "19.6m",
+    "AssetId": "14",
+    "Description": "A unit created by Nova Ceres' noble class.\nThe Kirkland family restarted and completed its development for Dorothea's team.\nThis all-in-one unit is the crown jewel of the academy."
+  },
+  {
+    "Id": 105,
+    "Order": 6,
+    "Affiliation": "Zar'tum Academy",
+    "Identification": "Maze Guarder",
+    "Name": "Kiei",
+    "Type": "Kiei",
+    "Height": "17.6m",
+    "AssetId": "15",
+    "Description": "Zar'tum Academy training unit.\nOne of many early Maze Diving variants, it was upgraded over time and achieved many feats.\nSome pilots say it remains viable."
+  },
+  {
+    "Id": 106,
+    "Order": 7,
+    "Affiliation": "Zar'tum",
+    "Identification": "Maze Guarder",
+    "Name": "Meikou",
+    "Type": "Meikou",
+    "Height": "18.9m",
+    "AssetId": "16",
+    "Description": "An MG piloted by the Disciplinary Committee. Part of the Kiei lineage, this old, tricky model rivals modern units thanks to years of upgrades."
+  },
+  {
+    "Id": 107,
+    "Order": 8,
+    "Affiliation": "Liberty",
+    "Identification": "Maze Guarder",
+    "Name": "Pathfinder",
+    "Type": "Pathfinder",
+    "Height": "21.6m",
+    "AssetId": "19",
+    "Description": "The name \"Pathfinder\" was given by Reivel, leader of Trinity Jewel. It embodies LOC's freedom and frontier spirit, while also reflecting Reivel's identity as a famous model. This 20m+ unit leads Maze Dives like a champ. The canards on the shoulders and chest improve mobility and energy efficiency."
+  },
+  {
+    "Id": 108,
+    "Order": 9,
+    "Affiliation": "Amatsu",
+    "Identification": "Maze Guarder",
+    "Name": "Tenkyu",
+    "Type": "Tenkyu",
+    "Height": "19.8m",
+    "AssetId": "20",
+    "Description": "An Amatsu-developed MG. Due to delays, its prototype, Reimei, was used until this unit's official release. Though Amatsu lags behind in development, it rivals other districts in performance. Its drawbacks are limited upgradability and poor maintenance, a trade-off for its current specs."
+  },
+  {
+    "Id": 109,
+    "Order": 10,
+    "Affiliation": "Zar'tum",
+    "Identification": "Maze Guarder",
+    "Name": "Kagutsuchi",
+    "Type": "Kagutsuchi",
+    "Height": "19.9m",
+    "AssetId": "21",
+    "Description": "A one-of-a-kind MG secretly developed by Kagura Shiouten. It's based on a mysterious 10,000-year-old machine found deep in the Maze. Despite its potential, its limited tuning means even skilled pilots can only draw out 80% of its power. Its villain-like design, joke or not, was Kagura's choice."
+  },
+  {
+    "Id": 110,
+    "Order": 11,
+    "Affiliation": "Redovka",
+    "Identification": "Maze Guarder",
+    "Name": "Obereg",
+    "Type": "Obereg",
+    "Height": "18m",
+    "AssetId": "22",
+    "Description": "The name Obereg means \"talisman\"/\"charm,\" but its creator's concept of \"protection\" may refer to close combat. High-torque wheels are built into its feet via knee-mounted motors. By adjusting back-mounted flight boosters, it can fly, leap, and dash freely through Mazes. Its design is said to be insect-inspired."
+  },
+  {
+    "Id": 111,
+    "Order": 12,
+    "Affiliation": "Scalar",
+    "Identification": "Maze Guarder",
+    "Name": "Explorer Buster",
+    "Type": "Explorer Buster",
+    "Height": "26.5m (With EN Cannon raised)",
+    "AssetId": "26",
+    "Description": "An Anti-Izanami Decisive Battle Unit Type I featuring prototype gear mounted on an Explorer. Its balance is downright atrocious, making it practically unpilotable for anyone other than Julia. The rear shoulder-mounted EN Cannon was originally meant to be a long-range rifle, but it took its current form thanks to Julia's insistent demands: \"I want to hold the EN Shotgun with the EN Saber attached in my hands, and having it on my back looks way cooler!\" While each weapon represents the pinnacle of Scalar engineering, Julia rarely listens to explanations, leaving the engineers with mixed feelings."
+  },
+  {
+    "Id": 112,
+    "Order": 13,
+    "Affiliation": "Scalar",
+    "Identification": "Maze Guarder",
+    "Name": "Explorer Barrage",
+    "Type": "Explorer Barrage",
+    "Height": "18m",
+    "AssetId": "27",
+    "Description": "An Anti-Izanami Decisive Battle Unit Type II featuring prototype weaponry mounted on an Explorer chassis. Massive rear-shoulder magazines feed ammo into the 40mm multi-barrel Gatling guns on both arms. Boasting a variable rate of fire from 300 to 900 rpm, standard fire at 600 rpm, max fire at 1,200 rpm, and an effective range of 1.5 to 3 km, performance like this is an absolute first in Zar'tum. With the added weight of the front shoulder armor, mobility was sacrificed entirely to go all-in on firepower."
+  },
+  {
+    "Id": 113,
+    "Order": 14,
+    "Affiliation": "Redovka",
+    "Identification": "Maze Guarder",
+    "Name": "Streltsy",
+    "Type": "Стрельцы",
+    "Height": "19.5m",
+    "AssetId": "28",
+    "Description": "A prototype unit developed in Redovka. Featuring a tandem-seat configuration, one pilot manages machine control while the other controls remote attack terminals known as \"Strela.\" Each Strela is equipped with a dedicated AI that acts autonomously, though overall management still requires a human operator. Furthermore, the Strela exhibit strange, gravity-defying behavior. It is said to apply recent breakthroughs in gravity control technology, though details remain shrouded in mystery. Likely due to this, their operation can be somewhat unstable, putting the operator's skills to the ultimate test."
+  },
+  {
+    "Id": 114,
+    "Order": 15,
+    "Affiliation": "Hidamari",
+    "Identification": "Shingai",
+    "Name": "Arkiarora",
+    "Type": "Arkiarora",
+    "Height": "17.99m",
+    "AssetId": "32",
+    "Description": "According to the exchange students, this is a Shingai still found in large numbers throughout Hidamari. Created at the dawn of civilization, it has reportedly been passed down through repeated overhauls to honor its prestigious legacy, though just how much its current performance differs from its original state remains unclear. Its unit name is said to mean \"Genesis,\" \"Hope,\" and \"Future\" in a lost ancient tongue, though its exact etymology is unknown—apparently, some Shingai have origins to their names that are similarly uncertain. Today, they support a small number of high-performance units, serving in a wide range of duties including escort and patrol missions."
+  },
+  {
+    "Id": 900,
+    "Order": 1,
+    "Affiliation": "STRANGERS Ⅰ＆Ⅱ",
+    "Identification": "Tactical Surface Fighter",
+    "Name": "Shiranui",
+    "Type": "Shiranui",
+    "Height": "19.7m",
+    "AssetId": "17",
+    "Description": "A unit resembling an MG, built with technology nonexistent in Zar'tum. Sumika and allies call it a Tactical Surface Fighter. Its control system differs from MGs, making it unusable by Zar'tum pilots. It excels in combat, even in tight spaces like Mazes. This refined humanoid machine is easy to control despite its high specs. Its weapons include blades in arm sheaths, assault cannons, super carbon blades, shields, and missile containers."
+  },
+  {
+    "Id": 901,
+    "Order": 2,
+    "Affiliation": "STRANGERS Ⅰ",
+    "Identification": "Tactical Surface Fighter",
+    "Name": "Takemikaduchi",
+    "Type": "Takemikaduchi",
+    "Height": "19.4m",
+    "AssetId": "18",
+    "Description": "A unit resembling an MG, built with technology nonexistent in Zar'tum. It's similar to the Shiranui, but with even greater mobility and 70% more output power. It uses Carbonic Actuators (electromagnetic carbon bands that expand and contract via voltage changes). Its power comes from its battery and magnesium fuel cells. Jumping and flight are achieved using the waist-mounted Jump Unit, which combines jet engines and rocket motors. This unit requires great piloting skill. For unknown reasons, only Meiya Mitsurugi can pilot it."
+  }
+]

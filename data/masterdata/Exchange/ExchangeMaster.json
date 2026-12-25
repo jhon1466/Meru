@@ -1,0 +1,423 @@
+[
+  {
+    "Id": 1000,
+    "Name": "Daily",
+    "Type": 1,
+    "EventGroupMasterId": null,
+    "Order": 1,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 1
+  },
+  {
+    "Id": 1001,
+    "Name": "Weekly",
+    "Type": 1,
+    "EventGroupMasterId": null,
+    "Order": 2,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 2
+  },
+  {
+    "Id": 1002,
+    "Name": "Monthly",
+    "Type": 1,
+    "EventGroupMasterId": null,
+    "Order": 3,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 3
+  },
+  {
+    "Id": 1003,
+    "Name": "MG Comp.",
+    "Type": 4,
+    "EventGroupMasterId": null,
+    "Order": 7,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 1004,
+    "Name": "Recruit",
+    "Type": 2,
+    "EventGroupMasterId": null,
+    "Order": 4,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 3
+  },
+  {
+    "Id": 1005,
+    "Name": "Group",
+    "Type": 5,
+    "EventGroupMasterId": null,
+    "Order": 5,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 3
+  },
+  {
+    "Id": 1006,
+    "Name": "Exercises",
+    "Type": 6,
+    "EventGroupMasterId": null,
+    "Order": 6,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 2
+  },
+  {
+    "Id": 1009,
+    "Name": "Boost Pass Exchange",
+    "Type": 7,
+    "EventGroupMasterId": null,
+    "Order": 9,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 3
+  },
+  {
+    "Id": 1014,
+    "Name": "SD Character",
+    "Type": 8,
+    "EventGroupMasterId": null,
+    "Order": 1,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 1025,
+    "Name": "P-1 Grand Prix",
+    "Type": 10,
+    "EventGroupMasterId": null,
+    "Order": 8,
+    "StartDate": null,
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 1042,
+    "Name": "New Event!",
+    "Type": 3,
+    "EventGroupMasterId": 54,
+    "Order": 1,
+    "StartDate": [
+      "2026-12-15T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5001,
+    "Name": "Flawed Stars",
+    "Type": 9,
+    "EventGroupMasterId": 1,
+    "Order": 1,
+    "StartDate": [
+      "2025-11-25T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5002,
+    "Name": "LET'S GO FOR IT!!",
+    "Type": 9,
+    "EventGroupMasterId": 3,
+    "Order": 2,
+    "StartDate": [
+      "2025-11-25T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5003,
+    "Name": "Halloween Carnival",
+    "Type": 9,
+    "EventGroupMasterId": 5,
+    "Order": 3,
+    "StartDate": [
+      "2025-11-25T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5004,
+    "Name": "Amatsu Chaos Hot Spring Tale",
+    "Type": 9,
+    "EventGroupMasterId": 10,
+    "Order": 4,
+    "StartDate": [
+      "2025-12-16T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5005,
+    "Name": "Show in the Snow",
+    "Type": 9,
+    "EventGroupMasterId": 11,
+    "Order": 5,
+    "StartDate": [
+      "2025-12-30T05:00:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5006,
+    "Name": "New Year's Dream Soleil",
+    "Type": 9,
+    "EventGroupMasterId": 15,
+    "Order": 6,
+    "StartDate": [
+      "2026-01-20T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5007,
+    "Name": "Whiteout Escape",
+    "Type": 9,
+    "EventGroupMasterId": 16,
+    "Order": 7,
+    "StartDate": [
+      "2026-02-03T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5008,
+    "Name": "Daybreak Frontier",
+    "Type": 9,
+    "EventGroupMasterId": 23,
+    "Order": 8,
+    "StartDate": [
+      "2026-04-14T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5009,
+    "Name": "Patrol Day",
+    "Type": 9,
+    "EventGroupMasterId": 25,
+    "Order": 9,
+    "StartDate": [
+      "2026-04-28T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5010,
+    "Name": "Chaos in Casino",
+    "Type": 9,
+    "EventGroupMasterId": 27,
+    "Order": 10,
+    "StartDate": [
+      "2026-05-12T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5011,
+    "Name": "Kirarin Layers Festival",
+    "Type": 9,
+    "EventGroupMasterId": 30,
+    "Order": 11,
+    "StartDate": [
+      "2026-06-09T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5012,
+    "Name": "Bouquets and Serenades",
+    "Type": 9,
+    "EventGroupMasterId": 34,
+    "Order": 12,
+    "StartDate": [
+      "2026-07-07T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5013,
+    "Name": "Spicy Reputation",
+    "Type": 9,
+    "EventGroupMasterId": 38,
+    "Order": 13,
+    "StartDate": [
+      "2026-08-04T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5014,
+    "Name": "Splash! Water Sports Tournament",
+    "Type": 9,
+    "EventGroupMasterId": 39,
+    "Order": 14,
+    "StartDate": [
+      "2026-08-18T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5015,
+    "Name": "WORKING!!!!",
+    "Type": 9,
+    "EventGroupMasterId": 42,
+    "Order": 15,
+    "StartDate": [
+      "2026-09-08T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5016,
+    "Name": "MashupWars!! ~Inter-Campus Ball Tournament~",
+    "Type": 9,
+    "EventGroupMasterId": 48,
+    "Order": 16,
+    "StartDate": [
+      "2026-11-26T05:00:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  },
+  {
+    "Id": 5017,
+    "Name": "Heart-Pounding! Steamy Hot Springs",
+    "Type": 9,
+    "EventGroupMasterId": 51,
+    "Order": 17,
+    "StartDate": [
+      "2026-12-08T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": 0
+  }
+]

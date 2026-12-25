@@ -1,0 +1,17 @@
+[
+  {
+    "Id": 1,
+    "f1": null,
+    "PerkGroupMasterId": 20001,
+    "StartDate": [
+      "2026-09-01T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-29T04:59:59.0000000Z",
+      540
+    ],
+    "MaxPlayerRank": 100,
+    "MaxMiningLevel": 70
+  }
+]

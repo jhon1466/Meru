@@ -1,0 +1,1650 @@
+[
+  {
+    "Id": 11,
+    "PerkGroupMasterId": 1,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 12,
+    "PerkGroupMasterId": 1,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 13,
+    "PerkGroupMasterId": 1,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 14,
+    "PerkGroupMasterId": 1,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 15,
+    "PerkGroupMasterId": 1,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 16,
+    "PerkGroupMasterId": 1,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 21,
+    "PerkGroupMasterId": 2,
+    "Type": 3,
+    "Value": 1,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 22,
+    "PerkGroupMasterId": 2,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 23,
+    "PerkGroupMasterId": 2,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 24,
+    "PerkGroupMasterId": 2,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 25,
+    "PerkGroupMasterId": 2,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 26,
+    "PerkGroupMasterId": 2,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 31,
+    "PerkGroupMasterId": 3,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 32,
+    "PerkGroupMasterId": 3,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 33,
+    "PerkGroupMasterId": 3,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 34,
+    "PerkGroupMasterId": 3,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 35,
+    "PerkGroupMasterId": 3,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 36,
+    "PerkGroupMasterId": 3,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 41,
+    "PerkGroupMasterId": 4,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 42,
+    "PerkGroupMasterId": 4,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 43,
+    "PerkGroupMasterId": 4,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 44,
+    "PerkGroupMasterId": 4,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 45,
+    "PerkGroupMasterId": 4,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 46,
+    "PerkGroupMasterId": 4,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 47,
+    "PerkGroupMasterId": 4,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank frame",
+    "MItemId": null
+  },
+  {
+    "Id": 51,
+    "PerkGroupMasterId": 5,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 52,
+    "PerkGroupMasterId": 5,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 53,
+    "PerkGroupMasterId": 5,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 54,
+    "PerkGroupMasterId": 5,
+    "Type": 1,
+    "Value": 1,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 55,
+    "PerkGroupMasterId": 5,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 56,
+    "PerkGroupMasterId": 5,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 61,
+    "PerkGroupMasterId": 6,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 62,
+    "PerkGroupMasterId": 6,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 63,
+    "PerkGroupMasterId": 6,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 64,
+    "PerkGroupMasterId": 6,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 65,
+    "PerkGroupMasterId": 6,
+    "Type": 2,
+    "Value": 1,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 66,
+    "PerkGroupMasterId": 6,
+    "Type": 5,
+    "Value": 1,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 67,
+    "PerkGroupMasterId": 6,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank title",
+    "MItemId": null
+  },
+  {
+    "Id": 71,
+    "PerkGroupMasterId": 7,
+    "Type": 3,
+    "Value": 1,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 72,
+    "PerkGroupMasterId": 7,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 73,
+    "PerkGroupMasterId": 7,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 74,
+    "PerkGroupMasterId": 7,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 75,
+    "PerkGroupMasterId": 7,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 76,
+    "PerkGroupMasterId": 7,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 81,
+    "PerkGroupMasterId": 8,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 82,
+    "PerkGroupMasterId": 8,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 83,
+    "PerkGroupMasterId": 8,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 84,
+    "PerkGroupMasterId": 8,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 85,
+    "PerkGroupMasterId": 8,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 86,
+    "PerkGroupMasterId": 8,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 91,
+    "PerkGroupMasterId": 9,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 92,
+    "PerkGroupMasterId": 9,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 93,
+    "PerkGroupMasterId": 9,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 94,
+    "PerkGroupMasterId": 9,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 95,
+    "PerkGroupMasterId": 9,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 96,
+    "PerkGroupMasterId": 9,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 97,
+    "PerkGroupMasterId": 9,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank frame",
+    "MItemId": null
+  },
+  {
+    "Id": 101,
+    "PerkGroupMasterId": 10,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 102,
+    "PerkGroupMasterId": 10,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 103,
+    "PerkGroupMasterId": 10,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 104,
+    "PerkGroupMasterId": 10,
+    "Type": 1,
+    "Value": 1,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 105,
+    "PerkGroupMasterId": 10,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 106,
+    "PerkGroupMasterId": 10,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 111,
+    "PerkGroupMasterId": 11,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 112,
+    "PerkGroupMasterId": 11,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 113,
+    "PerkGroupMasterId": 11,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 114,
+    "PerkGroupMasterId": 11,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 115,
+    "PerkGroupMasterId": 11,
+    "Type": 2,
+    "Value": 1,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 116,
+    "PerkGroupMasterId": 11,
+    "Type": 5,
+    "Value": 1,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 117,
+    "PerkGroupMasterId": 11,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank title",
+    "MItemId": null
+  },
+  {
+    "Id": 121,
+    "PerkGroupMasterId": 12,
+    "Type": 3,
+    "Value": 1,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 122,
+    "PerkGroupMasterId": 12,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 123,
+    "PerkGroupMasterId": 12,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 124,
+    "PerkGroupMasterId": 12,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 125,
+    "PerkGroupMasterId": 12,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 126,
+    "PerkGroupMasterId": 12,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 131,
+    "PerkGroupMasterId": 13,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 132,
+    "PerkGroupMasterId": 13,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 133,
+    "PerkGroupMasterId": 13,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 134,
+    "PerkGroupMasterId": 13,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 135,
+    "PerkGroupMasterId": 13,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 136,
+    "PerkGroupMasterId": 13,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 141,
+    "PerkGroupMasterId": 14,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 142,
+    "PerkGroupMasterId": 14,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 143,
+    "PerkGroupMasterId": 14,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 144,
+    "PerkGroupMasterId": 14,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 145,
+    "PerkGroupMasterId": 14,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 146,
+    "PerkGroupMasterId": 14,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 151,
+    "PerkGroupMasterId": 15,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 152,
+    "PerkGroupMasterId": 15,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 153,
+    "PerkGroupMasterId": 15,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 154,
+    "PerkGroupMasterId": 15,
+    "Type": 1,
+    "Value": 1,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 155,
+    "PerkGroupMasterId": 15,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 156,
+    "PerkGroupMasterId": 15,
+    "Type": 5,
+    "Value": 1,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 157,
+    "PerkGroupMasterId": 15,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank frame",
+    "MItemId": null
+  },
+  {
+    "Id": 161,
+    "PerkGroupMasterId": 16,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 162,
+    "PerkGroupMasterId": 16,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 163,
+    "PerkGroupMasterId": 16,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 164,
+    "PerkGroupMasterId": 16,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 165,
+    "PerkGroupMasterId": 16,
+    "Type": 2,
+    "Value": 1,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 166,
+    "PerkGroupMasterId": 16,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 171,
+    "PerkGroupMasterId": 17,
+    "Type": 3,
+    "Value": 1,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 172,
+    "PerkGroupMasterId": 17,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 173,
+    "PerkGroupMasterId": 17,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 174,
+    "PerkGroupMasterId": 17,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 175,
+    "PerkGroupMasterId": 17,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 176,
+    "PerkGroupMasterId": 17,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 181,
+    "PerkGroupMasterId": 18,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 182,
+    "PerkGroupMasterId": 18,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 183,
+    "PerkGroupMasterId": 18,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 184,
+    "PerkGroupMasterId": 18,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 185,
+    "PerkGroupMasterId": 18,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 186,
+    "PerkGroupMasterId": 18,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 191,
+    "PerkGroupMasterId": 19,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 192,
+    "PerkGroupMasterId": 19,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 193,
+    "PerkGroupMasterId": 19,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 194,
+    "PerkGroupMasterId": 19,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 195,
+    "PerkGroupMasterId": 19,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 196,
+    "PerkGroupMasterId": 19,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 197,
+    "PerkGroupMasterId": 19,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank title",
+    "MItemId": null
+  },
+  {
+    "Id": 201,
+    "PerkGroupMasterId": 20,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 202,
+    "PerkGroupMasterId": 20,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 203,
+    "PerkGroupMasterId": 20,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 204,
+    "PerkGroupMasterId": 20,
+    "Type": 1,
+    "Value": 1,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 205,
+    "PerkGroupMasterId": 20,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 206,
+    "PerkGroupMasterId": 20,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 211,
+    "PerkGroupMasterId": 21,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 212,
+    "PerkGroupMasterId": 21,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 213,
+    "PerkGroupMasterId": 21,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 214,
+    "PerkGroupMasterId": 21,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 215,
+    "PerkGroupMasterId": 21,
+    "Type": 2,
+    "Value": 1,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 216,
+    "PerkGroupMasterId": 21,
+    "Type": 5,
+    "Value": 1,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 221,
+    "PerkGroupMasterId": 22,
+    "Type": 3,
+    "Value": 1,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 222,
+    "PerkGroupMasterId": 22,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 223,
+    "PerkGroupMasterId": 22,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 224,
+    "PerkGroupMasterId": 22,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 225,
+    "PerkGroupMasterId": 22,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 226,
+    "PerkGroupMasterId": 22,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 231,
+    "PerkGroupMasterId": 23,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 232,
+    "PerkGroupMasterId": 23,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 233,
+    "PerkGroupMasterId": 23,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 234,
+    "PerkGroupMasterId": 23,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 235,
+    "PerkGroupMasterId": 23,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 236,
+    "PerkGroupMasterId": 23,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 241,
+    "PerkGroupMasterId": 24,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 242,
+    "PerkGroupMasterId": 24,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 243,
+    "PerkGroupMasterId": 24,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 244,
+    "PerkGroupMasterId": 24,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 245,
+    "PerkGroupMasterId": 24,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 246,
+    "PerkGroupMasterId": 24,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 251,
+    "PerkGroupMasterId": 25,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 252,
+    "PerkGroupMasterId": 25,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 253,
+    "PerkGroupMasterId": 25,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 254,
+    "PerkGroupMasterId": 25,
+    "Type": 1,
+    "Value": 1,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 255,
+    "PerkGroupMasterId": 25,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 256,
+    "PerkGroupMasterId": 25,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 261,
+    "PerkGroupMasterId": 26,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained",
+    "MItemId": null
+  },
+  {
+    "Id": 262,
+    "PerkGroupMasterId": 26,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained",
+    "MItemId": 30001
+  },
+  {
+    "Id": 263,
+    "PerkGroupMasterId": 26,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained",
+    "MItemId": 30002
+  },
+  {
+    "Id": 264,
+    "PerkGroupMasterId": 26,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Claim missed logins",
+    "MItemId": null
+  },
+  {
+    "Id": 265,
+    "PerkGroupMasterId": 26,
+    "Type": 2,
+    "Value": 1,
+    "Description": "Quick Mine claims",
+    "MItemId": null
+  },
+  {
+    "Id": 266,
+    "PerkGroupMasterId": 26,
+    "Type": 5,
+    "Value": 1,
+    "Description": "Activity slots",
+    "MItemId": null
+  },
+  {
+    "Id": 267,
+    "PerkGroupMasterId": 26,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP rank frame",
+    "MItemId": null
+  },
+  {
+    "Id": 271,
+    "PerkGroupMasterId": 27,
+    "Type": 3,
+    "Value": 1,
+    "Description": "Acquisition Volume of Funds Gained from Mining Operations",
+    "MItemId": null
+  },
+  {
+    "Id": 272,
+    "PerkGroupMasterId": 27,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Quantity of Training Reports Acquired Through Mining",
+    "MItemId": 30001
+  },
+  {
+    "Id": 273,
+    "PerkGroupMasterId": 27,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Mining Acquired Technical Report Quantity",
+    "MItemId": 30002
+  },
+  {
+    "Id": 274,
+    "PerkGroupMasterId": 27,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Login Bonus Skipped Fills Compensation Times",
+    "MItemId": null
+  },
+  {
+    "Id": 275,
+    "PerkGroupMasterId": 27,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Time Saved Mining Shortened Acquisition Slots",
+    "MItemId": null
+  },
+  {
+    "Id": 276,
+    "PerkGroupMasterId": 27,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Activity Frame Count",
+    "MItemId": null
+  },
+  {
+    "Id": 277,
+    "PerkGroupMasterId": 27,
+    "Type": 6,
+    "Value": 0,
+    "Description": "Exclusive Access to Frames",
+    "MItemId": null
+  },
+  {
+    "Id": 281,
+    "PerkGroupMasterId": 28,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funding Acquisition Rate from Mining",
+    "MItemId": null
+  },
+  {
+    "Id": 282,
+    "PerkGroupMasterId": 28,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Mining Drops: Training Report",
+    "MItemId": 30001
+  },
+  {
+    "Id": 283,
+    "PerkGroupMasterId": 28,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Report Catch-Up",
+    "MItemId": 30002
+  },
+  {
+    "Id": 284,
+    "PerkGroupMasterId": 28,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Login Bonus Missed: Allowable Catch-Up Times",
+    "MItemId": null
+  },
+  {
+    "Id": 285,
+    "PerkGroupMasterId": 28,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Count for Defense Unit: Evening Attack Type",
+    "MItemId": null
+  },
+  {
+    "Id": 286,
+    "PerkGroupMasterId": 28,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Number of Activity Slots: Non-Classroom Events",
+    "MItemId": null
+  },
+  {
+    "Id": 291,
+    "PerkGroupMasterId": 29,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Gathering Gems Obtained Quantity",
+    "MItemId": null
+  },
+  {
+    "Id": 292,
+    "PerkGroupMasterId": 29,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Mining Gain: Training Report",
+    "MItemId": 30001
+  },
+  {
+    "Id": 293,
+    "PerkGroupMasterId": 29,
+    "Type": 4,
+    "Value": 1,
+    "Description": "Mining Gain: Technical Report",
+    "MItemId": 30002
+  },
+  {
+    "Id": 294,
+    "PerkGroupMasterId": 29,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Login Bonus Missed Recalculation Count",
+    "MItemId": null
+  },
+  {
+    "Id": 295,
+    "PerkGroupMasterId": 29,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Mining Time Short Receive Count",
+    "MItemId": null
+  },
+  {
+    "Id": 296,
+    "PerkGroupMasterId": 29,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Extra-Curricular Activity Participation Slots",
+    "MItemId": null
+  },
+  {
+    "Id": 297,
+    "PerkGroupMasterId": 29,
+    "Type": 6,
+    "Value": 0,
+    "Description": "VIP Rank Exclusive Frame Acquisition",
+    "MItemId": null
+  },
+  {
+    "Id": 301,
+    "PerkGroupMasterId": 30,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Amount Earned from Resources Gathered During Mining",
+    "MItemId": null
+  },
+  {
+    "Id": 302,
+    "PerkGroupMasterId": 30,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Mining Training Report Acquisition Amount",
+    "MItemId": 30001
+  },
+  {
+    "Id": 303,
+    "PerkGroupMasterId": 30,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Report Acquisition Amount from Mining",
+    "MItemId": 30002
+  },
+  {
+    "Id": 304,
+    "PerkGroupMasterId": 30,
+    "Type": 1,
+    "Value": 1,
+    "Description": "Log-in Bonus Miss Rate Compensations",
+    "MItemId": null
+  },
+  {
+    "Id": 305,
+    "PerkGroupMasterId": 30,
+    "Type": 2,
+    "Value": 0,
+    "Description": "Digging Shortcuts Received Count",
+    "MItemId": null
+  },
+  {
+    "Id": 306,
+    "PerkGroupMasterId": 30,
+    "Type": 5,
+    "Value": 0,
+    "Description": "Daily Activity Slots per Session Type",
+    "MItemId": null
+  },
+  {
+    "Id": 311,
+    "PerkGroupMasterId": 31,
+    "Type": 3,
+    "Value": 0,
+    "Description": "Funds obtained from Prospecting",
+    "MItemId": null
+  },
+  {
+    "Id": 312,
+    "PerkGroupMasterId": 31,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Training Reports obtained from Prospecting",
+    "MItemId": 30001
+  },
+  {
+    "Id": 313,
+    "PerkGroupMasterId": 31,
+    "Type": 4,
+    "Value": 0,
+    "Description": "Technical Reports obtained from Prospecting",
+    "MItemId": 30002
+  },
+  {
+    "Id": 314,
+    "PerkGroupMasterId": 31,
+    "Type": 1,
+    "Value": 0,
+    "Description": "Login Bonus Oversights Reimbursement Count",
+    "MItemId": null
+  },
+  {
+    "Id": 315,
+    "PerkGroupMasterId": 31,
+    "Type": 2,
+    "Value": 1,
+    "Description": "Mining Efficiency Bonus Quantity",
+    "MItemId": null
+  },
+  {
+    "Id": 316,
+    "PerkGroupMasterId": 31,
+    "Type": 5,
+    "Value": 1,
+    "Description": "Extracurricular Activity Participation Frame Count",
+    "MItemId": null
+  },
+  {
+    "Id": 317,
+    "PerkGroupMasterId": 31,
+    "Type": 6,
+    "Value": 0,
+    "Description": "Exclusive for VIP Ranks: Acquire the Special Framework",
+    "MItemId": null
+  },
+  {
+    "Id": 100001,
+    "PerkGroupMasterId": 10000,
+    "Type": 2,
+    "Value": 2,
+    "Description": "Quick-Finishes: +2",
+    "MItemId": null
+  },
+  {
+    "Id": 100002,
+    "PerkGroupMasterId": 10000,
+    "Type": 4,
+    "Value": 5,
+    "Description": "Training Reports: +5%",
+    "MItemId": 30001
+  },
+  {
+    "Id": 100003,
+    "PerkGroupMasterId": 10000,
+    "Type": 4,
+    "Value": 5,
+    "Description": "Technical Reports: +5%",
+    "MItemId": 30002
+  },
+  {
+    "Id": 100004,
+    "PerkGroupMasterId": 10000,
+    "Type": 3,
+    "Value": 5,
+    "Description": "Mining funds: +5%",
+    "MItemId": null
+  },
+  {
+    "Id": 100011,
+    "PerkGroupMasterId": 10001,
+    "Type": 3,
+    "Value": 10,
+    "Description": "Mining funds",
+    "MItemId": null
+  },
+  {
+    "Id": 100012,
+    "PerkGroupMasterId": 10001,
+    "Type": 4,
+    "Value": 10,
+    "Description": "Training Reports earned",
+    "MItemId": 30001
+  },
+  {
+    "Id": 100013,
+    "PerkGroupMasterId": 10001,
+    "Type": 4,
+    "Value": 10,
+    "Description": "Technical Reports earned",
+    "MItemId": 30002
+  },
+  {
+    "Id": 200011,
+    "PerkGroupMasterId": 20001,
+    "Type": 3,
+    "Value": 100,
+    "Description": "Money Obtained During Mining",
+    "MItemId": null
+  },
+  {
+    "Id": 200012,
+    "PerkGroupMasterId": 20001,
+    "Type": 4,
+    "Value": 100,
+    "Description": "Training Report Gained During Mining",
+    "MItemId": 30001
+  },
+  {
+    "Id": 200013,
+    "PerkGroupMasterId": 20001,
+    "Type": 4,
+    "Value": 100,
+    "Description": "Technical Report Gains from Mining",
+    "MItemId": 30002
+  }
+]

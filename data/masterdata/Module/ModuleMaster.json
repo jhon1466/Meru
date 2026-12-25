@@ -1,0 +1,65 @@
+[
+  {
+    "Id": 11,
+    "CharacterType": 1,
+    "Order": 1,
+    "Name": "HP Module",
+    "ModuleType": 1
+  },
+  {
+    "Id": 12,
+    "CharacterType": 1,
+    "Order": 2,
+    "Name": "ATK Module",
+    "ModuleType": 2
+  },
+  {
+    "Id": 13,
+    "CharacterType": 1,
+    "Order": 3,
+    "Name": "DEF Module",
+    "ModuleType": 3
+  },
+  {
+    "Id": 21,
+    "CharacterType": 2,
+    "Order": 1,
+    "Name": "HP Module",
+    "ModuleType": 1
+  },
+  {
+    "Id": 22,
+    "CharacterType": 2,
+    "Order": 2,
+    "Name": "ATK Module",
+    "ModuleType": 2
+  },
+  {
+    "Id": 23,
+    "CharacterType": 2,
+    "Order": 3,
+    "Name": "DEF Module",
+    "ModuleType": 3
+  },
+  {
+    "Id": 31,
+    "CharacterType": 3,
+    "Order": 1,
+    "Name": "HP Module",
+    "ModuleType": 1
+  },
+  {
+    "Id": 32,
+    "CharacterType": 3,
+    "Order": 2,
+    "Name": "ATK Module",
+    "ModuleType": 2
+  },
+  {
+    "Id": 33,
+    "CharacterType": 3,
+    "Order": 3,
+    "Name": "DEF Module",
+    "ModuleType": 3
+  }
+]

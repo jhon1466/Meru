@@ -1,0 +1,714 @@
+IApiClient.get_MasterDataUrl() : Type: System.String
+IApiClient.get_StaticContentUrl() : Type: System.String
+IApiClient.get_BaseUrl() : Type: System.String
+IApiClient.get_ContactFormUrl() : Type: System.String
+IApiClient.get_OnNotificated() : IObservable`1<INotificationContent[]>
+IApiClient.get_IsDebugMode() : Type: System.Boolean
+IApiClient.get_IsSubscription() : Type: System.Boolean
+IApiClient.get_AssetsVersion() : Type: System.String
+IApiClient.get_AppId() : Type: System.String
+IApiClient.PostApiPartyName(Type: System.Int64 partyId, Type: System.String name, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiPartyCharacters(Type: System.Int64 partyId, Type: Assets.Api.Client.EditPartyParametersPayload editPartyParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiPartyMemories(Type: System.Int64 partyId, Type: Assets.Api.Client.EditPartyParametersPayload editPartyParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiParty(Type: System.Int64 partyId, Type: Assets.Api.Client.EditPartyParametersPayload editPartyParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiPartySaveParties(Type: Assets.Api.Client.EditPartiesPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiPartyRental(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendMemoryResult[]>>
+IApiClient.GetApiPartyBeforeBattle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BeforeTotalWarPartyResult>>
+IApiClient.GetApiPartyBeforeBattleCompositeTactic(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BeforeCompositeTacticPartyResult>>
+IApiClient.GetApiAccountUsers(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile>>
+IApiClient.PostApiAccountLogin(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserProfile(Type: Assets.Api.Client.UserProfileParameterPayload profileParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserTrophy(Nullable`1<Int64> mTrophyId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserFriendMemory(Nullable`1<Int64> mMemoryId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserCharacterThumbnail(Nullable`1<Int64> thumbnailMasterId, Nullable`1<Int64> characterMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserMemoryThumbnail(Nullable`1<Int64> thumbnailMasterId, Nullable`1<Int64> memoryMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserPlayerThumbnail(Nullable`1<Int64> thumbnailMasterId, Nullable`1<Int64> playerThumbnailMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountUserTrophiesViewed(Type: System.Int64 mTrophyId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountBirthday(Nullable`1<Int32> birthdayDay, Nullable`1<Int32> birthdayMonth, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountAgeSegment(Nullable`1<AgeSegments> ageSegment, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountDelete(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountDeleteRequest(Type: System.String requestKey, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiAccountConfirmationCode(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<TimedConfirmationCode>>
+IApiClient.PostApiActuatorsLevelUp(Type: System.Int64 mActuatorId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiAnnouncementsArticles(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ArticleAnnouncementMaster[]>>
+IApiClient.PostApiAnnouncementsArticleTabsRead(Type: Assets.Api.Client.AnnouncementTabCategories tabCategory, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAnnouncementsImages(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ImageAnnouncementMaster[]>>
+IApiClient.GetApiAnnouncementsGameGuides(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GameGuideData>>
+IApiClient.PostApiAccountDmmClientAuth(Type: Assets.Api.Client.DmmClientAuthenticatePayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiAccountErolabsAuth(Type: Assets.Api.Client.ErolabsAuthenticatePayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ErolabsAuthResult>>
+IApiClient.PostApiAccountErolabsUpgrade(Type: Assets.Api.Client.ErolabsUpgradeGuestUserPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountSteamworksAuth(Type: Assets.Api.Client.SteamworksAuthenticatePayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiAccountDmmAuthClient(Type: Assets.Api.Client.AuthenticateDmmClientPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiAccountSignIn(Type: Assets.Api.Client.SignInPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiAccountRegisterGuestAccount(Type: Assets.Api.Client.GuestAccountRegistrationPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RegisterGuestAccountResult>>
+IApiClient.PostApiAccountUpgradeGuestAccount(Type: Assets.Api.Client.UpgradeGuestAccountPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountGetHelloToken(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiAccountGetAccessToken(Type: Assets.Api.Client.GetAccessTokenPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiAccountRegisterDataLinkageAccount(Type: System.String dataLinkageCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiAccountConfirmDataLinkageGuest(Type: Assets.Api.Client.DataLinkageGuestPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ConfirmDataLinkageResult>>
+IApiClient.PostApiAccountConfirmDataLinkageWebGL(Type: Assets.Api.Client.DataLinkageInfoPayload infoPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ConfirmDataLinkageResult>>
+IApiClient.PostApiAccountExecuteDataLinkageGuest(Type: Assets.Api.Client.DataLinkageGuestPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ExecuteDataLinkageGuestResult>>
+IApiClient.PostApiAccountExecuteDataLinkageWebGL(Type: Assets.Api.Client.DataLinkageInfoPayload infoPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiBattleStart(Type: Assets.Api.Client.StartBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiBattleStartTotalWar(Type: Assets.Api.Client.StartTotalWarBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiBattleStartCompositeTactic(Type: Assets.Api.Client.StartCompositeTacticBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiBattleStartCircleHost(Type: Assets.Api.Client.StartCircleHostBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiBattleStartCircleAssist(Type: Assets.Api.Client.StartCircleAssistBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiBattleStartDebug(Type: Assets.Api.Client.StartDebugBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiBattleStartDebugJson(Type: Assets.Api.Client.BattleData payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiCharacterLevelups(IEnumerable`1<UsingLevelupParametersPayload> usingLevelupParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelup(Type: System.Int64 uCharacterId, Nullable`1<Int32> fromLevel, Nullable`1<Int32> toLevel, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterSkillsLevelup(Type: System.Int64 uCharacterId, Type: System.Int64 mCharacterSkillId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterOperatingSystemLevelUp(Type: System.Int64 uCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelReset(Type: System.Int64 uCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiCharacterLevelLinkUnlock(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelLinkOpen(Type: System.Int32 position, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelLinksSet(Type: System.Int32 position, Type: System.Int64 uCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelLinksRemove(Type: System.Int32 position, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelLinksCoolTimeRelease(Type: System.Int32 position, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterLevelLinksLock(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterRarityActivate(Type: System.Int64 uCharacterId, Type: Assets.Api.Client.UsingRarityupParametersPayload usingRarityupParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharactersPresent(Type: System.Int64 uCharacterId, Type: Assets.Api.Client.AffectionPresentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharactersChangeView(Type: Assets.Api.Client.CharacterChangeViewPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCharacterCostume(Type: Assets.Api.Client.CharacterBaseCostumePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleBattleGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleResult>>
+IApiClient.PostApiCircleBattleGetReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleRewardResult>>
+IApiClient.GetApiCircleBattleCheck(Type: System.Int64 mQuestId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleFailReasonResult>>
+IApiClient.GetApiCircleBattleCheckAssist(Type: System.Int64 mQuestId, Type: System.Int64 uCircleBattleMemberId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleFailReasonResult>>
+IApiClient.GetApiCircleBattleRankingInCircle(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleUserDataResult[]>>
+IApiClient.GetApiCircleBattleRewardStatus(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleRewardStatusResult>>
+IApiClient.PostApiCircleBattleRankingGetReward(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+IApiClient.PostApiCircleBattleSetGroup(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleBattleEditAfflictions(Type: System.Int64 mCircleBattleId, Type: Assets.Api.Client.EditCircleBattleAfflictionsPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleBattleBuyStrategyBuff(Type: System.Int64 mCircleBattleId, Type: System.Int64 mStrategyBuffId, Type: System.Int32 level, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiCircleBattleAssistList(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleAssistResult>>
+IApiClient.PostApiCircleBattleSetRecommendation(Type: System.Int64 mCircleBattleId, Type: System.Int64 uCircleBattleMemberId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiCircleCurrentStatus(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleCurrentStatusResult>>
+IApiClient.GetApiCircleRecommendations(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult[]>>
+IApiClient.GetApiCircleRecommendationsFromTags(Nullable`1<RecruitmentTypeTags> recruitmentTypeTag, Nullable`1<ActivityTimeTags> activityTimeTag, Nullable`1<ActivityStyleTags> activityStyleTag, Nullable`1<CommunicationStyleTags> communicationStyleTag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult[]>>
+IApiClient.GetApiCircleInvitations(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult[]>>
+IApiClient.GetApiCircleSearch(Type: System.String circleCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult>>
+IApiClient.GetApiCircleMyCircle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult>>
+IApiClient.GetApiCircleMembers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+IApiClient.GetApiCircleRequests(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+IApiClient.GetApiCircleAvailableThumbnails(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleThumbnailResult>>
+IApiClient.GetApiCircleInvitedMembers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+IApiClient.PostApiCircleCreate(Type: Assets.Api.Client.CirclePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult>>
+IApiClient.PostApiCircleJoinRequest(Type: System.String circleCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleJoinRequestResult>>
+IApiClient.PostApiCircleCancelJoinRequest(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleCancelJoinRequestResult>>
+IApiClient.PostApiCircleLeave(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleLeaveResult>>
+IApiClient.PostApiCircleReceiveReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiCircleSetSupportCharacters(Type: Assets.Api.Client.CircleSupportCharactersPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleApprove(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleApproveRequestResult>>
+IApiClient.PostApiCircleBulkApprove(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleApproveRequestResult>>
+IApiClient.PostApiCircleReject(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleBulkReject(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleInvite(Type: Assets.Api.Client.CircleUserCodesPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleInviteResult>>
+IApiClient.PostApiCircleCancelInvite(Type: Assets.Api.Client.CircleUserCodesPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleCancelInviteResult>>
+IApiClient.PostApiCircleEditInformation(Type: Assets.Api.Client.CirclePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiCircleExpulsion(Type: Assets.Api.Client.CircleMemberIdsPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleExpulsionResult>>
+IApiClient.PostApiCircleDisband(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleDisbandResult>>
+IApiClient.PostApiCircleTransferLeader(Nullable`1<Int64> uCircleMemberId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleTransferLeaderResult>>
+IApiClient.PostApiCircleHelpPointsReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+IApiClient.PostApiCompositeTacticRankingGetReward(Type: System.Int64 mCompositeTacticId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+IApiClient.PostApiCompositeTacticRankingGetData(Type: System.Int64 mCompositeTacticId, Nullable`1<Boolean> rankInConfirmationFlag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+IApiClient.PostApiCompositeTacticRankingGetDataIsExistYesterday(Type: System.Int64 mCompositeTacticId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiItemsConsume(Type: Assets.Api.Client.ConsumeItemParameterPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiDebugGetToken(Type: System.String dmmUserId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiDebugGetAccessToken(Nullable`1<Int64> accountId, Nullable`1<Int64> userId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+IApiClient.PostApiDebugReset(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugYokubari(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCreateUsers(Nullable`1<Int64> mWorldId, Nullable`1<Int32> createCount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebug(Type: System.Int64 mGachaDetailsId, Type: System.Int32 rollCount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GachaSimulateResult[]>>
+IApiClient.PostApiDebugCreateUVolunteers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSetVolunteers(IEnumerable`1<Int64> volunteerMasterIds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveConsumableItems(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveItem(Type: System.Int64 mItemId, Nullable`1<Int32> quantity, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveMemories(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSetModuleGear(Nullable`1<Int64> characterMasterId, Nullable`1<Int64> moduleMasterId, Nullable`1<Int32> moduleGearOrder, Nullable`1<Int64> moduleGearEffectMasterId, Nullable`1<Int64> moduleGearItemMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveEnhanceCharacters(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveCharacters(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveMoney(Type: System.Int32 amount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGivePaidGem(Type: System.Int32 amount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveThing(Nullable`1<ThingTypes> type, Nullable`1<Int64> thingId, Nullable`1<Int32> quantity, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGiveMiningLevelPoint(Type: System.Int32 amount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugsSetMissionCount(Type: System.Int64 mMissionId, Type: System.Int64 count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugChangeDate(Nullable`1<DateTimeOffset> date, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugConvertUserId(Nullable`1<Int64> userId, Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+IApiClient.PostApiDebugRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult[]>>
+IApiClient.PostApiDebugCreateTacticRanking(Nullable`1<Int64> topScore, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+IApiClient.PostApiDebugCreateCompositeTacticRanking(Nullable`1<Int64> topScore, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+IApiClient.PostApiDebugCreateCircleBattleSecondHalfRanking(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+IApiClient.PostApiDebugCreateZartumWarRanking(Nullable`1<Int64> mLocationId, Nullable`1<Int64> topScore, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+IApiClient.PostApiDebugCreateTacticRankingByUser(Nullable`1<Int64> uUserId, Nullable`1<Int64> score, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String>>
+IApiClient.PostApiDebugZartumWarSetTotalParticipantCount(Type: System.Int64 mTotalWarId, Nullable`1<Int64> count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugZartumWarSetLocationParticipantCount(Type: System.Int64 mTotalWarId, Type: System.Int64 mLocationId, Nullable`1<Int64> count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugZartumWarSetLocationClearCount(Type: System.Int64 mTotalWarId, Type: System.Int64 mLocationId, Type: System.Int64 phaseNumber, Nullable`1<Int32> level, Nullable`1<Int64> count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugZartumWarSetLocationControlRate(Type: System.Int64 mTotalWarId, Type: System.Int64 mLocationId, Nullable`1<Single> controlRate, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugMazeResetCurrent(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugMazeReset(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugMazeSetProgress(Type: System.Int64 mazeId, Nullable`1<Int32> clearedLevelNumber, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugMazeSetClearRanking(Type: System.Int64 mazeId, Nullable`1<Int32> threatLevel, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugTutorialAllComplete(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugModifyLocation(Nullable`1<Int64> mLocationId, Nullable`1<Int32> sequence, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugRetryBattle(Type: Assets.Api.Client.StartBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiDebugCompleteCircleBattleFirstHalf(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCircleBattleAddContributionPoint(Nullable`1<Int32> contributionPoint, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCircleBattleResetDailyTryCount(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCircleBattleDeleteAssistInfo(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCircleAddPoint(Nullable`1<Int32> point, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSubscriptionsSubscribe(Type: System.Int64 subscriptionMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCharactersStatus(Type: System.Int64 characterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+IApiClient.PostApiDebugCharactersMaxAffection(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugFlashesActivate(IEnumerable`1<Int64> flashMasterIds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FileResponse>>
+IApiClient.PostApiDebugUnlockFunctionOpen(Nullable`1<Int64> mUnlockFunctionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugResetDailyTryCount(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugReleaseAdditionalParties(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugChangeMgBattleBestPoint(Nullable`1<Int64> mMgBattleId, Nullable`1<Int32> bestPoinnt, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugCreateMgBattleRanking(Nullable`1<Int64> mMgBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugSetGrandPrixSpectator(Nullable`1<Int64> mGrandPrixId, Nullable`1<GrandPrixEntryCategories> entryCategory, Nullable`1<Int32> entryGroup, Nullable`1<Int32> defaultViewGroup, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugParticipanteGrandPrix(Nullable`1<Int64> sBattleCardId, Nullable`1<GrandPrixParticipants> participant, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+IApiClient.PostApiDebugExecuteGrandprixBattle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiDebugExecuteSimVsMazeBattle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiDebugResetGrandprixProgress(Nullable`1<Int64> mGrandPrixId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSetGrandprixParticipantUsers(Nullable`1<Int64> mGrandPrixId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSetGrandprixParticipantParties(Nullable`1<Int64> mGrandPrixId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugGrandPrixProcessSchedule(Type: System.Int64 mGrandPrixId, Type: Assets.Api.Client.GrandPrixPhaseTypes tournamentPhase, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugCompensation(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+IApiClient.PostApiDebugActuatorLevelUp(Type: System.Int64 mActuatorId, Nullable`1<Int32> levelUpValue, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugActuatorAllLevelUp(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSetPartyCharacters(Nullable`1<Int64> mWorldId, Nullable`1<PartyTypes> partyType, Nullable`1<Int32> order, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugIAmIshiwatari(Type: System.String dmmUserId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+IApiClient.PostApiDebugHooksUploadMasterData(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostBatchTestWait(Type: System.Int32 seconds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSubscriptionStart(Type: System.Int64 mSubscriptionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiDebugSubscriptionCancel(Type: System.Int64 mSubscriptionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiEnvironmentEnvConfiguration(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<IzanamiEnvironmentConfiguration>>
+IApiClient.GetApiEpisodeScenesDataSource(Type: System.Int64 mSceneId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+IApiClient.PostApiEpisodeScenesBranchSelection(Type: System.Int64 mSceneId, Type: System.Int64 mSceneBranchSelectionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiEpisodesReadPost(Type: System.Int64 mEpisodeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiEpisodesReadPost(Type: Assets.Api.Client.RegisterReadEpisodePayload registerReadEpisodePayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiEpisodesSwitchFavorite(Type: System.Int64 mEpisodeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiEpisodesActivateChapter(Nullable`1<Int64> mChapterActivateId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiEventSetFirstViewed(Type: System.Int64 mEventGroupId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiExchangeManualReset(Nullable`1<Int64> mExchangeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiExchangeExchangeThing(Nullable`1<Int64> mExchangeThingId, Type: Assets.Api.Client.ExchangeThingParameterPayload exchangeThingParameter, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.GetApiFlashes(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FlashInformation[]>>
+IApiClient.PostApiFlashesGive(Type: System.Int64 flashMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiFlashesStepsGive(Type: System.Int64 flashMasterId, Type: System.Int32 step, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.GetApiFriends(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile[]>>
+IApiClient.GetApiFriendsSearch(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile>>
+IApiClient.GetApiFriendsSentRequests(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile[]>>
+IApiClient.GetApiFriendsReceivedRequests(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile[]>>
+IApiClient.PostApiFriendsRemove(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendRemoveResult>>
+IApiClient.PostApiFriendsSendRequest(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendRequestResult>>
+IApiClient.PostApiFriendsCancelRequest(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendCancelResult>>
+IApiClient.PostApiFriendsAcceptRequest(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendAcceptResult>>
+IApiClient.PostApiFriendsRejectRequest(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendRejectResult>>
+IApiClient.PostApiGachasRoll(Type: System.Int64 mGachaDetailsId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GachaRollResult>>
+IApiClient.PostApiGachasWishList(Type: System.Int64 mGachaId, Type: Assets.Api.Client.WishListParameterPayload wishListParameterPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiGachasWishListPickup(Type: System.Int64 mGachaId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GachaLineup[]>>
+IApiClient.PostApiGrandPrixEntry(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiGrandPrixConfirmResult(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixConfirmResult>>
+IApiClient.PostApiGrandPrixBet(Type: Assets.Api.Client.GrandPrixBetPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiGrandPrixOutrightBet(Type: Assets.Api.Client.GrandPrixBetPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiGrandPrixGetGroupInfo(Nullable`1<Int32> tournamentGroup, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixGroupInfoResult>>
+IApiClient.GetApiGrandPrixGetParticipantInfo(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixParticipantInfoResult>>
+IApiClient.GetApiGrandPrixGetParticipantProfile(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixParticipantProfileResult>>
+IApiClient.GetApiGrandPrixGetBattleInfo(Nullable`1<Int64> uGrandPrixBattleCardId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixBattleInfoResult>>
+IApiClient.GetApiGrandPrixGetBetTargetDetails(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixBetTargetDetailResult[]>>
+IApiClient.GetApiGrandPrixGetBattleResult(Nullable`1<Int64> uGrandPrixBattleCardId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiHomeBackgroundConfiguration(Type: Assets.Api.Client.HomeBackgroundConfigurationParameterPayload backgroundConfigurationParameter, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiHomeRandomConfiguration(Type: Assets.Api.Client.HomeBackgroundConfigurationSettingParameterPayload parameterPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiHomeSoundtrackConfigurationPost(Type: Assets.Api.Client.HomeSoundtrackConfigurationPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiHomeSoundtrackConfigurationGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Int64[]>>
+IApiClient.PostApiHomeBackgroundUnlock(Type: Assets.Api.Client.UnlockHomeBackgroundParameterPayload unlockHomeBackgroundParameter, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiInboxesCheck(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiInboxesReceivePost(Type: System.Int64 uInboxId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiInboxesReceivePost(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiInboxesCrossReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiLoginBonusesTryReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<LoginBonusResult[]>>
+IApiClient.PostApiLoginBonusesReceive(Type: System.Int64 mLoginBonusId, Type: System.Int32 day, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<LoginBonusResult[]>>
+IApiClient.PostApiLoginBonusesReceiveCountUp(Type: System.Int64 mLoginBonusId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiMainQuestFriendLocations(Nullable`1<Int64> mLocationId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendLocationResult[]>>
+IApiClient.GetApiMainQuestChapterProgress(Nullable`1<Int64> chapterMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendLocationResult[]>>
+IApiClient.PostApiMaze(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeState>>
+IApiClient.PostApiMazeEditAfflictions(Type: System.Int64 mazeId, Type: Assets.Api.Client.EditMazeAfflictionsPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMazeStart(Type: System.Int64 mazeId, Type: Assets.Api.Client.StartMazeExplorationPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeState>>
+IApiClient.PostApiMazeCommand(Type: System.Int64 mazeId, Type: Assets.Api.Client.SendCommandPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeState>>
+IApiClient.PostApiMazeQuery(Type: System.Int64 mazeId, Type: Assets.Api.Client.MazeQueryPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeQueryResult>>
+IApiClient.PostApiMazeCombatPowers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeCombatPowerResult[]>>
+IApiClient.GetApiMazeClears(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeClear[]>>
+IApiClient.PostApiMgBattleReceiveRankUpRewards(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiMgBattleReceiveSeasonRewards(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiMgBattleDecideOpponents(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MgBattleOpponentPartiesResult>>
+IApiClient.PostApiMgBattleChangeOpponent(Nullable`1<Int64> uMgBattleOpponentId, Nullable`1<MgBattleOpponentSelectType> opponentSelectType, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MgBattleOpponentPartiesResult>>
+IApiClient.PostApiMgBattleStart(Nullable`1<Int64> uMgBattleOpponentId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+IApiClient.PostApiMgBattleChangeEventEntry(Nullable`1<Boolean> isEventEntryGranted, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMiniGameStepClimbStart(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMiniGameStepClimbEnd(Type: System.Int64 mMiniGameId, Type: Assets.Api.Client.MiniGameDataPayload miniGameDataPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiMiniGameRankingInCircle(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MiniGameStepClimbUserDataResult[]>>
+IApiClient.PostApiMiniGameEatRunStart(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMiniGameEatRunEnd(Type: System.Int64 mMiniGameId, Type: Assets.Api.Client.MiniGameDataPayload miniGameDataPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiMiniGameEatRunRankingInCircle(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MiniGameEatRunUserDataResult[]>>
+IApiClient.PostApiMiningReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMiningSkip(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMiningSetSdCharacter(Nullable`1<Int64> mMiningId, Nullable`1<Int64> mSdCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMiningViewSdCharacter(Nullable`1<Int64> mSdCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiMissionsReceiveCurrentRewards(Type: System.Int64 mMissionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiMissionsReceiveAllCurrentRewards(Type: Assets.Api.Client.MissionReceivePayload missionReceivePayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiMissionsReceivePassRewards(Nullable`1<Int64> mMissionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiMissionsReceiveGradualRewards(Nullable`1<Int64> mGradualMissionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiModulesLevelUp(Type: System.Int64 moduleId, Nullable`1<Int32> toLevel, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiModulesTierUp(Type: System.Int64 moduleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiModulesGearsCustom(Type: System.Int64 moduleId, Nullable`1<Int64> moduleGearItemMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ModuleGearResult[]>>
+IApiClient.PostApiModulesGearsAccept(Type: System.Int64 uModuleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiModulesGearsCustomAndLockSetting(Type: Assets.Api.Client.ModuleCustomPayload moduleCustomPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ModuleGearResult[]>>
+IApiClient.GetApiQuestClearParties(Type: System.Int64 mQuestId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<QuestClearPartyResult[]>>
+IApiClient.PostApiLocationsViewChangeStage(Type: System.Int64 mLocationId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.GetApiRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiUnexploredMazeRankings(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiPreFestivalMazeRankings(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiTacticRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiCompositeTacticRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiZartumWarTopRankings(Type: System.Int64 mLocationId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiZartumWarRankings(Type: System.Int64 mLocationId, Type: System.Int64 mWorldId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiCircleRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiCircleBattleRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+IApiClient.GetApiMgBattleRanking(Nullable`1<Int64> mMgBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MyInformation>>
+IApiClient.PostApiRankingsReceivePost(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiRankingsReceivePost(Type: System.Int64 rankingMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiSerialCodeUse(Type: System.String code, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<SerialCodeResult>>
+IApiClient.PostApiShopPurchase(Type: System.Int64 shopProductMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiShopViewed(Type: System.Int64 shopProductMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSnsCompanyPostsGetReward(Type: System.Int64 mSnsCompanyPostId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiSnsPostsBranchesBranchSelection(Type: System.Int64 mSnsPostBranchId, Type: System.Int64 mSnsPostBranchSelectionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSnsTimeLinesReadsPost(Type: System.Int64 mSnsTimelineId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSnsTimeLinesReadsPost(Type: Assets.Api.Client.TimelineParametersPayload timelineParametersPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSnsPostsRead(Type: System.Int64 mSnsPostId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSnsPostsReads(IEnumerable`1<Int64> mSnsPostIds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSnsTalksFinish(Type: System.Int64 mTalkId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSpoilersAccept(Type: System.Int64 spoilerAlertMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSpotMeetingCharacter(Type: Assets.Api.Client.SpotMeetingParameterPayload spotMeetingParameterPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSpotSkip(Type: System.Int64 mSpotCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSpotAreaFirstView(Type: Assets.Api.Client.SpotOpenAreaPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiSubscriptionUpdate(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiSurveyOpen(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<SurveyOpenResult>>
+IApiClient.PostApiTacticRankingGetReward(Type: System.Int64 mTacticId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+IApiClient.PostApiTacticRankingGetData(Type: System.Int64 mTacticId, Nullable`1<Boolean> rankInConfirmationFlag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+IApiClient.PostApiTacticSetDraw(Type: System.Int64 mTacticId, Type: System.Int32 groupId, Nullable`1<TacticDrawFlags> drawFlag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiTacticUpdate(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiTotalWarGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<TotalWarResult>>
+IApiClient.PostApiTotalWarGetReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<TotalWarRewardResult>>
+IApiClient.PostApiTotalWarSet(Type: System.Int64 eventId, Type: System.Int32 sequence, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiTrackingTrackEvent(Type: Assets.Api.Client.TrackEventPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiTutorialHelpView(Type: Assets.Api.Client.TutorialHelpParameterPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiTutorialProgress(Nullable`1<Int64> mTutorialId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiUnlockFunctionOpenViewed(Type: System.Int64 mUnlockFunctionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiUnlockFunctionTutorialViewed(Type: System.Int64 mUnlockFunctionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiVipRankReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiVipRankPurchase(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiVipRankLevelUp(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiVolunteersSelect(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiVolunteersBegin(Type: System.Int64 uVolunteerId, Nullable`1<Int64> uCharacterId1, Nullable`1<Int64> uCharacterId2, Nullable`1<Int64> uCharacterId3, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiVolunteersEnd(Type: System.Int64 uVolunteerId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.PostApiVolunteersEndAll(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+IApiClient.GetApiWorlds(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<WorldResult>>
+IApiClient.PostApiWorldsLogin(Type: System.Int64 worldMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AccountToken>>
+IApiClient.PostApiZartumWarGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ZartumWarResult>>
+IApiClient.PostApiZartumWarGetReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ZartumWarRewardResult>>
+IApiClient.PostApiZartumWarRankingGetReward(Type: System.Int64 mZartumWarPhaseId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+IApiClient.PostApiZartumWarSetPost(Type: System.Int64 eventId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiZartumWarSetPost(Type: System.Int64 eventId, Type: System.Int32 sequence, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+IApiClient.PostApiNutakuFinalizePayments(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeNutakuPaymentsResult>>
+IApiClient.PostApiNutakuCanStart(Type: Assets.Api.Client.CanStartNutakuPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartNutakuPaymentResult>>
+IApiClient.PostApiAppstoreProcessReceipt(Type: Assets.Api.Client.ProcessAppStoreReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessAppStoreReceiptResult>>
+IApiClient.PostApiAppstoreCanStart(Type: Assets.Api.Client.CanStartAppStorePaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartAppStorePaymentResult>>
+IApiClient.GetApiAppstorePaymentLimit(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GetPaymentLimitAppStoreResult>>
+IApiClient.PostApiPaymentDmmAndroidProcessReceipt(Type: Assets.Api.Client.ProcessDmmAndroidReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessDmmAndroidReceiptResult>>
+IApiClient.PostApiPaymentDmmIosProcessReceipt(Type: Assets.Api.Client.ProcessDmmIOSReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessDmmIOSReceiptResult>>
+IApiClient.PostApiPaymentDmmGameplayerProcessReceipt(Type: Assets.Api.Client.ProcessGamePlayerReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessGamePlayerReceiptResult>>
+IApiClient.PostApiPaymentDmmWebProcessReceipt(Type: Assets.Api.Client.ProcessDmmWebReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessDmmWebReceiptResult>>
+IApiClient.PostApiPaymentDmmCanStart(Type: Assets.Api.Client.CanStartDmmPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartDmmPaymentResult>>
+IApiClient.GetApiSubscriptionDmmSubscribe(Type: System.String paymentId, Type: System.String userId, Type: System.String status, Type: System.String productId, Type: System.String orderedDatetime, Type: System.String expireDatetime, Type: System.String transactionId, Type: System.String serviceId, Type: System.String opensocialAppId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<DmmConfirmationResponse>>
+IApiClient.GetApiSubscriptionDmmUnsubscribe(Type: System.String paymentId, Type: System.String status, Type: System.String userId, Type: System.String productId, Type: System.String orderedDatetime, Type: System.String expireDatetime, Type: System.String transactionId, Type: System.String serviceId, Type: System.String opensocialAppId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<DmmConfirmationResponse>>
+IApiClient.PostApiErolabsCanStart(Type: Assets.Api.Client.CanStartErolabsPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartErolabsPaymentResult>>
+IApiClient.PostApiErolabsMakePayment(Type: Assets.Api.Client.MakeErolabsPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StartErolabsPaymentResult>>
+IApiClient.PostApiErolabsFinalizePayments(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeErolabPaymentsResult>>
+IApiClient.PostApiGoogleplayProcessReceipt(Type: Assets.Api.Client.ProcessGooglePlayReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessGooglePlayReceiptResult>>
+IApiClient.PostApiGoogleplayCanStart(Type: Assets.Api.Client.CanStartGooglePlayPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartGooglePlayPaymentResult>>
+IApiClient.GetApiGoogleplayPaymentLimit(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GetPaymentLimitGooglePlayResult>>
+IApiClient.PostApiPaymentJohrenWebProcessPost(Type: System.String opensocialViewerId, Type: System.String opensocialAppId, Type: Assets.Api.Client.JohrenCreatePaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenResponse>>
+IApiClient.GetApiPaymentJohrenWebProcessGet(Type: System.String opensocialViewerId, Type: System.String paymentId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenConfirmationResponse>>
+IApiClient.PostApiPaymentJohrenAndroidProcessPost(Type: System.String opensocialViewerId, Type: System.String opensocialAppId, Type: Assets.Api.Client.JohrenCreatePaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenResponse>>
+IApiClient.GetApiPaymentJohrenAndroidProcessGet(Type: System.String opensocialViewerId, Type: System.String paymentId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenConfirmationResponse>>
+IApiClient.PostApiPaymentJohrenFinalize(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeJohrenPaymentsResult>>
+IApiClient.PostApiPaymentJohrenCanStart(Type: Assets.Api.Client.CanStartJohrenPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartJohrenPaymentResult>>
+IApiClient.PostApiSteamworksCanStart(Type: Assets.Api.Client.CanStartSteamworksPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartSteamworksPaymentResult>>
+IApiClient.PostApiSteamworksMakePayment(Type: Assets.Api.Client.MakeSteamworksPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StartSteamworksPaymentResult>>
+IApiClient.PostApiSteamworksFinalizePayments(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeSteamworksPaymentsResult>>
+ApiClient.get_MasterDataUrl() : Type: System.String
+ApiClient.get_AssetsUrl() : Type: System.String
+ApiClient.get_StaticContentUrl() : Type: System.String
+ApiClient.get_BaseUrl() : Type: System.String
+ApiClient.get_ContactFormUrl() : Type: System.String
+ApiClient.get_IsDebugMode() : Type: System.Boolean
+ApiClient.get_IsSubscription() : Type: System.Boolean
+ApiClient.get_ServerEnvironmentUrl() : Type: System.String
+ApiClient.set_ServerEnvironmentUrl(Type: System.String value) : Type: System.Void
+ApiClient.get_AppId() : Type: System.String
+ApiClient.get_IsSandbox() : Type: System.Boolean
+ApiClient.get_AssetsVersion() : Type: System.String
+ApiClient.get_OnMemoryDBUpdateRequired() : UnityEvent`2<IDataObject[], DeletedDataObject[]>
+ApiClient..ctor(Type: Assets.Configuration.IApplicationConfiguration configuration, Type: Assets.Api.Client.ConnectionManager.IConnectionManager connectionManager, Type: Assets.Api.Client.Tracker.IRequestTracker requestTracker, Type: Assets.Api.Client.IErrorHandler errorHandler) : Type: System.Void
+ApiClient.LoadEnvironment(Type: System.String environmentUrl) : Type: Cysharp.Threading.Tasks.UniTask
+ApiClient.get_OnNotificated() : IObservable`1<INotificationContent[]>
+ApiClient.GetResponse(Type: Assets.Api.Client.ConnectionManager.RequestProgressReport report) : ValueTuple`4<HTTPResponse, Byte[], String, Result`1<TResult>>
+ApiClient.ProcessResponseAndGetResult(Type: System.Int32 requestId, Type: Best.HTTP.HTTPResponse response, Byte[] bytes, Type: System.String dataAsText) : UniTask`1<Result`1<TResult>>
+ApiClient.ReportException(Type: System.Exception exception) : Type: System.Void
+ApiClient.ReportFaults(Fault[] faults) : Type: System.Void
+ApiClient.GetEnvironment(Type: System.String environmentUrl) : UniTask`1<EnvironmentModel>
+ApiClient.PostApiPartyName(Type: System.Int64 partyId, Type: System.String name, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiPartyCharacters(Type: System.Int64 partyId, Type: Assets.Api.Client.EditPartyParametersPayload editPartyParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiPartyMemories(Type: System.Int64 partyId, Type: Assets.Api.Client.EditPartyParametersPayload editPartyParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiParty(Type: System.Int64 partyId, Type: Assets.Api.Client.EditPartyParametersPayload editPartyParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiPartySaveParties(Type: Assets.Api.Client.EditPartiesPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiPartyRental(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendMemoryResult[]>>
+ApiClient.GetApiPartyBeforeBattle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BeforeTotalWarPartyResult>>
+ApiClient.GetApiPartyBeforeBattleCompositeTactic(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BeforeCompositeTacticPartyResult>>
+ApiClient.GetApiAccountUsers(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile>>
+ApiClient.PostApiAccountLogin(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserProfile(Type: Assets.Api.Client.UserProfileParameterPayload profileParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserTrophy(Nullable`1<Int64> mTrophyId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserFriendMemory(Nullable`1<Int64> mMemoryId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserCharacterThumbnail(Nullable`1<Int64> thumbnailMasterId, Nullable`1<Int64> characterMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserMemoryThumbnail(Nullable`1<Int64> thumbnailMasterId, Nullable`1<Int64> memoryMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserPlayerThumbnail(Nullable`1<Int64> thumbnailMasterId, Nullable`1<Int64> playerThumbnailMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountUserTrophiesViewed(Type: System.Int64 mTrophyId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountBirthday(Nullable`1<Int32> birthdayDay, Nullable`1<Int32> birthdayMonth, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountAgeSegment(Nullable`1<AgeSegments> ageSegment, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountDelete(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountDeleteRequest(Type: System.String requestKey, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiAccountConfirmationCode(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<TimedConfirmationCode>>
+ApiClient.PostApiActuatorsLevelUp(Type: System.Int64 mActuatorId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiAnnouncementsArticles(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ArticleAnnouncementMaster[]>>
+ApiClient.PostApiAnnouncementsArticleTabsRead(Type: Assets.Api.Client.AnnouncementTabCategories tabCategory, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAnnouncementsImages(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ImageAnnouncementMaster[]>>
+ApiClient.GetApiAnnouncementsGameGuides(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GameGuideData>>
+ApiClient.PostApiAccountDmmClientAuth(Type: Assets.Api.Client.DmmClientAuthenticatePayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiAccountErolabsAuth(Type: Assets.Api.Client.ErolabsAuthenticatePayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ErolabsAuthResult>>
+ApiClient.PostApiAccountErolabsUpgrade(Type: Assets.Api.Client.ErolabsUpgradeGuestUserPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountSteamworksAuth(Type: Assets.Api.Client.SteamworksAuthenticatePayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiAccountDmmAuthClient(Type: Assets.Api.Client.AuthenticateDmmClientPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiAccountSignIn(Type: Assets.Api.Client.SignInPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiAccountRegisterGuestAccount(Type: Assets.Api.Client.GuestAccountRegistrationPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RegisterGuestAccountResult>>
+ApiClient.PostApiAccountUpgradeGuestAccount(Type: Assets.Api.Client.UpgradeGuestAccountPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountGetHelloToken(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiAccountGetAccessToken(Type: Assets.Api.Client.GetAccessTokenPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiAccountRegisterDataLinkageAccount(Type: System.String dataLinkageCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiAccountConfirmDataLinkageGuest(Type: Assets.Api.Client.DataLinkageGuestPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ConfirmDataLinkageResult>>
+ApiClient.PostApiAccountConfirmDataLinkageWebGL(Type: Assets.Api.Client.DataLinkageInfoPayload infoPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ConfirmDataLinkageResult>>
+ApiClient.PostApiAccountExecuteDataLinkageGuest(Type: Assets.Api.Client.DataLinkageGuestPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ExecuteDataLinkageGuestResult>>
+ApiClient.PostApiAccountExecuteDataLinkageWebGL(Type: Assets.Api.Client.DataLinkageInfoPayload infoPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiBattleStart(Type: Assets.Api.Client.StartBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiBattleStartTotalWar(Type: Assets.Api.Client.StartTotalWarBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiBattleStartCompositeTactic(Type: Assets.Api.Client.StartCompositeTacticBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiBattleStartCircleHost(Type: Assets.Api.Client.StartCircleHostBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiBattleStartCircleAssist(Type: Assets.Api.Client.StartCircleAssistBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiBattleStartDebug(Type: Assets.Api.Client.StartDebugBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiBattleStartDebugJson(Type: Assets.Api.Client.BattleData payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiCharacterLevelups(IEnumerable`1<UsingLevelupParametersPayload> usingLevelupParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelup(Type: System.Int64 uCharacterId, Nullable`1<Int32> fromLevel, Nullable`1<Int32> toLevel, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterSkillsLevelup(Type: System.Int64 uCharacterId, Type: System.Int64 mCharacterSkillId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterOperatingSystemLevelUp(Type: System.Int64 uCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelReset(Type: System.Int64 uCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiCharacterLevelLinkUnlock(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelLinkOpen(Type: System.Int32 position, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelLinksSet(Type: System.Int32 position, Type: System.Int64 uCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelLinksRemove(Type: System.Int32 position, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelLinksCoolTimeRelease(Type: System.Int32 position, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterLevelLinksLock(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterRarityActivate(Type: System.Int64 uCharacterId, Type: Assets.Api.Client.UsingRarityupParametersPayload usingRarityupParameters, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharactersPresent(Type: System.Int64 uCharacterId, Type: Assets.Api.Client.AffectionPresentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharactersChangeView(Type: Assets.Api.Client.CharacterChangeViewPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCharacterCostume(Type: Assets.Api.Client.CharacterBaseCostumePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleBattleGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleResult>>
+ApiClient.PostApiCircleBattleGetReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleRewardResult>>
+ApiClient.GetApiCircleBattleCheck(Type: System.Int64 mQuestId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleFailReasonResult>>
+ApiClient.GetApiCircleBattleCheckAssist(Type: System.Int64 mQuestId, Type: System.Int64 uCircleBattleMemberId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleFailReasonResult>>
+ApiClient.GetApiCircleBattleRankingInCircle(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleUserDataResult[]>>
+ApiClient.GetApiCircleBattleRewardStatus(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleRewardStatusResult>>
+ApiClient.PostApiCircleBattleRankingGetReward(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+ApiClient.PostApiCircleBattleSetGroup(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleBattleEditAfflictions(Type: System.Int64 mCircleBattleId, Type: Assets.Api.Client.EditCircleBattleAfflictionsPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleBattleBuyStrategyBuff(Type: System.Int64 mCircleBattleId, Type: System.Int64 mStrategyBuffId, Type: System.Int32 level, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiCircleBattleAssistList(Type: System.Int64 mCircleBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleBattleAssistResult>>
+ApiClient.PostApiCircleBattleSetRecommendation(Type: System.Int64 mCircleBattleId, Type: System.Int64 uCircleBattleMemberId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiCircleCurrentStatus(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleCurrentStatusResult>>
+ApiClient.GetApiCircleRecommendations(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult[]>>
+ApiClient.GetApiCircleRecommendationsFromTags(Nullable`1<RecruitmentTypeTags> recruitmentTypeTag, Nullable`1<ActivityTimeTags> activityTimeTag, Nullable`1<ActivityStyleTags> activityStyleTag, Nullable`1<CommunicationStyleTags> communicationStyleTag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult[]>>
+ApiClient.GetApiCircleInvitations(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult[]>>
+ApiClient.GetApiCircleSearch(Type: System.String circleCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult>>
+ApiClient.GetApiCircleMyCircle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult>>
+ApiClient.GetApiCircleMembers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+ApiClient.GetApiCircleRequests(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+ApiClient.GetApiCircleAvailableThumbnails(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleThumbnailResult>>
+ApiClient.GetApiCircleInvitedMembers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+ApiClient.PostApiCircleCreate(Type: Assets.Api.Client.CirclePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleResult>>
+ApiClient.PostApiCircleJoinRequest(Type: System.String circleCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleJoinRequestResult>>
+ApiClient.PostApiCircleCancelJoinRequest(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleCancelJoinRequestResult>>
+ApiClient.PostApiCircleLeave(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleLeaveResult>>
+ApiClient.PostApiCircleReceiveReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiCircleSetSupportCharacters(Type: Assets.Api.Client.CircleSupportCharactersPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleApprove(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleApproveRequestResult>>
+ApiClient.PostApiCircleBulkApprove(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleApproveRequestResult>>
+ApiClient.PostApiCircleReject(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleBulkReject(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleInvite(Type: Assets.Api.Client.CircleUserCodesPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleInviteResult>>
+ApiClient.PostApiCircleCancelInvite(Type: Assets.Api.Client.CircleUserCodesPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleCancelInviteResult>>
+ApiClient.PostApiCircleEditInformation(Type: Assets.Api.Client.CirclePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiCircleExpulsion(Type: Assets.Api.Client.CircleMemberIdsPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleExpulsionResult>>
+ApiClient.PostApiCircleDisband(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleDisbandResult>>
+ApiClient.PostApiCircleTransferLeader(Nullable`1<Int64> uCircleMemberId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleTransferLeaderResult>>
+ApiClient.PostApiCircleHelpPointsReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CircleMemberResult[]>>
+ApiClient.PostApiCompositeTacticRankingGetReward(Type: System.Int64 mCompositeTacticId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+ApiClient.PostApiCompositeTacticRankingGetData(Type: System.Int64 mCompositeTacticId, Nullable`1<Boolean> rankInConfirmationFlag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+ApiClient.PostApiCompositeTacticRankingGetDataIsExistYesterday(Type: System.Int64 mCompositeTacticId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiItemsConsume(Type: Assets.Api.Client.ConsumeItemParameterPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.GetApiDataUser(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<IDataObject[]>>
+ApiClient.GetApiDataMaster(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MasterDataManifest>>
+ApiClient.PostApiDebugGetToken(Type: System.String dmmUserId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiDebugGetAccessToken(Nullable`1<Int64> accountId, Nullable`1<Int64> userId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AuthResult>>
+ApiClient.PostApiDebugReset(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugYokubari(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCreateUsers(Nullable`1<Int64> mWorldId, Nullable`1<Int32> createCount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebug(Type: System.Int64 mGachaDetailsId, Type: System.Int32 rollCount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GachaSimulateResult[]>>
+ApiClient.PostApiDebugCreateUVolunteers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSetVolunteers(IEnumerable`1<Int64> volunteerMasterIds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveConsumableItems(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveItem(Type: System.Int64 mItemId, Nullable`1<Int32> quantity, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveMemories(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSetModuleGear(Nullable`1<Int64> characterMasterId, Nullable`1<Int64> moduleMasterId, Nullable`1<Int32> moduleGearOrder, Nullable`1<Int64> moduleGearEffectMasterId, Nullable`1<Int64> moduleGearItemMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveEnhanceCharacters(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveCharacters(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveMoney(Type: System.Int32 amount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGivePaidGem(Type: System.Int32 amount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveThing(Nullable`1<ThingTypes> type, Nullable`1<Int64> thingId, Nullable`1<Int32> quantity, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGiveMiningLevelPoint(Type: System.Int32 amount, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugsSetMissionCount(Type: System.Int64 mMissionId, Type: System.Int64 count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugChangeDate(Nullable`1<DateTimeOffset> date, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugConvertUserId(Nullable`1<Int64> userId, Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+ApiClient.PostApiDebugRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult[]>>
+ApiClient.PostApiDebugCreateTacticRanking(Nullable`1<Int64> topScore, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+ApiClient.PostApiDebugCreateCompositeTacticRanking(Nullable`1<Int64> topScore, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+ApiClient.PostApiDebugCreateCircleBattleSecondHalfRanking(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+ApiClient.PostApiDebugCreateZartumWarRanking(Nullable`1<Int64> mLocationId, Nullable`1<Int64> topScore, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+ApiClient.PostApiDebugCreateTacticRankingByUser(Nullable`1<Int64> uUserId, Nullable`1<Int64> score, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String>>
+ApiClient.PostApiDebugZartumWarSetTotalParticipantCount(Type: System.Int64 mTotalWarId, Nullable`1<Int64> count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugZartumWarSetLocationParticipantCount(Type: System.Int64 mTotalWarId, Type: System.Int64 mLocationId, Nullable`1<Int64> count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugZartumWarSetLocationClearCount(Type: System.Int64 mTotalWarId, Type: System.Int64 mLocationId, Type: System.Int64 phaseNumber, Nullable`1<Int32> level, Nullable`1<Int64> count, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugZartumWarSetLocationControlRate(Type: System.Int64 mTotalWarId, Type: System.Int64 mLocationId, Nullable`1<Single> controlRate, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugMazeResetCurrent(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugMazeReset(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugMazeSetProgress(Type: System.Int64 mazeId, Nullable`1<Int32> clearedLevelNumber, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugMazeSetClearRanking(Type: System.Int64 mazeId, Nullable`1<Int32> threatLevel, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugTutorialAllComplete(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugModifyLocation(Nullable`1<Int64> mLocationId, Nullable`1<Int32> sequence, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugRetryBattle(Type: Assets.Api.Client.StartBattlePayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiDebugCompleteCircleBattleFirstHalf(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCircleBattleAddContributionPoint(Nullable`1<Int32> contributionPoint, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCircleBattleResetDailyTryCount(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCircleBattleDeleteAssistInfo(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCircleAddPoint(Nullable`1<Int32> point, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSubscriptionsSubscribe(Type: System.Int64 subscriptionMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCharactersStatus(Type: System.Int64 characterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<String[]>>
+ApiClient.PostApiDebugCharactersMaxAffection(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugFlashesActivate(IEnumerable`1<Int64> flashMasterIds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FileResponse>>
+ApiClient.PostApiDebugUnlockFunctionOpen(Nullable`1<Int64> mUnlockFunctionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugResetDailyTryCount(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugReleaseAdditionalParties(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugChangeMgBattleBestPoint(Nullable`1<Int64> mMgBattleId, Nullable`1<Int32> bestPoinnt, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugCreateMgBattleRanking(Nullable`1<Int64> mMgBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugSetGrandPrixSpectator(Nullable`1<Int64> mGrandPrixId, Nullable`1<GrandPrixEntryCategories> entryCategory, Nullable`1<Int32> entryGroup, Nullable`1<Int32> defaultViewGroup, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugParticipanteGrandPrix(Nullable`1<Int64> sBattleCardId, Nullable`1<GrandPrixParticipants> participant, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Boolean>>
+ApiClient.PostApiDebugExecuteGrandprixBattle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiDebugExecuteSimVsMazeBattle(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiDebugResetGrandprixProgress(Nullable`1<Int64> mGrandPrixId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSetGrandprixParticipantUsers(Nullable`1<Int64> mGrandPrixId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSetGrandprixParticipantParties(Nullable`1<Int64> mGrandPrixId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugGrandPrixProcessSchedule(Type: System.Int64 mGrandPrixId, Type: Assets.Api.Client.GrandPrixPhaseTypes tournamentPhase, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugCompensation(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+ApiClient.PostApiDebugActuatorLevelUp(Type: System.Int64 mActuatorId, Nullable`1<Int32> levelUpValue, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugActuatorAllLevelUp(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSetPartyCharacters(Nullable`1<Int64> mWorldId, Nullable`1<PartyTypes> partyType, Nullable`1<Int32> order, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugIAmIshiwatari(Type: System.String dmmUserId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+ApiClient.PostApiDebugHooksUploadMasterData(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostBatchTestWait(Type: System.Int32 seconds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSubscriptionStart(Type: System.Int64 mSubscriptionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiDebugSubscriptionCancel(Type: System.Int64 mSubscriptionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiEnvironmentEnvConfiguration(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<IzanamiEnvironmentConfiguration>>
+ApiClient.GetApiEpisodeScenesDataSource(Type: System.Int64 mSceneId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StringResult>>
+ApiClient.PostApiEpisodeScenesBranchSelection(Type: System.Int64 mSceneId, Type: System.Int64 mSceneBranchSelectionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiEpisodesReadPost(Type: System.Int64 mEpisodeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiEpisodesReadPost(Type: Assets.Api.Client.RegisterReadEpisodePayload registerReadEpisodePayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiEpisodesSwitchFavorite(Type: System.Int64 mEpisodeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiEpisodesActivateChapter(Nullable`1<Int64> mChapterActivateId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiEventSetFirstViewed(Type: System.Int64 mEventGroupId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiExchangeManualReset(Nullable`1<Int64> mExchangeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiExchangeExchangeThing(Nullable`1<Int64> mExchangeThingId, Type: Assets.Api.Client.ExchangeThingParameterPayload exchangeThingParameter, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.GetApiFlashes(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FlashInformation[]>>
+ApiClient.PostApiFlashesGive(Type: System.Int64 flashMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiFlashesStepsGive(Type: System.Int64 flashMasterId, Type: System.Int32 step, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.GetApiFriends(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile[]>>
+ApiClient.GetApiFriendsSearch(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile>>
+ApiClient.GetApiFriendsSentRequests(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile[]>>
+ApiClient.GetApiFriendsReceivedRequests(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<UserProfile[]>>
+ApiClient.PostApiFriendsRemove(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendRemoveResult>>
+ApiClient.PostApiFriendsSendRequest(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendRequestResult>>
+ApiClient.PostApiFriendsCancelRequest(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendCancelResult>>
+ApiClient.PostApiFriendsAcceptRequest(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendAcceptResult>>
+ApiClient.PostApiFriendsRejectRequest(Type: Assets.Api.Client.FriendPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendRejectResult>>
+ApiClient.PostApiGachasRoll(Type: System.Int64 mGachaDetailsId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GachaRollResult>>
+ApiClient.PostApiGachasWishList(Type: System.Int64 mGachaId, Type: Assets.Api.Client.WishListParameterPayload wishListParameterPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiGachasWishListPickup(Type: System.Int64 mGachaId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GachaLineup[]>>
+ApiClient.PostApiGrandPrixEntry(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiGrandPrixConfirmResult(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixConfirmResult>>
+ApiClient.PostApiGrandPrixBet(Type: Assets.Api.Client.GrandPrixBetPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiGrandPrixOutrightBet(Type: Assets.Api.Client.GrandPrixBetPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiGrandPrixGetGroupInfo(Nullable`1<Int32> tournamentGroup, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixGroupInfoResult>>
+ApiClient.GetApiGrandPrixGetParticipantInfo(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixParticipantInfoResult>>
+ApiClient.GetApiGrandPrixGetParticipantProfile(Type: System.String userCode, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixParticipantProfileResult>>
+ApiClient.GetApiGrandPrixGetBattleInfo(Nullable`1<Int64> uGrandPrixBattleCardId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixBattleInfoResult>>
+ApiClient.GetApiGrandPrixGetBetTargetDetails(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GrandPrixBetTargetDetailResult[]>>
+ApiClient.GetApiGrandPrixGetBattleResult(Nullable`1<Int64> uGrandPrixBattleCardId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiHomeBackgroundConfiguration(Type: Assets.Api.Client.HomeBackgroundConfigurationParameterPayload backgroundConfigurationParameter, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiHomeRandomConfiguration(Type: Assets.Api.Client.HomeBackgroundConfigurationSettingParameterPayload parameterPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiHomeSoundtrackConfigurationPost(Type: Assets.Api.Client.HomeSoundtrackConfigurationPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiHomeSoundtrackConfigurationGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<Int64[]>>
+ApiClient.PostApiHomeBackgroundUnlock(Type: Assets.Api.Client.UnlockHomeBackgroundParameterPayload unlockHomeBackgroundParameter, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiInboxesCheck(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiInboxesReceivePost(Type: System.Int64 uInboxId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiInboxesReceivePost(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiInboxesCrossReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiLoginBonusesTryReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<LoginBonusResult[]>>
+ApiClient.PostApiLoginBonusesReceive(Type: System.Int64 mLoginBonusId, Type: System.Int32 day, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<LoginBonusResult[]>>
+ApiClient.PostApiLoginBonusesReceiveCountUp(Type: System.Int64 mLoginBonusId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiMainQuestFriendLocations(Nullable`1<Int64> mLocationId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendLocationResult[]>>
+ApiClient.GetApiMainQuestChapterProgress(Nullable`1<Int64> chapterMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FriendLocationResult[]>>
+ApiClient.PostApiMaze(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeState>>
+ApiClient.PostApiMazeEditAfflictions(Type: System.Int64 mazeId, Type: Assets.Api.Client.EditMazeAfflictionsPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMazeStart(Type: System.Int64 mazeId, Type: Assets.Api.Client.StartMazeExplorationPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeState>>
+ApiClient.PostApiMazeCommand(Type: System.Int64 mazeId, Type: Assets.Api.Client.SendCommandPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeState>>
+ApiClient.PostApiMazeQuery(Type: System.Int64 mazeId, Type: Assets.Api.Client.MazeQueryPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeQueryResult>>
+ApiClient.PostApiMazeCombatPowers(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeCombatPowerResult[]>>
+ApiClient.GetApiMazeClears(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MazeClear[]>>
+ApiClient.PostApiMgBattleReceiveRankUpRewards(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiMgBattleReceiveSeasonRewards(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiMgBattleDecideOpponents(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MgBattleOpponentPartiesResult>>
+ApiClient.PostApiMgBattleChangeOpponent(Nullable`1<Int64> uMgBattleOpponentId, Nullable`1<MgBattleOpponentSelectType> opponentSelectType, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MgBattleOpponentPartiesResult>>
+ApiClient.PostApiMgBattleStart(Nullable`1<Int64> uMgBattleOpponentId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RealBattleResult>>
+ApiClient.PostApiMgBattleChangeEventEntry(Nullable`1<Boolean> isEventEntryGranted, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMiniGameStepClimbStart(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMiniGameStepClimbEnd(Type: System.Int64 mMiniGameId, Type: Assets.Api.Client.MiniGameDataPayload miniGameDataPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiMiniGameRankingInCircle(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MiniGameStepClimbUserDataResult[]>>
+ApiClient.PostApiMiniGameEatRunStart(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMiniGameEatRunEnd(Type: System.Int64 mMiniGameId, Type: Assets.Api.Client.MiniGameDataPayload miniGameDataPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiMiniGameEatRunRankingInCircle(Type: System.Int64 mMiniGameId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MiniGameEatRunUserDataResult[]>>
+ApiClient.PostApiMiningReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMiningSkip(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMiningSetSdCharacter(Nullable`1<Int64> mMiningId, Nullable`1<Int64> mSdCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMiningViewSdCharacter(Nullable`1<Int64> mSdCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiMissionsReceiveCurrentRewards(Type: System.Int64 mMissionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiMissionsReceiveAllCurrentRewards(Type: Assets.Api.Client.MissionReceivePayload missionReceivePayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiMissionsReceivePassRewards(Nullable`1<Int64> mMissionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiMissionsReceiveGradualRewards(Nullable`1<Int64> mGradualMissionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiModulesLevelUp(Type: System.Int64 moduleId, Nullable`1<Int32> toLevel, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiModulesTierUp(Type: System.Int64 moduleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiModulesGearsCustom(Type: System.Int64 moduleId, Nullable`1<Int64> moduleGearItemMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ModuleGearResult[]>>
+ApiClient.PostApiModulesGearsAccept(Type: System.Int64 uModuleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiModulesGearsCustomAndLockSetting(Type: Assets.Api.Client.ModuleCustomPayload moduleCustomPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ModuleGearResult[]>>
+ApiClient.GetApiQuestClearParties(Type: System.Int64 mQuestId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<QuestClearPartyResult[]>>
+ApiClient.PostApiLocationsViewChangeStage(Type: System.Int64 mLocationId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.GetApiRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiUnexploredMazeRankings(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiPreFestivalMazeRankings(Type: System.Int64 mazeId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiTacticRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiCompositeTacticRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiZartumWarTopRankings(Type: System.Int64 mLocationId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiZartumWarRankings(Type: System.Int64 mLocationId, Type: System.Int64 mWorldId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiCircleRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiCircleBattleRankings(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RankingResult[]>>
+ApiClient.GetApiMgBattleRanking(Nullable`1<Int64> mMgBattleId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<MyInformation>>
+ApiClient.PostApiRankingsReceivePost(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiRankingsReceivePost(Type: System.Int64 rankingMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiSerialCodeUse(Type: System.String code, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<SerialCodeResult>>
+ApiClient.PostApiShopPurchase(Type: System.Int64 shopProductMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiShopViewed(Type: System.Int64 shopProductMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSnsCompanyPostsGetReward(Type: System.Int64 mSnsCompanyPostId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiSnsPostsBranchesBranchSelection(Type: System.Int64 mSnsPostBranchId, Type: System.Int64 mSnsPostBranchSelectionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSnsTimeLinesReadsPost(Type: System.Int64 mSnsTimelineId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSnsTimeLinesReadsPost(Type: Assets.Api.Client.TimelineParametersPayload timelineParametersPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSnsPostsRead(Type: System.Int64 mSnsPostId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSnsPostsReads(IEnumerable`1<Int64> mSnsPostIds, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSnsTalksFinish(Type: System.Int64 mTalkId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSpoilersAccept(Type: System.Int64 spoilerAlertMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSpotMeetingCharacter(Type: Assets.Api.Client.SpotMeetingParameterPayload spotMeetingParameterPayload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSpotSkip(Type: System.Int64 mSpotCharacterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSpotAreaFirstView(Type: Assets.Api.Client.SpotOpenAreaPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiSubscriptionUpdate(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiSurveyOpen(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<SurveyOpenResult>>
+ApiClient.PostApiTacticRankingGetReward(Type: System.Int64 mTacticId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+ApiClient.PostApiTacticRankingGetData(Type: System.Int64 mTacticId, Nullable`1<Boolean> rankInConfirmationFlag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+ApiClient.PostApiTacticSetDraw(Type: System.Int64 mTacticId, Type: System.Int32 groupId, Nullable`1<TacticDrawFlags> drawFlag, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiTacticUpdate(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiTotalWarGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<TotalWarResult>>
+ApiClient.PostApiTotalWarGetReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<TotalWarRewardResult>>
+ApiClient.PostApiTotalWarSet(Type: System.Int64 eventId, Type: System.Int32 sequence, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiTrackingTrackEvent(Type: Assets.Api.Client.TrackEventPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiTutorialHelpView(Type: Assets.Api.Client.TutorialHelpParameterPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiTutorialProgress(Nullable`1<Int64> mTutorialId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiUnlockFunctionOpenViewed(Type: System.Int64 mUnlockFunctionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiUnlockFunctionTutorialViewed(Type: System.Int64 mUnlockFunctionId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiVipRankReceive(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiVipRankPurchase(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiVipRankLevelUp(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiVolunteersSelect(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiVolunteersBegin(Type: System.Int64 uVolunteerId, Nullable`1<Int64> uCharacterId1, Nullable`1<Int64> uCharacterId2, Nullable`1<Int64> uCharacterId3, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiVolunteersEnd(Type: System.Int64 uVolunteerId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.PostApiVolunteersEndAll(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ReceivedThing[]>>
+ApiClient.GetApiWorlds(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<WorldResult>>
+ApiClient.PostApiWorldsLogin(Type: System.Int64 worldMasterId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<AccountToken>>
+ApiClient.PostApiZartumWarGet(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ZartumWarResult>>
+ApiClient.PostApiZartumWarGetReward(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ZartumWarRewardResult>>
+ApiClient.PostApiZartumWarRankingGetReward(Type: System.Int64 mZartumWarPhaseId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<RawRanking>>
+ApiClient.PostApiZartumWarSetPost(Type: System.Int64 eventId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiZartumWarSetPost(Type: System.Int64 eventId, Type: System.Int32 sequence, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<BooleanResult>>
+ApiClient.PostApiNutakuFinalizePayments(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeNutakuPaymentsResult>>
+ApiClient.PostApiNutakuCanStart(Type: Assets.Api.Client.CanStartNutakuPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartNutakuPaymentResult>>
+ApiClient.PostApiAppstoreProcessReceipt(Type: Assets.Api.Client.ProcessAppStoreReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessAppStoreReceiptResult>>
+ApiClient.PostApiAppstoreCanStart(Type: Assets.Api.Client.CanStartAppStorePaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartAppStorePaymentResult>>
+ApiClient.GetApiAppstorePaymentLimit(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GetPaymentLimitAppStoreResult>>
+ApiClient.PostApiPaymentDmmAndroidProcessReceipt(Type: Assets.Api.Client.ProcessDmmAndroidReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessDmmAndroidReceiptResult>>
+ApiClient.PostApiPaymentDmmIosProcessReceipt(Type: Assets.Api.Client.ProcessDmmIOSReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessDmmIOSReceiptResult>>
+ApiClient.PostApiPaymentDmmGameplayerProcessReceipt(Type: Assets.Api.Client.ProcessGamePlayerReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessGamePlayerReceiptResult>>
+ApiClient.PostApiPaymentDmmWebProcessReceipt(Type: Assets.Api.Client.ProcessDmmWebReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessDmmWebReceiptResult>>
+ApiClient.PostApiPaymentDmmCanStart(Type: Assets.Api.Client.CanStartDmmPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartDmmPaymentResult>>
+ApiClient.GetApiSubscriptionDmmSubscribe(Type: System.String paymentId, Type: System.String userId, Type: System.String status, Type: System.String productId, Type: System.String orderedDatetime, Type: System.String expireDatetime, Type: System.String transactionId, Type: System.String serviceId, Type: System.String opensocialAppId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<DmmConfirmationResponse>>
+ApiClient.GetApiSubscriptionDmmUnsubscribe(Type: System.String paymentId, Type: System.String status, Type: System.String userId, Type: System.String productId, Type: System.String orderedDatetime, Type: System.String expireDatetime, Type: System.String transactionId, Type: System.String serviceId, Type: System.String opensocialAppId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<DmmConfirmationResponse>>
+ApiClient.PostApiErolabsCanStart(Type: Assets.Api.Client.CanStartErolabsPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartErolabsPaymentResult>>
+ApiClient.PostApiErolabsMakePayment(Type: Assets.Api.Client.MakeErolabsPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StartErolabsPaymentResult>>
+ApiClient.PostApiErolabsFinalizePayments(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeErolabPaymentsResult>>
+ApiClient.PostApiGoogleplayProcessReceipt(Type: Assets.Api.Client.ProcessGooglePlayReceiptPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<ProcessGooglePlayReceiptResult>>
+ApiClient.PostApiGoogleplayCanStart(Type: Assets.Api.Client.CanStartGooglePlayPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartGooglePlayPaymentResult>>
+ApiClient.GetApiGoogleplayPaymentLimit(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<GetPaymentLimitGooglePlayResult>>
+ApiClient.PostApiPaymentJohrenWebProcessPost(Type: System.String opensocialViewerId, Type: System.String opensocialAppId, Type: Assets.Api.Client.JohrenCreatePaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenResponse>>
+ApiClient.GetApiPaymentJohrenWebProcessGet(Type: System.String opensocialViewerId, Type: System.String paymentId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenConfirmationResponse>>
+ApiClient.PostApiPaymentJohrenAndroidProcessPost(Type: System.String opensocialViewerId, Type: System.String opensocialAppId, Type: Assets.Api.Client.JohrenCreatePaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenResponse>>
+ApiClient.GetApiPaymentJohrenAndroidProcessGet(Type: System.String opensocialViewerId, Type: System.String paymentId, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<JohrenConfirmationResponse>>
+ApiClient.PostApiPaymentJohrenFinalize(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeJohrenPaymentsResult>>
+ApiClient.PostApiPaymentJohrenCanStart(Type: Assets.Api.Client.CanStartJohrenPaymentPayload model, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartJohrenPaymentResult>>
+ApiClient.PostApiSteamworksCanStart(Type: Assets.Api.Client.CanStartSteamworksPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<CanStartSteamworksPaymentResult>>
+ApiClient.PostApiSteamworksMakePayment(Type: Assets.Api.Client.MakeSteamworksPaymentPayload payload, Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<StartSteamworksPaymentResult>>
+ApiClient.PostApiSteamworksFinalizePayments(Type: System.Threading.CancellationToken cancellationToken) : UniTask`1<Result`1<FinalizeSteamworksPaymentsResult>>
+ApiClient.ConvertToString(Type: System.Object value, Type: System.Globalization.CultureInfo cultureInfo) : Type: System.String
+ApiClient.<ReportFaults>g__ReportFault|41_0(Type: Assets.Api.Client.Fault fault) : Type: System.Void

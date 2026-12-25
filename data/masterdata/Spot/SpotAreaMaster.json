@@ -1,0 +1,66 @@
+[
+  {
+    "Id": 1,
+    "Name": "Hiiragi",
+    "Description": "A district based on Amatsu culture. Its main area includes the academy, shops, restaurants, and homes. Life here is convenient and comfortable.",
+    "CharacterSchoolMasterId": 1,
+    "AssetId": "1",
+    "IsOwnedOnly": false
+  },
+  {
+    "Id": 2,
+    "Name": "Scalar",
+    "Description": "A district based on Scalar culture. Its maze-like, fortress-inspired layout is the result of countless expansions. Students of all backgrounds are welcome.",
+    "CharacterSchoolMasterId": 2,
+    "AssetId": "2",
+    "IsOwnedOnly": false
+  },
+  {
+    "Id": 3,
+    "Name": "Euro Tower",
+    "Description": "A district based on Nova Ceres culture. The academy's landmark, Euro Tower, can be seen from practically anywhere. Its prosperity is reflected in its facilities and shops.",
+    "CharacterSchoolMasterId": 3,
+    "AssetId": "3",
+    "IsOwnedOnly": false
+  },
+  {
+    "Id": 4,
+    "Name": "LOC",
+    "Description": "A district based on Liberty culture. It's home to many creative students who are not just pilots. Classes, except for training and remedial, are online.",
+    "CharacterSchoolMasterId": 4,
+    "AssetId": "4",
+    "IsOwnedOnly": false
+  },
+  {
+    "Id": 5,
+    "Name": "Remedial Education",
+    "Description": "An independent commercial district. It features theaters, malls, arcades, and restaurants. Classes are also held in this area.",
+    "CharacterSchoolMasterId": 5,
+    "AssetId": "5",
+    "IsOwnedOnly": false
+  },
+  {
+    "Id": 6,
+    "Name": "Administration",
+    "Description": "The central hub for the Academy's administrative offices. Lined with everything from classic heritage architecture to sleek, futuristic high-rises, the district boasts a striking blend of tradition and modernity. Primarily serving as a residential quarter for Academy staff and personnel, it is also where the Tactical Instructor's dorms are located.",
+    "CharacterSchoolMasterId": 8,
+    "AssetId": "6",
+    "IsOwnedOnly": true
+  },
+  {
+    "Id": 7,
+    "Name": "Zorya",
+    "Description": "A district based on Redovka culture. Only Redovka natives may enroll. It's known for strict training, discipline, and loyalty.",
+    "CharacterSchoolMasterId": 6,
+    "AssetId": "7",
+    "IsOwnedOnly": false
+  },
+  {
+    "Id": 8,
+    "Name": "Administration Guest Area",
+    "Description": "An area where the academy's administrative institutions are concentrated. The cityscape blends tradition and modernity, featuring everything from traditional architecture to buildings with futuristic designs. Primarily serving as a lodging area for visitors to the academy, it is thoughtfully arranged so guests can enjoy a comfortable stay without any inconvenience.",
+    "CharacterSchoolMasterId": 10,
+    "AssetId": "8",
+    "IsOwnedOnly": false
+  }
+]

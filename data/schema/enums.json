@@ -1,0 +1,1822 @@
+{
+  "Assets.Api.Annotation.ReverseProperty": {
+    "0": "NoProperty",
+    "1": "OneToOne",
+    "2": "OneToMany"
+  },
+  "Assets.Api.Client.AccountTokenTypes": {
+    "1": "RefreshToken",
+    "2": "AccessToken",
+    "3": "HelloToken"
+  },
+  "Assets.Api.Client.ActivityStyleTags": {
+    "0": "None",
+    "1": "Active",
+    "2": "Casual",
+    "3": "MyPace",
+    "4": "Enjoy",
+    "5": "Free"
+  },
+  "Assets.Api.Client.ActivityTimeTags": {
+    "0": "None",
+    "1": "DailyActivity",
+    "2": "WeekdayActivity",
+    "3": "WeekendActivity",
+    "4": "NightActivity",
+    "5": "MorningActivity",
+    "6": "IrregularActivity"
+  },
+  "Assets.Api.Client.AdditionalCharacterAttributeFlags": {
+    "16": "Comical",
+    "32": "Clever",
+    "48": "All"
+  },
+  "Assets.Api.Client.AdditionalPerkTypes": {
+    "1": "CollectLoginBonusCount",
+    "2": "SkipCount",
+    "3": "MiningMoneyAcquisitionRate",
+    "4": "MiningItemAcquisitionRate",
+    "5": "VolunteerSlot",
+    "6": "AddTrophyOrFrame"
+  },
+  "Assets.Api.Client.AdditionalSkillKindFlags": {
+    "0": "None",
+    "1": "Attack",
+    "2": "Support",
+    "4": "Interference",
+    "8": "Recovery"
+  },
+  "Assets.Api.Client.AffectionActionType": {
+    "0": "None",
+    "1": "Present",
+    "2": "Episode"
+  },
+  "Assets.Api.Client.AgeSegments": {
+    "0": "None",
+    "1": "Under18",
+    "2": "Over18"
+  },
+  "Assets.Api.Client.AnnouncementCategories": {
+    "0": "Unknown",
+    "1": "Information",
+    "2": "Update",
+    "3": "Campaign",
+    "4": "Event",
+    "5": "Gacha",
+    "6": "Bug"
+  },
+  "Assets.Api.Client.AnnouncementTabCategories": {
+    "0": "Unknown",
+    "1": "Update",
+    "2": "Important",
+    "3": "Bug"
+  },
+  "Assets.Api.Client.ArticleElementTypes": {
+    "0": "Unknown",
+    "1": "Introduction",
+    "2": "HeaderMedium",
+    "3": "HeaderSmall",
+    "4": "BodyTextLeftAligned",
+    "5": "BodyTextCentering",
+    "6": "BodyImage",
+    "7": "LinkText",
+    "8": "LinkImage",
+    "9": "Jump"
+  },
+  "Assets.Api.Client.AuraChargeModes": {
+    "1": "ConsumeOncePerSkill",
+    "2": "ConsumeAlways"
+  },
+  "Assets.Api.Client.AuraTypes": {
+    "1": "Buff",
+    "2": "Debuff"
+  },
+  "Assets.Api.Client.AuraUpdateTimings": {
+    "1": "EphemeralSkillEnd",
+    "2": "EphemeralManeuverEnd",
+    "3": "DurableSourceManeuverEnd",
+    "4": "DurableTargetManeuverEnd",
+    "5": "DurableTurnEnd"
+  },
+  "Assets.Api.Client.BackgroundAssetTypes": {
+    "1": "Adventure",
+    "2": "Memory"
+  },
+  "Assets.Api.Client.BattleFeatures": {
+    "0": "None",
+    "1": "CanSkip",
+    "2": "LockedCamera"
+  },
+  "Assets.Api.Client.BattleOutcome": {
+    "0": "Defeat",
+    "1": "Victory"
+  },
+  "Assets.Api.Client.CharacterAttributeFlags": {
+    "1": "Aggressive",
+    "2": "Smart",
+    "4": "Shy",
+    "8": "Cute",
+    "15": "All"
+  },
+  "Assets.Api.Client.CharacterAttributes": {
+    "0": "Unknown",
+    "1": "Aggressive",
+    "2": "Smart",
+    "3": "Shy",
+    "4": "Cute",
+    "5": "Comical",
+    "6": "Clever"
+  },
+  "Assets.Api.Client.CharacterCockpitMotionTypes": {
+    "0": "Unknown",
+    "1": "Idle",
+    "2": "Victory",
+    "3": "Attack",
+    "4": "Damage"
+  },
+  "Assets.Api.Client.CharacterDesignTypes": {
+    "1": "Character",
+    "2": "Machine",
+    "3": "CharacterIllustration"
+  },
+  "Assets.Api.Client.CharacterDisplayTypes": {
+    "0": "Unknown",
+    "1": "Always",
+    "2": "OwnedOnly",
+    "3": "Hidden"
+  },
+  "Assets.Api.Client.CharacterEmotionTypes": {
+    "1": "Normal",
+    "2": "Shy",
+    "3": "Smile",
+    "4": "Angry",
+    "5": "Sad",
+    "6": "Surprised",
+    "7": "Confusion",
+    "8": "Fear",
+    "9": "Custom"
+  },
+  "Assets.Api.Client.CharacterExtensionTypes": {
+    "0": "Unknown",
+    "1": "Switch",
+    "2": "Additional"
+  },
+  "Assets.Api.Client.CharacterLevelLimitModes": {
+    "1": "PlayerRank",
+    "2": "AsConfigured",
+    "3": "AsConfiguredFixed"
+  },
+  "Assets.Api.Client.CharacterPositionTypes": {
+    "0": "Unknown",
+    "1": "Front",
+    "2": "Back",
+    "3": "FrontBack"
+  },
+  "Assets.Api.Client.CharacterRarities": {
+    "0": "Unknown",
+    "1": "R",
+    "2": "RPlus",
+    "3": "Sr",
+    "4": "SrPlus",
+    "5": "Ssr",
+    "6": "SsrPlus",
+    "7": "Ur",
+    "8": "UrPlus",
+    "9": "Lr",
+    "10": "LrPlus1",
+    "11": "LrPlus2",
+    "12": "LrPlus3",
+    "13": "LrPlus4",
+    "14": "LrPlus5"
+  },
+  "Assets.Api.Client.CharacterRoleTypes": {
+    "0": "Unknown",
+    "1": "PhysicalAttacker",
+    "2": "IntelligenceAttacker",
+    "3": "Tank",
+    "4": "Support",
+    "5": "Control"
+  },
+  "Assets.Api.Client.CharacterTypes": {
+    "0": "Unknown",
+    "1": "Physical",
+    "2": "Energy",
+    "3": "Agility"
+  },
+  "Assets.Api.Client.CharacterViewTypes": {
+    "0": "None",
+    "1": "ExSkill",
+    "2": "Cockpit"
+  },
+  "Assets.Api.Client.CharacterVoiceCategories": {
+    "1": "SyctemVoice",
+    "2": "BattleVoice"
+  },
+  "Assets.Api.Client.CharacterVoiceTypes": {
+    "0": "Unknown",
+    "1": "Introduction",
+    "2": "HomeNormal1",
+    "3": "HomeNormal2",
+    "4": "HomeNormal3",
+    "5": "LeaveAlone",
+    "6": "NewYear",
+    "7": "Valentine",
+    "8": "WhiteDay",
+    "9": "AprilFool",
+    "10": "JuneBride",
+    "11": "Tanabata",
+    "12": "Halloween",
+    "13": "Christmas",
+    "14": "CharacterBirthday",
+    "15": "EnhanceLevel",
+    "16": "LimitBreak1",
+    "17": "LimitBreak2",
+    "18": "EnhanceSkill",
+    "19": "EnhanceModule",
+    "20": "Present",
+    "21": "FavoritePresent",
+    "22": "EnhanceLikability",
+    "23": "QuestStart",
+    "24": "StartNormal",
+    "25": "StartBoss",
+    "26": "Victory",
+    "27": "Defeat",
+    "28": "ActiveSkill1",
+    "29": "ActiveSkill2",
+    "30": "PassiveSkill1",
+    "31": "PassiveSkill2",
+    "32": "EXSkill",
+    "33": "Hit1",
+    "34": "Hit2",
+    "35": "Hit3",
+    "36": "Support",
+    "37": "Jamming",
+    "38": "Annihilated",
+    "39": "Defeated",
+    "40": "ActionSkip"
+  },
+  "Assets.Api.Client.CircleApproveRequestResultStatuses": {
+    "0": "Success",
+    "1": "Full",
+    "2": "NotFound",
+    "3": "Error"
+  },
+  "Assets.Api.Client.CircleBattleAfflictionTypes": {
+    "1": "MaxActionPointReduction",
+    "2": "MaxPassivePointReduction",
+    "3": "ExtraSkillCostIncrease",
+    "4": "EnemyBaseAttackIncrease",
+    "5": "EnemyBaseDefenseIncrease",
+    "6": "EnemyBaseSpeedIncrease",
+    "7": "PlayerAllStatusDown",
+    "8": "MaxTurnsReduction",
+    "9": "BossHpRegeneration",
+    "10": "PhysicalAttackerBan",
+    "11": "IntelligenceAttackerBan",
+    "12": "TankBan",
+    "13": "SupportBan",
+    "14": "ControlBan",
+    "15": "BossPerTurnCleanse"
+  },
+  "Assets.Api.Client.CircleBattleDifficultTypes": {
+    "1": "Easy",
+    "2": "Normal",
+    "3": "Hard",
+    "4": "SecondHalf"
+  },
+  "Assets.Api.Client.CircleBattleFailReasonTypes": {
+    "0": "AllGreen",
+    "1": "FirstHalfControlRateMax",
+    "2": "SecondHalfControlRateLess",
+    "3": "SecondHalfAlreadyClear",
+    "4": "CircleJoinToday",
+    "5": "SecondHalfInBattle"
+  },
+  "Assets.Api.Client.CircleBattleRewardStatus": {
+    "0": "None",
+    "1": "InProgress",
+    "2": "Aggregating",
+    "3": "Claimable",
+    "4": "Claimed"
+  },
+  "Assets.Api.Client.CircleBattleStrategyBuffTypes": {
+    "1": "StatusAttackUp",
+    "2": "StatusDefenseUp",
+    "3": "FrontAttackUp",
+    "4": "BackAttackUp",
+    "5": "FrontDefenseUp",
+    "6": "BackDefenseUp",
+    "7": "StatusSpeedUp",
+    "8": "DamageDealtIncrease",
+    "9": "ReceivedDamageReduction"
+  },
+  "Assets.Api.Client.CircleCancelInviteResultStatuses": {
+    "0": "Success",
+    "1": "AlreadyJoined",
+    "2": "NotFound",
+    "3": "Error"
+  },
+  "Assets.Api.Client.CircleCancelJoinRequestResultStatuses": {
+    "0": "Success",
+    "1": "AlreadyJoined",
+    "2": "Error"
+  },
+  "Assets.Api.Client.CircleCurrentStatuses": {
+    "0": "None",
+    "1": "Joined",
+    "2": "Pending",
+    "3": "WaitingPeriod",
+    "4": "Expelled",
+    "5": "NewInvited"
+  },
+  "Assets.Api.Client.CircleDisbandResultStatuses": {
+    "0": "Success",
+    "1": "MembersRemaining",
+    "2": "BindingTime",
+    "3": "Error"
+  },
+  "Assets.Api.Client.CircleExpulsionResultStatuses": {
+    "0": "Success",
+    "1": "BindingTime",
+    "2": "NotFound",
+    "3": "Error"
+  },
+  "Assets.Api.Client.CircleInviteResultStatuses": {
+    "0": "Success",
+    "1": "Member",
+    "2": "AlreadyInvited",
+    "3": "Limit",
+    "4": "Error"
+  },
+  "Assets.Api.Client.CircleJoinRequestResultStatuses": {
+    "0": "Joined",
+    "2": "Requested",
+    "3": "AlreadyRequested",
+    "4": "Full",
+    "5": "NotFound",
+    "6": "Error"
+  },
+  "Assets.Api.Client.CircleJoinTypes": {
+    "0": "ApprovalRequired",
+    "1": "FreeEntry"
+  },
+  "Assets.Api.Client.CircleLeaveResultStatuses": {
+    "0": "Success",
+    "1": "BindingTime",
+    "2": "RollTypeLeader",
+    "3": "Error"
+  },
+  "Assets.Api.Client.CircleRoleTypes": {
+    "0": "None",
+    "1": "Leader",
+    "2": "Member"
+  },
+  "Assets.Api.Client.CircleTransferLeaderResultStatuses": {
+    "0": "Success",
+    "1": "NotFound",
+    "2": "Error"
+  },
+  "Assets.Api.Client.CommunicationStyleTags": {
+    "0": "None",
+    "1": "Relaxed",
+    "2": "Lively",
+    "3": "ChatWelcome",
+    "4": "NoCommentOK"
+  },
+  "Assets.Api.Client.ConnectionManager.ConnectionState": {
+    "1": "Connected",
+    "2": "NotConnected"
+  },
+  "Assets.Api.Client.ConnectionManager.ReportTypes": {
+    "0": "Started",
+    "1": "Progress",
+    "2": "Completed",
+    "3": "StreamingDataReceived",
+    "4": "RetryScheduled",
+    "5": "Failed"
+  },
+  "Assets.Api.Client.ConnectionManager.RequestOptions": {
+    "0": "None",
+    "1": "EnableCache",
+    "2": "ReportProgress",
+    "4": "EnableRetry",
+    "8": "EnableStreaming",
+    "16": "HideMiniProgress"
+  },
+  "Assets.Api.Client.ConnectionManager.SlowRequestState": {
+    "1": "Fast",
+    "2": "Slow"
+  },
+  "Assets.Api.Client.ConsumeTypes": {
+    "0": "None",
+    "1": "MiningBonus",
+    "2": "BundleBox",
+    "3": "SelectBox",
+    "4": "RandomBox",
+    "5": "CharacterRandomBox"
+  },
+  "Assets.Api.Client.CoolTimeUpdateTiming": {
+    "1": "TurnEnd",
+    "2": "ManeuverEnd"
+  },
+  "Assets.Api.Client.DamageFlags": {
+    "0": "None",
+    "1": "Critical",
+    "2": "Effective",
+    "4": "Ineffective",
+    "8": "Guarded",
+    "16": "Miss",
+    "32": "Reflected",
+    "64": "SelfInflictedDamage",
+    "128": "LinkedDamage"
+  },
+  "Assets.Api.Client.DamageTypes": {
+    "1": "Physical",
+    "2": "Energy"
+  },
+  "Assets.Api.Client.DayOfWeekFlags": {
+    "0": "None",
+    "1": "Monday",
+    "2": "Tuesday",
+    "4": "Wednesday",
+    "8": "Thursday",
+    "16": "Friday",
+    "32": "Saturday",
+    "64": "Sunday"
+  },
+  "Assets.Api.Client.DeviceFlags": {
+    "0": "None",
+    "1": "Web",
+    "2": "SpAndroid",
+    "4": "SpWeb",
+    "8": "Client",
+    "16": "AppStore",
+    "32": "GooglePlay",
+    "64": "SpIOS",
+    "128": "JohrenWeb",
+    "256": "JohrenSpAndroid",
+    "512": "ErolabsWeb",
+    "1024": "ErolabsSpAndroid",
+    "2048": "ErolabsClient",
+    "4096": "SteamworksClient",
+    "8192": "NutakuWeb",
+    "16384": "NutakuSpAndroid",
+    "32768": "NutakuClient"
+  },
+  "Assets.Api.Client.DisplaySkillAttributeTargets": {
+    "0": "None",
+    "1": "Aggressive",
+    "2": "Smart",
+    "4": "Shy",
+    "8": "Cute",
+    "16": "Comical",
+    "32": "Clever"
+  },
+  "Assets.Api.Client.DisplaySkillEffects": {
+    "0": "None",
+    "1": "Heal",
+    "2": "StatusMaxHp",
+    "4": "StatusAttack",
+    "8": "StatusDefense",
+    "16": "StatusSpeed",
+    "32": "StatusCriticalChance",
+    "64": "CriticalBonusModification",
+    "128": "ReceivedDamage",
+    "256": "DealtDamage",
+    "512": "ReceivedHealing",
+    "1024": "Other"
+  },
+  "Assets.Api.Client.DisplaySkillOtherTargets": {
+    "0": "None",
+    "1": "BaseCharacter",
+    "2": "Team"
+  },
+  "Assets.Api.Client.DisplaySkillRangeTargets": {
+    "0": "None",
+    "1": "OnePawn",
+    "2": "AllPawns",
+    "4": "FrontLine",
+    "8": "BackLine",
+    "16": "RightColumn",
+    "32": "LeftColumn",
+    "64": "CenterColumn"
+  },
+  "Assets.Api.Client.DisplaySkillRoleTargets": {
+    "0": "None",
+    "1": "PhysicalAttacker",
+    "2": "IntelligenceAttacker",
+    "4": "Tank",
+    "8": "Support",
+    "16": "Control"
+  },
+  "Assets.Api.Client.DisplaySkillTypeTargets": {
+    "0": "None",
+    "1": "Physical",
+    "2": "Energy",
+    "4": "Agility"
+  },
+  "Assets.Api.Client.DisplayTargetPriorities": {
+    "1": "FrontLine",
+    "2": "BackLine",
+    "3": "LeftColumn",
+    "4": "CenterColumn",
+    "5": "RightColumn"
+  },
+  "Assets.Api.Client.DisplayTargetRanges": {
+    "1": "OnePawn",
+    "2": "TwoPawns",
+    "3": "ThreePawns",
+    "4": "FourPawns",
+    "5": "AllPawns",
+    "6": "Line",
+    "7": "Column"
+  },
+  "Assets.Api.Client.DisplayTargetTypes": {
+    "1": "Self",
+    "2": "SelfAndFriends",
+    "3": "Enemies",
+    "4": "Friends",
+    "5": "SelfAndFriendsAndEnemies"
+  },
+  "Assets.Api.Client.DmmProcessReceiptResults": {
+    "1": "Success",
+    "2": "TemporaryIssuesTryAgain",
+    "3": "Failed",
+    "4": "CouldNotConfirm"
+  },
+  "Assets.Api.Client.EnemyFlags": {
+    "0": "Normal",
+    "1": "Boss",
+    "2": "Unbeatable",
+    "4": "HpCarryOver",
+    "8": "Huge"
+  },
+  "Assets.Api.Client.EpisodeSceneTypes": {
+    "0": "Unknown",
+    "1": "Adventure",
+    "2": "Still"
+  },
+  "Assets.Api.Client.ErolabsPaymentResults": {
+    "0": "Success",
+    "1": "CanNotStartPayment",
+    "2": "InternalError",
+    "3": "FailedTryAgainLater",
+    "4": "FailedInsufficientCoins",
+    "5": "CanNotCompletePayment",
+    "6": "CannotProceedFinalizeFirst"
+  },
+  "Assets.Api.Client.EventActivateTypes": {
+    "1": "EventGroup",
+    "2": "CreatedUser"
+  },
+  "Assets.Api.Client.EventTypes": {
+    "0": "Unknown",
+    "1": "MainQuest",
+    "2": "Simulation",
+    "3": "SchoolTactic",
+    "4": "EventQuest",
+    "5": "MgBattle",
+    "6": "MazeCampaign",
+    "7": "Challenge",
+    "8": "CircleBattle",
+    "9": "NewStory",
+    "10": "Synopsis",
+    "11": "TotalWar",
+    "12": "GrandPrix",
+    "13": "CompositeTactic",
+    "14": "EarlyAccess"
+  },
+  "Assets.Api.Client.ExchangeAutoResetTimings": {
+    "0": "None",
+    "1": "Daily",
+    "2": "Weekly",
+    "3": "Monthly"
+  },
+  "Assets.Api.Client.ExchangeTypes": {
+    "1": "Daily",
+    "2": "Gacha",
+    "3": "Event",
+    "4": "Pvp",
+    "5": "Circle",
+    "6": "Tactical",
+    "7": "Subscription",
+    "8": "SdCharacter",
+    "9": "Episode",
+    "10": "GrandPrix"
+  },
+  "Assets.Api.Client.FieldMapTypes": {
+    "0": "Unknown",
+    "1": "City",
+    "2": "Forest",
+    "3": "Mountain"
+  },
+  "Assets.Api.Client.FlashEffectTypes": {
+    "1": "Normal",
+    "2": "CollaboOriginal",
+    "3": "NewYear",
+    "4": "Anniversary"
+  },
+  "Assets.Api.Client.FlashTypes": {
+    "1": "FlashTierSale",
+    "2": "FlashSegmentSale",
+    "3": "FlashRelay"
+  },
+  "Assets.Api.Client.FormationLines": {
+    "1": "Front",
+    "2": "Back"
+  },
+  "Assets.Api.Client.FormationSides": {
+    "1": "Player",
+    "2": "Enemy"
+  },
+  "Assets.Api.Client.FriendAcceptResultTypes": {
+    "0": "Success",
+    "1": "TooManyAcceptRequest",
+    "2": "TooManyMyFriend",
+    "3": "TooManyYourFriend"
+  },
+  "Assets.Api.Client.FriendCancelResultTypes": {
+    "0": "Success",
+    "1": "TooManyCancelRequest"
+  },
+  "Assets.Api.Client.FriendRejectResultTypes": {
+    "0": "Success",
+    "1": "TooManyRejectRequest"
+  },
+  "Assets.Api.Client.FriendRemoveResultTypes": {
+    "0": "Success",
+    "1": "TooManyRemoveRequest"
+  },
+  "Assets.Api.Client.FriendRequestResultTypes": {
+    "0": "Success",
+    "1": "TooManyMyFriend",
+    "2": "TooManyYourFriend",
+    "3": "AlreadyRequest"
+  },
+  "Assets.Api.Client.GachaAssetTypes": {
+    "1": "Image",
+    "2": "Movie"
+  },
+  "Assets.Api.Client.GachaRarities": {
+    "1": "R",
+    "2": "Sr",
+    "3": "Ssr"
+  },
+  "Assets.Api.Client.GachaTypes": {
+    "1": "Normal",
+    "2": "PickUp",
+    "3": "LimitedPickUp",
+    "4": "PaidPickup",
+    "5": "Friend",
+    "6": "Ticket",
+    "7": "Stepup",
+    "8": "Tutorial",
+    "9": "NotPossession",
+    "10": "Campaign",
+    "11": "SelectWishList"
+  },
+  "Assets.Api.Client.GameGuideTypes": {
+    "0": "Unknown",
+    "1": "Synopsis",
+    "2": "ZalthumAcademy",
+    "3": "MG",
+    "4": "Maze",
+    "5": "BasicBattleRules",
+    "6": "TurnOrder",
+    "7": "Targeting",
+    "8": "ApPpExGauge",
+    "9": "Cooldown",
+    "10": "Traits",
+    "11": "AttributeCompatibility",
+    "12": "BuffDebuffStatus",
+    "13": "StatusStun",
+    "14": "FormationBonus",
+    "15": "PositionSuitability",
+    "16": "Memory",
+    "17": "Types",
+    "18": "Roles",
+    "19": "FrontBack",
+    "20": "Skills",
+    "21": "Modules",
+    "22": "GearCustom",
+    "23": "SchoolSpots",
+    "24": "LevelLink",
+    "25": "Affection",
+    "26": "Talk",
+    "27": "Tweety",
+    "28": "Actuator",
+    "29": "TypeSpecificEquipment",
+    "30": "Encyclopedia",
+    "31": "Vip",
+    "32": "Circle",
+    "33": "CircleBattle",
+    "34": "MainEpisode",
+    "35": "EventEpisode",
+    "36": "CharacterEpisode",
+    "37": "MemoryEpisode",
+    "38": "MainQuest",
+    "39": "MazeExploration",
+    "40": "BattleSimulation",
+    "41": "Tactic",
+    "42": "OfficialMgCompetition",
+    "43": "Mining",
+    "44": "Volunteer",
+    "45": "Gacha",
+    "46": "Wishlist",
+    "47": "GachaPoints",
+    "48": "Shop",
+    "49": "Exchange",
+    "50": "Notices",
+    "51": "LoginBonus",
+    "52": "Present",
+    "53": "StatusBurn",
+    "54": "StatusPoison",
+    "55": "StatusFreeze",
+    "56": "OS",
+    "57": "Mission",
+    "58": "Friend",
+    "59": "Item",
+    "60": "GrandPrix",
+    "61": "CompositeTactic",
+    "62": "ZartumWar"
+  },
+  "Assets.Api.Client.GearEffectRanks": {
+    "0": "None",
+    "1": "S",
+    "2": "A",
+    "3": "B",
+    "4": "C",
+    "5": "D"
+  },
+  "Assets.Api.Client.GearEffectTypes": {
+    "1": "None",
+    "2": "AttributeDamageMultiplier",
+    "3": "HpRateMultiplier",
+    "4": "AttackMultiplier",
+    "5": "DefenseMultiplier",
+    "6": "SpeedMultiplier",
+    "7": "CriticalRateMultiplier",
+    "8": "CriticalDamageMultiplier"
+  },
+  "Assets.Api.Client.GemTypes": {
+    "1": "Free",
+    "2": "Paid",
+    "3": "All"
+  },
+  "Assets.Api.Client.GrandPrixBattleStatuses": {
+    "0": "None",
+    "1": "Scheduled",
+    "2": "Pending",
+    "3": "Completed",
+    "4": "Walkover"
+  },
+  "Assets.Api.Client.GrandPrixBetStatuses": {
+    "0": "Enabled",
+    "1": "DisabledForOutOfPeriod",
+    "2": "DisabledForNoEditParties",
+    "3": "DisabledForNotTarget",
+    "4": "DisabledForAlreadyBet",
+    "5": "DisabledForInsufficientBetCount",
+    "6": "DisabledForParticipant"
+  },
+  "Assets.Api.Client.GrandPrixEntryCategories": {
+    "0": "None",
+    "1": "Champion",
+    "2": "Advanced",
+    "3": "Beginner"
+  },
+  "Assets.Api.Client.GrandPrixEntryTypes": {
+    "0": "None",
+    "1": "Participant",
+    "2": "Spectator"
+  },
+  "Assets.Api.Client.GrandPrixParticipants": {
+    "0": "None",
+    "1": "User1",
+    "2": "User2"
+  },
+  "Assets.Api.Client.GrandPrixPhaseTypes": {
+    "0": "None",
+    "1": "GroupStage1",
+    "2": "GroupStage2",
+    "3": "GroupStage3",
+    "4": "GroupStage4",
+    "5": "QuarterFinals",
+    "6": "SemiFinals",
+    "7": "Finals",
+    "8": "GrandFinal"
+  },
+  "Assets.Api.Client.GrandPrixTournamentPositions": {
+    "0": "None",
+    "1": "Left",
+    "2": "Right",
+    "3": "Center"
+  },
+  "Assets.Api.Client.GuestRegistrationOutcome": {
+    "1": "Success",
+    "2": "InvalidToken",
+    "3": "ExpiredToken",
+    "4": "InvalidIpAddress",
+    "5": "Restricted"
+  },
+  "Assets.Api.Client.HealingFlags": {
+    "0": "None",
+    "1": "Critical"
+  },
+  "Assets.Api.Client.HomeBackgroundTypes": {
+    "1": "CharacterStand",
+    "2": "MemoryIllustration",
+    "3": "ScenarioIllustration",
+    "4": "CharacterAnimation",
+    "5": "ExSkillAnimation",
+    "6": "ScenarioAnimation",
+    "7": "IllustrationMain",
+    "8": "IllustrationEvent",
+    "9": "IllustrationMg"
+  },
+  "Assets.Api.Client.HomeIllustrationTypes": {
+    "1": "MainQuest",
+    "2": "Event",
+    "3": "Mg"
+  },
+  "Assets.Api.Client.HomeSpeechTypes": {
+    "1": "BaseSpeech",
+    "2": "AnimationSpeech1",
+    "3": "AnimationSpeech2",
+    "4": "AnimationSpeech3",
+    "5": "Abandoned",
+    "6": "Birthday",
+    "7": "Season"
+  },
+  "Assets.Api.Client.ImageAnnouncementTypes": {
+    "0": "Unknown",
+    "1": "Image",
+    "2": "RoadMap",
+    "3": "Movie"
+  },
+  "Assets.Api.Client.InboxTypes": {
+    "1": "MasterSend",
+    "2": "ManualSend",
+    "3": "PreregSend",
+    "4": "SurveySend",
+    "5": "Compensation"
+  },
+  "Assets.Api.Client.ItemCategories": {
+    "0": "Unknown",
+    "1": "ActuatorUpgrade",
+    "2": "AffectionLevelUp",
+    "3": "CharacterLevelUp",
+    "4": "Exchange",
+    "5": "CharacterLimitBreak",
+    "6": "SkillLevelUp",
+    "7": "GearCustom",
+    "8": "ModuleUpgrade",
+    "9": "GachaPoint",
+    "10": "GachaTicket",
+    "11": "Consume",
+    "12": "OperatingSystemUpgrade",
+    "13": "ChapterActivate"
+  },
+  "Assets.Api.Client.ItemRarities": {
+    "1": "R",
+    "2": "Sr",
+    "3": "Ssr"
+  },
+  "Assets.Api.Client.JumpTypes": {
+    "0": "Unknown",
+    "1": "Shop",
+    "2": "Gacha",
+    "3": "Story",
+    "4": "MainQuest",
+    "5": "Simulation",
+    "6": "SmartDevice",
+    "7": "StyleList",
+    "8": "QuestTop",
+    "9": "Maze",
+    "10": "SchoolTactic",
+    "11": "ItemList",
+    "12": "ShopTop",
+    "13": "GemShop",
+    "14": "LimitedTimeShop",
+    "15": "Exchange",
+    "16": "Mission",
+    "17": "Volunteer",
+    "18": "Mining",
+    "19": "LoginBonus",
+    "20": "SchoolLevel",
+    "21": "CharacterPortal",
+    "22": "Encyclopedia",
+    "23": "Spot",
+    "24": "Ranking",
+    "25": "Title",
+    "26": "Affection",
+    "27": "Circle",
+    "28": "CircleMission",
+    "29": "CircleExchange",
+    "30": "CircleBattle",
+    "31": "Event",
+    "32": "EventMission",
+    "33": "EventExchange",
+    "34": "Recollection",
+    "35": "GradualMission",
+    "36": "EventTop",
+    "37": "LevelLink",
+    "38": "CharacterTop",
+    "39": "Subscription",
+    "40": "TotalWar",
+    "41": "GrandPrix",
+    "42": "CompositeTactic"
+  },
+  "Assets.Api.Client.LocationTypes": {
+    "0": "Unknown",
+    "1": "Normal",
+    "2": "Hard",
+    "3": "Simulation",
+    "4": "SchoolTactic",
+    "5": "EventQuestNormal",
+    "6": "EventQuestHard",
+    "8": "Challenge",
+    "9": "CircleBattleFirstHalf",
+    "10": "CircleBattleSecondHalf",
+    "11": "CircleBattleMockBattle",
+    "12": "TotalWar",
+    "13": "CompositeTactic"
+  },
+  "Assets.Api.Client.LoginBonusTypes": {
+    "0": "Unknown",
+    "1": "Month",
+    "2": "Campaign",
+    "3": "Anniversary",
+    "4": "LoginPass",
+    "5": "Comeback"
+  },
+  "Assets.Api.Client.MazeAfflictionTypes": {
+    "1": "EnemyStatusAttackUp",
+    "2": "EnemyStatusDefenseUp",
+    "3": "EnemyStatusSpeedUp",
+    "4": "PlayerAllStatusDown",
+    "5": "LimitMaxTurns",
+    "6": "NoHelpOptionAfterBoss",
+    "7": "NoShopOptionAfterBoss",
+    "8": "ReplaceNormalBattlesWithElite",
+    "9": "NoMaterialRelicReward",
+    "10": "DisasterBattleBossStagesQuantity"
+  },
+  "Assets.Api.Client.MazeBonusTypes": {
+    "1": "MaxHp",
+    "2": "Attack",
+    "3": "Defense",
+    "4": "Speed",
+    "5": "Critical",
+    "6": "CouncilRequestProbability",
+    "7": "OreIncome",
+    "8": "OreLossReduction"
+  },
+  "Assets.Api.Client.MazeGuarderIllustTypes": {
+    "1": "ThreeViewDiagram",
+    "2": "ADV"
+  },
+  "Assets.Api.Client.MazeItemRarities": {
+    "0": "Unknown",
+    "1": "N",
+    "2": "R",
+    "3": "Sr",
+    "4": "Ssr",
+    "5": "Ur",
+    "6": "Lr"
+  },
+  "Assets.Api.Client.MazePhases": {
+    "1": "NoActiveMaze",
+    "2": "RouteSelection",
+    "3": "Battle",
+    "4": "RelicSelection",
+    "5": "Shop",
+    "6": "EncounterDecision",
+    "7": "EncounterOutcome",
+    "8": "ExtraSetConfirmation",
+    "9": "SearchResults",
+    "10": "TuneUp",
+    "11": "Ending",
+    "12": "HelpOption",
+    "13": "HelpDecision",
+    "14": "PartyFormation",
+    "15": "ItemSelection",
+    "16": "BattlePreparation",
+    "17": "Workshop"
+  },
+  "Assets.Api.Client.MazeRouteTypes": {
+    "1": "Battle",
+    "2": "EliteBattle",
+    "3": "BossBattle",
+    "4": "Shop",
+    "5": "Event",
+    "6": "Random",
+    "7": "Rest",
+    "8": "Escape",
+    "9": "Help",
+    "10": "DisasterBattle",
+    "11": "ItemSelection",
+    "12": "Workshop"
+  },
+  "Assets.Api.Client.MazeTuneUpOptionCategories": {
+    "1": "TypeEquipment",
+    "2": "Mining",
+    "3": "Artifact",
+    "4": "Other",
+    "5": "DailyExchange"
+  },
+  "Assets.Api.Client.MazeTypes": {
+    "1": "Normal",
+    "2": "Unexplored",
+    "3": "StoryMaze",
+    "4": "PreFestivalMaze"
+  },
+  "Assets.Api.Client.MemoryHighlightAttributes": {
+    "0": "Unspecified",
+    "1": "Aggressive",
+    "2": "Smart",
+    "4": "Shy",
+    "8": "Cute",
+    "16": "Comical",
+    "32": "Clever"
+  },
+  "Assets.Api.Client.MemoryHighlightCharacterTypes": {
+    "0": "Unspecified",
+    "1": "Physical",
+    "2": "Energy",
+    "4": "Agility"
+  },
+  "Assets.Api.Client.MemoryHighlightRoleTypes": {
+    "0": "Unspecified",
+    "1": "PhysicalAttacker",
+    "2": "IntelligenceAttacker",
+    "4": "Tank",
+    "8": "Support",
+    "16": "Control"
+  },
+  "Assets.Api.Client.MemoryRarities": {
+    "0": "Unknown",
+    "1": "Sr",
+    "2": "Ssr",
+    "3": "Ur",
+    "4": "Lr"
+  },
+  "Assets.Api.Client.MessageTemplates": {
+    "1": "PlayerJoinedCircle",
+    "2": "PlayerLeftCircle",
+    "3": "PlayerBecameCircleLeader",
+    "4": "CircleRankChanged",
+    "5": "CircleMemberLimitChanged",
+    "6": "CircleFrameUnlocked",
+    "7": "CircleIconUnlocked"
+  },
+  "Assets.Api.Client.MgBattleOpponentSelectType": {
+    "0": "None",
+    "1": "LowerPower",
+    "2": "HigherPower"
+  },
+  "Assets.Api.Client.MgBattlePowerType": {
+    "0": "Top",
+    "1": "Middle",
+    "2": "Bottom"
+  },
+  "Assets.Api.Client.MgBattleResultType": {
+    "0": "None",
+    "1": "Victory",
+    "2": "Defeat"
+  },
+  "Assets.Api.Client.MgBattleType": {
+    "0": "Regular",
+    "1": "GrandPrix"
+  },
+  "Assets.Api.Client.MiniGameTypes": {
+    "1": "MiniGameStepClimb",
+    "2": "MiniGameEatRun"
+  },
+  "Assets.Api.Client.MiningBonusTypes": {
+    "1": "Money",
+    "2": "Item"
+  },
+  "Assets.Api.Client.MissionCategories": {
+    "0": "Unknown",
+    "1": "Daily",
+    "2": "DailyMissionPoint",
+    "3": "Weekly",
+    "4": "WeeklyMissionPoint",
+    "5": "Goal",
+    "6": "EventDaily",
+    "7": "EventGoal",
+    "8": "QuestPass",
+    "9": "CircleDaily",
+    "10": "CircleWeekly",
+    "11": "EventGoalMissionPoint",
+    "12": "Gradual",
+    "13": "GradualMissionPoint"
+  },
+  "Assets.Api.Client.MissionConditionTypes": {
+    "0": "Unknown",
+    "1": "MissionPoint",
+    "2": "ClearedQuestCount",
+    "3": "PlayedQuestCount",
+    "4": "PlayerRank",
+    "5": "ReachedLevelThingsCount",
+    "6": "AcquiredThingTypeCount",
+    "7": "CharacterEnhancedItemCount",
+    "8": "CharacterSkillEnhancedItemCount",
+    "9": "LoggedInDaysCount",
+    "10": "LoggedInDaysContinueCount",
+    "11": "VolunteerCount",
+    "12": "ExchangedItemCount",
+    "13": "GachaCount",
+    "14": "PresentForCharacterCount",
+    "15": "OperatingSystemCount",
+    "16": "ReachedLevelOperatingSystemCount",
+    "17": "ReachedLevelLinkLevelCount",
+    "18": "ReachedLevelAffectionLevelCount",
+    "19": "OverLimitCount",
+    "20": "EnemyKilledCount",
+    "21": "LeavingTimeCount",
+    "22": "ReachedLevelSkillCount",
+    "23": "ReachedLevelEquipmentCount",
+    "24": "QuestReachedAttackDamage",
+    "25": "QuestPassiveSkillCount",
+    "26": "QuestActiveSkillCount",
+    "27": "QuestExtraSkillCount",
+    "29": "EventParticipate",
+    "30": "SpecificPlayedLocationCount",
+    "31": "SpecificClearedLocationCount",
+    "32": "SpecificEnemyKilledCount",
+    "33": "SpecificGachaCount",
+    "34": "SpecificReachedLevelThingsCount",
+    "35": "SpecificCharacterEnhancedItemCount",
+    "36": "SpecificCharacterSkillEnhancedItemCount",
+    "37": "SpecificReachedLevelSkillCount",
+    "38": "SpecificOverLimitCount",
+    "39": "SpecificReachedLevelAffectionLevelCount",
+    "40": "SpecificOperatingSystemCount",
+    "41": "SpecificReachedLevelOperatingSystemCount",
+    "42": "SpecificReachedLevelEquipmentCount",
+    "43": "SpecificPresentForCharacterCount",
+    "44": "SpecificVolunteerCount",
+    "45": "SpecificAcquiredItemCount",
+    "46": "SpecificQuestReachedAttackDamage",
+    "47": "SpecificQuestPassiveSkillCount",
+    "48": "SpecificQuestActiveSkillCount",
+    "49": "SpecificQuestExtraSkillCount",
+    "51": "SpecificEventParticipate",
+    "52": "SpecificTotalDamage",
+    "53": "MazeAreaCleared",
+    "54": "MazeSearchCount",
+    "55": "ReachedCharacterRarityup",
+    "56": "GetCharacterCount",
+    "57": "GetMemoryCount",
+    "58": "GetTrophyCount",
+    "59": "ModuleEnhanceCount",
+    "60": "ModuleRankupCount",
+    "61": "SchoolLevelEnhanceCount",
+    "62": "SpotDateCount",
+    "63": "BuyItemCount",
+    "64": "RegisterWishListCharacterCount",
+    "65": "JoinCircle",
+    "66": "SpecificLocationStageClear",
+    "67": "SpecificReachedRarityup",
+    "68": "SpecificGetCharacter",
+    "69": "SpecificGetMemory",
+    "70": "SpecificGetTrophy",
+    "71": "SpecificBuyItem",
+    "72": "SpecificPlayedQuestCount",
+    "73": "SpecificClearedQuestCount",
+    "74": "SpecificPlayedEventCount",
+    "75": "SpecificClearedEventCount",
+    "76": "BossKilledCount",
+    "77": "LevelLinkEnhanceCount",
+    "78": "LevelLinkCharacterSetCount",
+    "79": "GearCustomTryCount",
+    "80": "ConsumeItemCount",
+    "81": "MoveToCircle",
+    "82": "SendMessageCircleChat",
+    "83": "SupportCharacterSetCount",
+    "84": "SendFriendRequestToCircleMember",
+    "85": "ClearNthDayBeginnerMission",
+    "86": "SetFavoriteCharacter",
+    "87": "SetProfileIcon",
+    "88": "ChangeHomeSetting",
+    "89": "SetAnyTrophy",
+    "90": "ReachedTotalPower",
+    "91": "ReceiveVipWeeklyReward",
+    "92": "AcquireSpecificTeamCharacterCount",
+    "93": "EnhanceAnyTypeSchoolLevel",
+    "94": "EnhanceAnyAttributeSchoolLevel",
+    "95": "SpecificTeamReachedLevelAffectionLevelCount",
+    "96": "SpecificAnyQuestClear",
+    "97": "ReachedVipRankCount",
+    "98": "LoggedInOnceDay",
+    "99": "ReachedTotalMgBattlePoint",
+    "100": "SpecificPlayedMiniGameCount",
+    "101": "SpecificPlayedEventGroupCount",
+    "102": "MoveToScene"
+  },
+  "Assets.Api.Client.MissionPointTypes": {
+    "0": "Unknown",
+    "1": "DailyMission",
+    "2": "WeeklyMission",
+    "3": "EventGoalMission",
+    "4": "GradualMission"
+  },
+  "Assets.Api.Client.ModuleTypes": {
+    "0": "Unknown",
+    "1": "Hp",
+    "2": "Attack",
+    "3": "Defense"
+  },
+  "Assets.Api.Client.PartyBonusTypes": {
+    "0": "Unknown",
+    "1": "AttributeOrTeam",
+    "2": "Clever"
+  },
+  "Assets.Api.Client.PartyBonusValueTypes": {
+    "0": "Unknown",
+    "1": "HpMultiplier",
+    "2": "AttackMultiplier",
+    "3": "DefenseMultiplier",
+    "4": "AdditionalAp",
+    "5": "AdditionalPp",
+    "6": "CriticalDamageMultiplier",
+    "7": "DamageMultiplier"
+  },
+  "Assets.Api.Client.PartyTypes": {
+    "0": "Unknown",
+    "1": "ShowOff",
+    "2": "General",
+    "3": "MainQuest",
+    "4": "SimulationAll",
+    "5": "SimulationAggressive",
+    "6": "SimulationCute",
+    "7": "SimulationSmart",
+    "8": "SimulationShy",
+    "9": "Tactic",
+    "10": "EventQuest",
+    "12": "Challenge",
+    "13": "CircleBattle",
+    "14": "Maze",
+    "15": "MgBattle",
+    "16": "TotalWar",
+    "17": "GrandPrix",
+    "18": "CompositeTactic"
+  },
+  "Assets.Api.Client.PawnDataSources": {
+    "1": "Character",
+    "2": "Enemy"
+  },
+  "Assets.Api.Client.PawnMasterSources": {
+    "1": "CharacterMaster",
+    "2": "EnemyMaster"
+  },
+  "Assets.Api.Client.PawnMasterViewFlags": {
+    "0": "None",
+    "1": "IsDummy",
+    "2": "IsBoss"
+  },
+  "Assets.Api.Client.PawnsAreTargetedEventFlags": {
+    "0": "None",
+    "1": "IsConfused"
+  },
+  "Assets.Api.Client.PlatformCurrencies": {
+    "0": "Unknown",
+    "1": "DmmPoint",
+    "2": "JohrenCredit",
+    "3": "ECoin",
+    "4": "NutakuGold",
+    "5": "JPY",
+    "6": "USDCents"
+  },
+  "Assets.Api.Client.PlatformProductTypes": {
+    "0": "Unknown",
+    "1": "Gacha",
+    "2": "Shop",
+    "3": "Flash",
+    "4": "Subscription"
+  },
+  "Assets.Api.Client.ProcessAppStoreReceiptResults": {
+    "0": "Success",
+    "1": "CanNotStartPayment",
+    "2": "PaymentIsPending",
+    "3": "Failed",
+    "4": "CanNotCompletePayment",
+    "5": "CanNotAcknowledge",
+    "6": "TemporaryIssuesTryAgain",
+    "7": "AlreadyProcessed"
+  },
+  "Assets.Api.Client.ProcessGooglePlayReceiptResults": {
+    "0": "Success",
+    "1": "CanNotStartPayment",
+    "2": "PaymentIsPending",
+    "3": "Failed",
+    "4": "CanNotCompletePayment",
+    "5": "CanNotAcknowledge",
+    "6": "AlreadyProcessed"
+  },
+  "Assets.Api.Client.RankingAttributes": {
+    "1": "Aggressive",
+    "2": "Smart",
+    "3": "Shy",
+    "4": "Cute",
+    "5": "Comical",
+    "6": "Clever",
+    "99": "All"
+  },
+  "Assets.Api.Client.RankingGroupCategories": {
+    "1": "AllCombatPower",
+    "2": "MainQuest",
+    "3": "Maze",
+    "4": "AttributeCombatPower",
+    "5": "Simulation",
+    "6": "Tactical",
+    "7": "UnexploredMaze",
+    "8": "CircleBattle",
+    "9": "MgBattle",
+    "10": "CompositeTactical",
+    "11": "PreFestivalMaze",
+    "12": "ZartumWar"
+  },
+  "Assets.Api.Client.RatingFlags": {
+    "0": "None",
+    "1": "ShowNormal",
+    "2": "ShowAdult"
+  },
+  "Assets.Api.Client.RecruitmentTypeTags": {
+    "0": "None",
+    "1": "AnyoneWelcome",
+    "2": "NewMemberWelcome",
+    "3": "PaidUserWelcome",
+    "4": "FreeToPlayWelcome",
+    "5": "FreeEntryExit",
+    "6": "CircleBattleParticipationWelcome"
+  },
+  "Assets.Api.Client.RelicCategories": {
+    "0": "Unknown",
+    "1": "Attack",
+    "2": "Defense",
+    "3": "Support",
+    "4": "Heal",
+    "5": "Debuff",
+    "6": "Reward",
+    "7": "Other"
+  },
+  "Assets.Api.Client.RelicFlags": {
+    "0": "None",
+    "1": "Hidden",
+    "2": "Unique",
+    "4": "Material"
+  },
+  "Assets.Api.Client.RelicRarities": {
+    "0": "Unknown",
+    "1": "N",
+    "2": "R",
+    "3": "Sr",
+    "4": "Ssr",
+    "5": "Ur",
+    "6": "Lr"
+  },
+  "Assets.Api.Client.ReportReasons": {
+    "0": "AbusiveLanguage",
+    "1": "InappropriateLanguage",
+    "2": "Spam"
+  },
+  "Assets.Api.Client.SceneBranchTypes": {
+    "0": "Unknown",
+    "1": "Normal",
+    "2": "Important",
+    "3": "Spot"
+  },
+  "Assets.Api.Client.SerialCodeUseResultStatuses": {
+    "0": "Success",
+    "1": "AlreadyUsed",
+    "2": "InvalidCode",
+    "3": "NotStartedYet",
+    "4": "Expired",
+    "5": "LotteryWon",
+    "6": "LotteryLost",
+    "7": "InvalidUserIdOrConfirmationCode",
+    "8": "UsageLimitExceeded"
+  },
+  "Assets.Api.Client.ShopProductCategories": {
+    "0": "Unknown",
+    "1": "None",
+    "2": "Beginner",
+    "3": "Event",
+    "4": "Daily",
+    "5": "Weekly",
+    "6": "Monthly",
+    "7": "QuestPass",
+    "8": "LoginPass",
+    "9": "Limitation",
+    "10": "Standard",
+    "11": "Gem",
+    "12": "RegistrationLimited"
+  },
+  "Assets.Api.Client.ShopProductFlags": {
+    "0": "None",
+    "1": "ShowHome",
+    "2": "DmmCampaign",
+    "4": "AppStoreCampaign",
+    "8": "GooglePlayCampaign"
+  },
+  "Assets.Api.Client.SignInProviders": {
+    "1": "DmmClient",
+    "2": "Apple",
+    "3": "Google"
+  },
+  "Assets.Api.Client.SkillEffectTypes": {
+    "1": "Damage",
+    "2": "Heal",
+    "3": "StatusMaxHp",
+    "4": "StatusAttack",
+    "5": "StatusDefense",
+    "6": "StatusSpeed",
+    "7": "StatusCriticalChance",
+    "8": "StatusMaxAp",
+    "9": "StatusMaxPp",
+    "10": "ModifyAp",
+    "11": "ModifyPp",
+    "12": "Poison",
+    "13": "Conflagration",
+    "14": "CriticalBonusModification",
+    "15": "AttributeAttack",
+    "16": "AttributeDefense",
+    "17": "ReceivedDamage",
+    "18": "Guard",
+    "19": "RemoveAura",
+    "20": "Intercept",
+    "21": "Evade",
+    "22": "Shield",
+    "23": "DealtDamage",
+    "24": "ModifyEp",
+    "25": "HealOverTime",
+    "26": "ReceivedHealing",
+    "27": "DamageSpecial",
+    "28": "ServerScriptInstant",
+    "29": "ServerScriptAura",
+    "30": "CheatDeath",
+    "31": "SureHit",
+    "32": "Knockout",
+    "33": "Freeze",
+    "34": "EnchantDamage",
+    "35": "EnchantAttack",
+    "36": "PenetrateDefense",
+    "37": "BlockAuras",
+    "38": "BlockEvade",
+    "39": "BlockSpecificAura",
+    "40": "ModifySkillPower",
+    "41": "Mark",
+    "42": "ModifyCooldown",
+    "43": "DamageOverTime",
+    "44": "DamageLink",
+    "45": "ModifyEpMultiplier",
+    "46": "Blur",
+    "47": "Darkness",
+    "48": "Confusion",
+    "49": "HealLink",
+    "50": "Bewitchment",
+    "51": "HealSpecial",
+    "52": "InstantDeath",
+    "53": "ShieldReceivedDamage"
+  },
+  "Assets.Api.Client.SkillFeatures": {
+    "0": "None",
+    "1": "DoesNotTriggerProtection",
+    "2": "IgnoresGuard",
+    "4": "HasExecutionRestriction",
+    "8": "PreemptiveAttack",
+    "16": "SureHit",
+    "32": "RequiresCharging",
+    "64": "PenetratesDefense",
+    "128": "ExecutedOncePerBattle"
+  },
+  "Assets.Api.Client.SkillKinds": {
+    "1": "Attack",
+    "2": "Support",
+    "3": "Interference",
+    "4": "Recovery"
+  },
+  "Assets.Api.Client.SkillTriggerTimings": {
+    "1": "BattleStart",
+    "2": "WaveStart",
+    "3": "WaveEnd",
+    "4": "TurnStart",
+    "5": "TurnEnd",
+    "6": "BeforeSkillUse",
+    "7": "AfterSkillUse",
+    "8": "BeforeSkillEffectsApply",
+    "9": "PawnDied",
+    "10": "PawnReceivedDamage",
+    "11": "BattleEnd",
+    "12": "PawnReceivedHealing",
+    "13": "PawnReceivedAura",
+    "14": "PawnCausedCritical",
+    "15": "PawnReceivedDamageCumulative",
+    "16": "PawnReceivedEffect",
+    "17": "AfterSkillStartedCharging",
+    "18": "PawnReceivedCritical"
+  },
+  "Assets.Api.Client.SkillTypes": {
+    "1": "Active",
+    "2": "Passive",
+    "3": "Extra"
+  },
+  "Assets.Api.Client.SnsAccountTypes": {
+    "1": "Character",
+    "2": "User",
+    "3": "Company"
+  },
+  "Assets.Api.Client.StatusGradeTypes": {
+    "1": "D",
+    "2": "C",
+    "3": "B",
+    "4": "A",
+    "5": "S"
+  },
+  "Assets.Api.Client.SteamworksPaymentResults": {
+    "0": "Success",
+    "1": "NotASteamUser",
+    "2": "CanNotStartPayment",
+    "3": "InternalError",
+    "4": "FailedTryAgainLater",
+    "5": "CannotProceedFinalizeFirst"
+  },
+  "Assets.Api.Client.SubscriptionRewardTypes": {
+    "0": "None",
+    "1": "OnlyOnceReward",
+    "2": "DailyReward",
+    "3": "AdditionalPerks"
+  },
+  "Assets.Api.Client.TacticDifficultLevels": {
+    "1": "Normal",
+    "2": "Hard",
+    "3": "Expert",
+    "4": "Legend",
+    "5": "Endless"
+  },
+  "Assets.Api.Client.TacticDrawFlags": {
+    "0": "None",
+    "1": "RankIn",
+    "2": "EnemyLevelUpFirst",
+    "4": "EnemyLevelUpSecond",
+    "8": "EnemyLevelUpThird",
+    "16": "EnemyLevelUpFourth"
+  },
+  "Assets.Api.Client.TalkSpeakerTypes": {
+    "1": "Player",
+    "2": "Character"
+  },
+  "Assets.Api.Client.Teams": {
+    "1": "Player",
+    "2": "Enemy"
+  },
+  "Assets.Api.Client.ThingTypes": {
+    "0": "Unknown",
+    "1": "Item",
+    "2": "Character",
+    "3": "ThumbnailFrame",
+    "4": "Trophy",
+    "5": "Money",
+    "6": "FreeGem",
+    "7": "PlayerRankPoint",
+    "8": "Memory",
+    "9": "HomeSoundtrack",
+    "10": "MissionPoint",
+    "11": "MiningLevelPoint",
+    "12": "PaidGem",
+    "13": "CircleRankPoint",
+    "14": "CircleThumbnailIcon",
+    "15": "LocationUnlockPoint",
+    "16": "PlayerThumbnail",
+    "17": "SdCharacter"
+  },
+  "Assets.Api.Client.TimelineTypes": {
+    "1": "MainQuest",
+    "2": "Event",
+    "3": "Company",
+    "4": "Character"
+  },
+  "Assets.Api.Client.TotalWarTypes": {
+    "1": "School",
+    "2": "Zartum"
+  },
+  "Assets.Api.Client.TrophyIllustrationTypes": {
+    "1": "Default",
+    "2": "Character",
+    "3": "Item",
+    "4": "Attribute"
+  },
+  "Assets.Api.Client.TrophyTypes": {
+    "1": "Character",
+    "2": "Achievement",
+    "3": "Event"
+  },
+  "Assets.Api.Client.TutorialCategories": {
+    "1": "First",
+    "2": "Spot",
+    "3": "Maze",
+    "4": "Volunteer",
+    "5": "Simulation",
+    "6": "SchoolLevel",
+    "7": "Cirle",
+    "8": "SchoolTactic",
+    "9": "ModuleGear",
+    "10": "FreeTutorial"
+  },
+  "Assets.Api.Client.TutorialDetailClearConditions": {
+    "1": "BattleVictory",
+    "2": "BattleDefeat",
+    "3": "AffectionLevelUp",
+    "4": "LevelUp",
+    "5": "BulkLevelUp",
+    "6": "OverLimit"
+  },
+  "Assets.Api.Client.TutorialHelpTypes": {
+    "1": "Mining",
+    "2": "LEvelLink"
+  },
+  "Assets.Api.Client.TutorialStageTypes": {
+    "1": "Birthday",
+    "2": "Episode0_1",
+    "3": "Episode0_2",
+    "4": "BattleExSkill",
+    "5": "Episode0_3",
+    "6": "BattlePositionChange",
+    "7": "Episode0_4",
+    "8": "Episode0_5",
+    "9": "Gacha",
+    "10": "BattlePassiveSkill",
+    "11": "Episode0_6",
+    "12": "ChapterRelease",
+    "13": "AffectionIntro",
+    "14": "AffectionEnhance",
+    "15": "AffectionTweety",
+    "16": "EpisodeMeru",
+    "17": "AffectionTalk",
+    "18": "Episode1_1",
+    "19": "Battle1_1",
+    "20": "Battle1_2",
+    "21": "MiningIntro",
+    "22": "StyleLevelUp",
+    "23": "StyleBulkLevelUp",
+    "24": "Battle1_3",
+    "25": "Battle1_4",
+    "26": "Battle1_5",
+    "27": "BattleBoss",
+    "28": "CharacterLimitBreak",
+    "29": "BattleBossVictory",
+    "30": "ShopLimitedPoduct",
+    "31": "ShopDailyProduct",
+    "32": "BeginnerMissions",
+    "33": "QuserPreparation",
+    "34": "Mining",
+    "35": "LevelUp",
+    "36": "LimitBreak",
+    "37": "TuneUp",
+    "38": "CharaDetailLongTap",
+    "39": "MomeryRelease",
+    "40": "MemorySet",
+    "41": "BattleMaze",
+    "42": "Circle",
+    "43": "CircleBattle",
+    "44": "SchoolTactic",
+    "45": "BattleSimulate",
+    "46": "SchoolLevel",
+    "47": "LevelLink",
+    "48": "CircleJoined",
+    "49": "Challenge",
+    "50": "NewStory",
+    "51": "CharaDetailFeature",
+    "52": "Module",
+    "53": "Skill",
+    "54": "OverLimit",
+    "55": "MgBattleTop",
+    "56": "MgBattleSelector",
+    "57": "MazeUnexploredTop",
+    "58": "MazeItemSelection",
+    "59": "MazeUseItem",
+    "60": "MazeCraft",
+    "61": "SupportCharacter",
+    "62": "SchoolWarsTop",
+    "63": "SchoolWarsPreparation",
+    "64": "GrandPrixParticipant",
+    "65": "GrandPrixSpectator",
+    "66": "GrandPrixPartyEdit",
+    "67": "GrandPrixProfile",
+    "68": "GrandPrixParticipantV2",
+    "69": "CompositeTactic",
+    "70": "PreFestivalMaze",
+    "71": "ZartumWarTopPhase",
+    "72": "ZartumWarTopBoss",
+    "73": "ZartumWarPreparationPhase",
+    "74": "ZartumWarPreparationBoss",
+    "75": "GrandPrixOrganization",
+    "76": "GrandPrixProfileV2",
+    "77": "GrandPrixParticipantV3",
+    "78": "GrandPrixSpectatorV3",
+    "79": "CircleBattleSecondHalf",
+    "80": "CircleBattleAssist"
+  },
+  "Assets.Api.Client.TypeEquipmentRarities": {
+    "0": "Unknown",
+    "1": "N",
+    "2": "R",
+    "3": "Sr",
+    "4": "Ssr",
+    "5": "Ur",
+    "6": "Lr"
+  },
+  "Assets.Api.Client.TypeEquipmentTypes": {
+    "1": "Generator",
+    "2": "Radiator",
+    "3": "Reactor",
+    "4": "Booster"
+  },
+  "Assets.Api.Client.UnlockFunctionTriggerType": {
+    "1": "ClearLocationNode",
+    "2": "ClearMazeFloor",
+    "3": "CharacterLevelOver",
+    "4": "UserRankUp",
+    "5": "GachaRollCount",
+    "6": "GetItem",
+    "7": "ClearNormalLocationNode",
+    "8": "TacticScoreOver",
+    "9": "TacticDifficultyOver",
+    "10": "ClearMazeFloorAndDate"
+  },
+  "Assets.Api.Client.UnlockFunctionTypes": {
+    "1": "BattleSimulator",
+    "2": "AttributeBattleSimulator",
+    "3": "Maze",
+    "4": "Tactic",
+    "5": "Volunteer",
+    "6": "SchoolLevel",
+    "7": "DifficultTypeEquipment",
+    "8": "Circle",
+    "9": "OverLimit",
+    "10": "WishList",
+    "11": "GearCustom",
+    "12": "MainQuestHard",
+    "13": "Spot",
+    "14": "BattleSkip",
+    "15": "LevelLink",
+    "16": "Module",
+    "17": "QuestPreparation",
+    "18": "Formation",
+    "19": "Mining",
+    "20": "VipRank",
+    "21": "Detail",
+    "22": "RarityUp",
+    "23": "SkillEnhance",
+    "24": "Affection",
+    "25": "SevenDayMission",
+    "26": "CircleBattle",
+    "27": "PartyMemory1",
+    "28": "PartyMemory2",
+    "29": "PartyMemory3",
+    "30": "PartyMemory4",
+    "31": "PartyMemory5",
+    "32": "PartyMemory6",
+    "33": "BattleSpeed",
+    "34": "BattleCameraViewChange",
+    "35": "BattleCokpitViewChange",
+    "36": "Event",
+    "37": "MgBattle",
+    "38": "MazeUnexplored",
+    "39": "GrandPrix",
+    "40": "TacticFirstSkip",
+    "41": "CompositeTactic",
+    "42": "PreFestivalMaze"
+  },
+  "Assets.Api.Client.UnlockFunctionViewPhases": {
+    "0": "None",
+    "1": "Notification",
+    "2": "OpenViewed"
+  },
+  "Assets.Api.Client.ValueInterpolationModes": {
+    "1": "Fixed",
+    "2": "Linear",
+    "3": "Stepped"
+  },
+  "Assets.Api.Client.VictoryConditions": {
+    "0": "None",
+    "1": "EnemyAnnihilated",
+    "2": "PlayerAnnihilated",
+    "3": "PawnKilled",
+    "4": "TurnElapsed",
+    "5": "TimedAnnihilationOrHpComparison"
+  },
+  "Assets.Api.Client.WorldGroupViewTypes": {
+    "1": "New",
+    "2": "Belong",
+    "3": "All"
+  },
+  "Assets.Api.Client.WorldViewType": {
+    "1": "New",
+    "2": "Belong",
+    "3": "All"
+  }
+}

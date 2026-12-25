@@ -1,0 +1,578 @@
+[
+  {
+    "Id": 100301,
+    "Name": "ONE FOR ALL",
+    "Description": "Meru: Sirius Sugar's Ace's Exclusive OS.",
+    "AssetId": "100301"
+  },
+  {
+    "Id": 100302,
+    "Name": "Test Pilot Suit",
+    "Description": "Meru: Blue Sky Spinner's Exclusive OS.",
+    "AssetId": "100302"
+  },
+  {
+    "Id": 100303,
+    "Name": "Silence and Moonlight",
+    "Description": "Exclusive OS for Meru Momozono \"Feelings Walking Side-by-Side\".",
+    "AssetId": "100303"
+  },
+  {
+    "Id": 101301,
+    "Name": "Gear",
+    "Description": "Nanairo: Versatile Leader's Exclusive OS.",
+    "AssetId": "101301"
+  },
+  {
+    "Id": 101302,
+    "Name": "A Single Photograph",
+    "Description": "Dedicated OS for Nanasai Narutaki \"Rainbow Command Ruling the Skies\".",
+    "AssetId": "101302"
+  },
+  {
+    "Id": 102301,
+    "Name": "Fieldwork",
+    "Description": "Chiyuru: Maze Enthusiast's Exclusive OS.",
+    "AssetId": "102301"
+  },
+  {
+    "Id": 102302,
+    "Name": "Finely-Made Mochi",
+    "Description": "Chiyuru: New Year's Maze Expert's Exclusive OS.",
+    "AssetId": "102302"
+  },
+  {
+    "Id": 102303,
+    "Name": "Databank",
+    "Description": "Dedicated OS for Chiyuru Tsukagase \"Inquisitive Lore Flashing in the Sky\".",
+    "AssetId": "102303"
+  },
+  {
+    "Id": 103301,
+    "Name": "BLACK GOLD",
+    "Description": "Rami: Fierce Competitor's Exclusive OS.",
+    "AssetId": "103301"
+  },
+  {
+    "Id": 103302,
+    "Name": "Lucky Fortune Slip",
+    "Description": "Rami: New Year's Lucky Charm's Exclusive OS.",
+    "AssetId": "103302"
+  },
+  {
+    "Id": 103303,
+    "Name": "Charm Hair Ornament",
+    "Description": "Dedicated OS for Rami Kuchiba \"Indomitable Wings Soaring the Sky\".",
+    "AssetId": "103303"
+  },
+  {
+    "Id": 104301,
+    "Name": "777",
+    "Description": "Shirona: Pristine Good Fortune's Exclusive OS.",
+    "AssetId": "104301"
+  },
+  {
+    "Id": 104302,
+    "Name": "Mark of Confidence",
+    "Description": "Shirona: Radiant Ray of Hope's Exclusive OS.",
+    "AssetId": "104302"
+  },
+  {
+    "Id": 105301,
+    "Name": "My Pet",
+    "Description": "Aoi: Strict Disciplinarian's Exclusive OS.",
+    "AssetId": "105301"
+  },
+  {
+    "Id": 105302,
+    "Name": "Mature Dress",
+    "Description": "Dedicated OS for Aoi Ikoma \"Graceful Flower of Order\".",
+    "AssetId": "105302"
+  },
+  {
+    "Id": 106301,
+    "Name": "Dream Sheep",
+    "Description": "Uruu: Hoping for Compliments's Exclusive OS.",
+    "AssetId": "106301"
+  },
+  {
+    "Id": 106302,
+    "Name": "Heart-Pounding Banana Boat",
+    "Description": "Dedicated OS for Uruu Haze [Summer-Hued Shy Girl].",
+    "AssetId": "106302"
+  },
+  {
+    "Id": 107301,
+    "Name": "WeekS",
+    "Description": "Senka: Cutthroat Strategist's Exclusive OS.",
+    "AssetId": "107301"
+  },
+  {
+    "Id": 107302,
+    "Name": "Final Christmas Cake",
+    "Description": "Senka: Christmas Strategist's Exclusive OS.",
+    "AssetId": "107301"
+  },
+  {
+    "Id": 108301,
+    "Name": "devidevi",
+    "Description": "Kurara: Forthright Tsundere's Exclusive OS.",
+    "AssetId": "108301"
+  },
+  {
+    "Id": 108302,
+    "Name": "Holiday Cookie Tin",
+    "Description": "Kurara: Christmas Singer's Exclusive OS.",
+    "AssetId": "108301"
+  },
+  {
+    "Id": 109301,
+    "Name": "Executive",
+    "Description": "Maia: Gentle Slacker's Exclusive OS.",
+    "AssetId": "109301"
+  },
+  {
+    "Id": 109302,
+    "Name": "Shall We Dance",
+    "Description": "Dedicated OS for Maia Yunagi \"Slumbering Socialite\".",
+    "AssetId": "109302"
+  },
+  {
+    "Id": 110301,
+    "Name": "Darkness Footprints",
+    "Description": "Julia: Hedonistic Wild Card's Exclusive OS.",
+    "AssetId": "110301"
+  },
+  {
+    "Id": 110302,
+    "Name": "Twilight Duck",
+    "Description": "Julia: Naughty in Yukata's Exclusive OS.",
+    "AssetId": "110302"
+  },
+  {
+    "Id": 110303,
+    "Name": "Joker",
+    "Description": "Dedicated OS for Yulia Barnes \"Freely Sparkling Joker Card\".",
+    "AssetId": "110303"
+  },
+  {
+    "Id": 111301,
+    "Name": "ChaosShock",
+    "Description": "Liu: Architect of Chaos's Exclusive OS.",
+    "AssetId": "111301"
+  },
+  {
+    "Id": 111302,
+    "Name": "Full House",
+    "Description": "Liu: Shy Casino Bunny's Exclusive OS.",
+    "AssetId": "111302"
+  },
+  {
+    "Id": 112301,
+    "Name": "Farce",
+    "Description": "Saya: Secretly Yearning Lady's Exclusive OS.",
+    "AssetId": "112301"
+  },
+  {
+    "Id": 112302,
+    "Name": "ALL IN",
+    "Description": "Saya: Bunny in Heat's Exclusive OS.",
+    "AssetId": "112302"
+  },
+  {
+    "Id": 113301,
+    "Name": "HoloCoat",
+    "Description": "Fee: Empty Actress's Exclusive OS.",
+    "AssetId": "113301"
+  },
+  {
+    "Id": 113302,
+    "Name": "Full Moon",
+    "Description": "Fee: Shy and Steamy's Exclusive OS.",
+    "AssetId": "113302"
+  },
+  {
+    "Id": 113303,
+    "Name": "Passion-Bound Headband",
+    "Description": "Exclusive OS for Fee Drese: Enthusiastic Executive Member.",
+    "AssetId": "113303"
+  },
+  {
+    "Id": 114301,
+    "Name": "Chains of Love",
+    "Description": "Anis: Love-Hungry Tease's Exclusive OS.",
+    "AssetId": "114301"
+  },
+  {
+    "Id": 114302,
+    "Name": "Little Devil's Water Gun",
+    "Description": "Dedicated OS for Anise Bennett [Seaside Sweet Devil].",
+    "AssetId": "114302"
+  },
+  {
+    "Id": 115301,
+    "Name": "Scarlet Wolf",
+    "Description": "Hiiro: Scarlet Lone Wolf's Exclusive OS.",
+    "AssetId": "115301"
+  },
+  {
+    "Id": 115302,
+    "Name": "Father's Wish",
+    "Description": "Dedicated OS for Hiiro Sakakino \"Sprinting Lone Wolf of Freedom\".",
+    "AssetId": "115302"
+  },
+  {
+    "Id": 116301,
+    "Name": "Flu-T",
+    "Description": "Flute: Gyaru Influencer's Exclusive OS.",
+    "AssetId": "116301"
+  },
+  {
+    "Id": 116302,
+    "Name": "#VampiGal",
+    "Description": "Flute: #CuteVampireStreamer's Exclusive OS.",
+    "AssetId": "116302"
+  },
+  {
+    "Id": 116303,
+    "Name": "Bright Red Ribbon",
+    "Description": "Exclusive OS for Flute Melville \"#Hype Christmas Santa Gyaru\".",
+    "AssetId": "116303"
+  },
+  {
+    "Id": 117301,
+    "Name": "bUGbITE",
+    "Description": "Evi: Genius Hacker's Exclusive OS.",
+    "AssetId": "117301"
+  },
+  {
+    "Id": 117302,
+    "Name": "Talisman Network",
+    "Description": "Evi: Jiangshi Hacker's Exclusive OS.",
+    "AssetId": "117301"
+  },
+  {
+    "Id": 117303,
+    "Name": "Sports Drink",
+    "Description": "Exclusive OS for Evi Leenhardt: Ideal-Seeking Executive Member.",
+    "AssetId": "117303"
+  },
+  {
+    "Id": 118301,
+    "Name": "Vivace",
+    "Description": "Sienna: Former Diva's Exclusive OS.",
+    "AssetId": "118301"
+  },
+  {
+    "Id": 118302,
+    "Name": "Calma",
+    "Description": "Sienna: Serene Diva's Exclusive OS.",
+    "AssetId": "118302"
+  },
+  {
+    "Id": 119301,
+    "Name": "ACT BOLDLY",
+    "Description": "Layla: Fighting Entrepreneur's Exclusive OS.",
+    "AssetId": "119301"
+  },
+  {
+    "Id": 119302,
+    "Name": "Stethoscope & First-Aid Kit",
+    "Description": "Dedicated OS for Layla Jenkins \"Savvy Angel Nurse\".",
+    "AssetId": "119302"
+  },
+  {
+    "Id": 120301,
+    "Name": "Eternal Expertise",
+    "Description": "Rosie: Fantasy Sculptor's Exclusive OS.",
+    "AssetId": "120301"
+  },
+  {
+    "Id": 120302,
+    "Name": "Coffee & Donuts",
+    "Description": "Dedicated OS for Rosie Hughes \"Bewitching Promo Girl\".",
+    "AssetId": "120302"
+  },
+  {
+    "Id": 121301,
+    "Name": "Noblesse Oblige",
+    "Description": "Dorothea: Noble Grace's Exclusive OS.",
+    "AssetId": "121301"
+  },
+  {
+    "Id": 121302,
+    "Name": "XL Ramen",
+    "Description": "Dorothea: Herald of a New Era's Exclusive OS.",
+    "AssetId": "121302"
+  },
+  {
+    "Id": 122301,
+    "Name": "Secret of the Arcane",
+    "Description": "Dedicated OS for Miriam Hayward \"High-Spirited Archmage\".",
+    "AssetId": "122301"
+  },
+  {
+    "Id": 123301,
+    "Name": "Sage's Will",
+    "Description": "Dedicated OS for Harriet Mills \"Sharp-Tongued Grand Sage\".",
+    "AssetId": "123301"
+  },
+  {
+    "Id": 124301,
+    "Name": "Knight's Oath",
+    "Description": "Dedicated OS for Kate Fournier \"Timid Paladin\".",
+    "AssetId": "124301"
+  },
+  {
+    "Id": 125301,
+    "Name": "Polar Bear Cap",
+    "Description": "Julie: Snowy Mountain Girl's Exclusive OS.",
+    "AssetId": "125301"
+  },
+  {
+    "Id": 126301,
+    "Name": "Alpine Boots",
+    "Description": "Laura: Mountain Guardian's Exclusive OS.",
+    "AssetId": "126301"
+  },
+  {
+    "Id": 127301,
+    "Name": "Stoic Drive",
+    "Description": "Shinka: Sports Fest Supporter's Exclusive OS.",
+    "AssetId": "127301"
+  },
+  {
+    "Id": 128301,
+    "Name": "Rampage",
+    "Description": "Noelle: Sports Fest Hooligan's Exclusive OS.",
+    "AssetId": "128301"
+  },
+  {
+    "Id": 129301,
+    "Name": "Lakeside Sheperd",
+    "Description": "Lucie: Guard Dog Maid's Exclusive OS.",
+    "AssetId": "129301"
+  },
+  {
+    "Id": 129302,
+    "Name": "Sitting Confidently",
+    "Description": "Lucie: Close Companion's Exclusive OS.",
+    "AssetId": "129302"
+  },
+  {
+    "Id": 130301,
+    "Name": "Heroic Drive",
+    "Description": "Lilly: Hero of Justice's Exclusive OS.",
+    "AssetId": "130301"
+  },
+  {
+    "Id": 130302,
+    "Name": "Brave Hero",
+    "Description": "Lilly: Heroic Singer's Exclusive OS.",
+    "AssetId": "130302"
+  },
+  {
+    "Id": 131301,
+    "Name": "Dancing Fortune",
+    "Description": "Jiang: Committee Strategist's Exclusive OS.",
+    "AssetId": "131301"
+  },
+  {
+    "Id": 131302,
+    "Name": "Melting Popsicle",
+    "Description": "Dedicated OS for Jiang Xiaohua \"Beachside Schemer\".",
+    "AssetId": "131302"
+  },
+  {
+    "Id": 132301,
+    "Name": "Santa Bunny",
+    "Description": "Sumika: True Childhood Friend's Exclusive OS.",
+    "AssetId": "132301"
+  },
+  {
+    "Id": 133301,
+    "Name": "Blade's Guard",
+    "Description": "Meiya: Fated Swordsmaiden's Exclusive OS.",
+    "AssetId": "133301"
+  },
+  {
+    "Id": 134301,
+    "Name": "Saintpaulia",
+    "Description": "Miki: Peerless Sharpshooter's Exclusive OS.",
+    "AssetId": "134301"
+  },
+  {
+    "Id": 135301,
+    "Name": "Choppy",
+    "Description": "Chizuru: Domestic Leader's Exclusive OS.",
+    "AssetId": "135301"
+  },
+  {
+    "Id": 136301,
+    "Name": "87-Type Army Boots",
+    "Description": "Mikoto: Natural Born Survivor's Exclusive OS.",
+    "AssetId": "136301"
+  },
+  {
+    "Id": 137301,
+    "Name": "Lunch Together",
+    "Description": "Kei: Innocent Jackknife's Exclusive OS.",
+    "AssetId": "137301"
+  },
+  {
+    "Id": 138301,
+    "Name": "Catwalk",
+    "Description": "Reivel: Noble Runway Model's Exclusive OS.",
+    "AssetId": "138301"
+  },
+  {
+    "Id": 139301,
+    "Name": "Sweets Box",
+    "Description": "Luna: Smart and Hungry's Exclusive OS.",
+    "AssetId": "139301"
+  },
+  {
+    "Id": 140301,
+    "Name": "Mr. Bear",
+    "Description": "Lydia: Pure-Hearted Genius's Exclusive OS.",
+    "AssetId": "140301"
+  },
+  {
+    "Id": 140302,
+    "Name": "Fluffy Pudding Shaved Ice",
+    "Description": "Dedicated OS for Lydia Eldridge \"Helping Stroll in Summer\".",
+    "AssetId": "140302"
+  },
+  {
+    "Id": 141301,
+    "Name": "Loose Order",
+    "Description": "Carina: Gyaru Vice Chair's Exclusive OS.",
+    "AssetId": "141301"
+  },
+  {
+    "Id": 141302,
+    "Name": "Winter Illumination",
+    "Description": "Exclusive OS for Carina Gentile \"Downer Santa Gyaru\".",
+    "AssetId": "141302"
+  },
+  {
+    "Id": 142301,
+    "Name": "Bumbling Order",
+    "Description": "Mao: Bumbling Chairwoman's Exclusive OS.",
+    "AssetId": "142301"
+  },
+  {
+    "Id": 142302,
+    "Name": "Slimy Octopus",
+    "Description": "Dedicated OS for Mao Ooga \"Midsummer Chief Prefect\".",
+    "AssetId": "142302"
+  },
+  {
+    "Id": 143301,
+    "Name": "Grizzly Moon",
+    "Description": "Olga: Steely Veteran Mother's Exclusive OS.",
+    "AssetId": "143301"
+  },
+  {
+    "Id": 143302,
+    "Name": "Night Sky and Bath",
+    "Description": "Exclusive OS for Olga Volkova [Loving Mother of the Steamy Hot Springs].",
+    "AssetId": "143302"
+  },
+  {
+    "Id": 144301,
+    "Name": "Little Bear Notepad",
+    "Description": "Nadja: Dazzling Prodigy's Exclusive OS.",
+    "AssetId": "144301"
+  },
+  {
+    "Id": 145301,
+    "Name": "Hot Drink with Marshmallows",
+    "Description": "Dedicated OS for Elena Pastelkova \"Heart-Attuned Life of the Party\".",
+    "AssetId": "145301"
+  },
+  {
+    "Id": 145302,
+    "Name": "Sauna and Yukata",
+    "Description": "Exclusive OS for Elena Pastelkova [Refreshed Hard Worker].",
+    "AssetId": "145302"
+  },
+  {
+    "Id": 146301,
+    "Name": "Noja-Noja",
+    "Description": "Dedicated OS for Tatyana Drozdova \"Sage of Deep Insight\".",
+    "AssetId": "146301"
+  },
+  {
+    "Id": 147301,
+    "Name": "Alter Ego",
+    "Description": "Dedicated OS for Nina Mishina \"Twin-Winged Frontrunners\".",
+    "AssetId": "147301"
+  },
+  {
+    "Id": 148301,
+    "Name": "Crimson Flame & White Spirit",
+    "Description": "Dedicated OS for Yui Takamura \"Next Head of the Takamura Clan\".",
+    "AssetId": "148301"
+  },
+  {
+    "Id": 149301,
+    "Name": "Kukri Knife",
+    "Description": "Dedicated OS for Tarisa Manandal \"Innocent Troublemaker\".",
+    "AssetId": "149301"
+  },
+  {
+    "Id": 150301,
+    "Name": "Goddess Statue",
+    "Description": "Dedicated OS for Stella Bremer \"Statue Beauty\".",
+    "AssetId": "150301"
+  },
+  {
+    "Id": 152301,
+    "Name": "Hair Ornament Bell",
+    "Description": "Exclusive OS for Cui Yifei \"Bao-Feng Squad Leader\".",
+    "AssetId": "152301"
+  },
+  {
+    "Id": 153301,
+    "Name": "Fine Vodka",
+    "Description": "Exclusive OS for Ficarzia Ratrowa \"Ice Witch\".",
+    "AssetId": "153301"
+  },
+  {
+    "Id": 154301,
+    "Name": "Severed Chains",
+    "Description": "Kotoha: Rebel vs. the World's Exclusive OS.",
+    "AssetId": "154301"
+  },
+  {
+    "Id": 154302,
+    "Name": "Libera Nox",
+    "Description": "Exclusive OS for Kotoha \"A New Tomorrow Ahead\".",
+    "AssetId": "154302"
+  },
+  {
+    "Id": 162301,
+    "Name": "Game Over",
+    "Description": "Exclusive OS for Liliya Oriens \"Saint of the Holy Divine Realm.\"",
+    "AssetId": "162301"
+  },
+  {
+    "Id": 163301,
+    "Name": "Yashima Martial Arts",
+    "Description": "Exclusive OS for Aya Monove \"Warrior of the Frontier Military Realm.\"",
+    "AssetId": "163301"
+  },
+  {
+    "Id": 500301,
+    "Name": "Strela",
+    "Description": "Dedicated OS for Olga & Nadja \"Intertwined Mother-Daughter Bond\".",
+    "AssetId": "500301"
+  },
+  {
+    "Id": 501301,
+    "Name": "Misha",
+    "Description": "Exclusive OS for Inia & Cryska \"Scarlet Twins\".",
+    "AssetId": "501301"
+  }
+]

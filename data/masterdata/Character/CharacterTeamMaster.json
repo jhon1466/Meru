@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 101,
+    "Name": "Sirius Sugar",
+    "Description": "Led by Nanairo. No one can beat them at friendship!",
+    "LogoAssetId": "10001",
+    "BackgroundAssetId": "30012",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 102,
+    "Name": "Colorful Bouquet",
+    "Description": "Led by Aoi. Excels at precise team tactics.",
+    "LogoAssetId": "10101",
+    "BackgroundAssetId": "30032",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 201,
+    "Name": "Chaos Maiden",
+    "Description": "A top team that reflects the leader Julia's personality.",
+    "LogoAssetId": "10202",
+    "BackgroundAssetId": "30062",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 202,
+    "Name": "InScarlet",
+    "Description": "A team made up solely of Hiiro under special permission.",
+    "LogoAssetId": "10302",
+    "BackgroundAssetId": "30082",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 301,
+    "Name": "Pyxis Ma Soeur",
+    "Description": "Led by Dorothea. Efficient teamwork is their strength.",
+    "LogoAssetId": "10403",
+    "BackgroundAssetId": "30092",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 401,
+    "Name": "Treble Quintet",
+    "Description": "Led by Flute. They all have talents outside of piloting.",
+    "LogoAssetId": "10504",
+    "BackgroundAssetId": "30112",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 402,
+    "Name": "Trinity Jewel",
+    "Description": "Led by Reivel. Only 3 members, but one of the strongest around.",
+    "LogoAssetId": "10804",
+    "BackgroundAssetId": "30112",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 501,
+    "Name": "Pre-Class A",
+    "Description": "A team from the Remedial Education Facility.",
+    "LogoAssetId": "10605",
+    "BackgroundAssetId": "30172",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 601,
+    "Name": "Krasna",
+    "Description": "Led by Olga. Said to be better-coordinated than the other teams.",
+    "LogoAssetId": "11100",
+    "BackgroundAssetId": "30322",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 701,
+    "Name": "Disciplinary Committee",
+    "Description": "Run by the Student Council. Has members from various schools.",
+    "LogoAssetId": "10700",
+    "BackgroundAssetId": "50012",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 801,
+    "Name": "Strangers I",
+    "Description": "Collab: Strangers I",
+    "LogoAssetId": "9001",
+    "BackgroundAssetId": "50022",
+    "LoggedInActivateMasterId": 1
+  },
+  {
+    "Id": 802,
+    "Name": "Strangers II",
+    "Description": "Collab: Strangers II",
+    "LogoAssetId": "9002",
+    "BackgroundAssetId": "50022",
+    "LoggedInActivateMasterId": 2
+  },
+  {
+    "Id": 803,
+    "Name": "The Manor's Favor",
+    "Description": "COLLAB“The Manor's Favor ”",
+    "LogoAssetId": "9003",
+    "BackgroundAssetId": "50022",
+    "LoggedInActivateMasterId": 3
+  },
+  {
+    "Id": 901,
+    "Name": "Stella Maris",
+    "Description": "A team of exchange students from the continent of Hidamari, led by Liliya. Dispatched by the off-island authority, the Crossworld Council.",
+    "LogoAssetId": "11511",
+    "BackgroundAssetId": "20112",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "Id": 1100,
+    "Name": "Labrys",
+    "Description": "Labrys",
+    "LogoAssetId": "11000",
+    "BackgroundAssetId": "80092",
+    "LoggedInActivateMasterId": null
+  }
+]

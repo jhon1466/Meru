@@ -1,0 +1,145 @@
+[
+  {
+    "Id": 1000,
+    "Title": "Prologue",
+    "SubTitle": "Prologue",
+    "Description": "In the Maze, Sirius Sugar finds a naked\nman being chased-- an encounter that\nchanges their fate.",
+    "Order": 1,
+    "BannerAssetId": "1000",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "15",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1001,
+    "Title": "Ch1",
+    "SubTitle": "The Birth of New Stars",
+    "Description": "Facing expulsion, Sirius Sugar challenges\na top team in a battle for their future.",
+    "Order": 2,
+    "BannerAssetId": "1001",
+    "BackgroundAssetType": 2,
+    "BackgroundAssetId": "10001",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1002,
+    "Title": "Ch2",
+    "SubTitle": "Deep in the Shadows",
+    "Description": "One crisis behind them, Sirius Sugar faces\nmoney trouble--and then, the unexpected…",
+    "Order": 3,
+    "BannerAssetId": "1002",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "100",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1003,
+    "Title": "Ch3",
+    "SubTitle": "New Light, Creeping Darkness",
+    "Description": "Their next challenge--training problem\ncadets, as a conspiracy unfolds around\nthem.",
+    "Order": 4,
+    "BannerAssetId": "1003",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "160",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1004,
+    "Title": "Ch4",
+    "SubTitle": "Branding Overdrive",
+    "Description": "Next, you lead Treble Quintet and take\non a project to evaluate a new MG\ngenerator.",
+    "Order": 5,
+    "BannerAssetId": "1004",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "450",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1005,
+    "Title": "Ch5",
+    "SubTitle": "Chaos Paradigm",
+    "Description": "After resolving the LOC incident, you are\nabducted by Chaos Maiden, now in a\nslump.",
+    "Order": 6,
+    "BannerAssetId": "1005",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "530",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1006,
+    "Title": "Ch6",
+    "SubTitle": "The White Lily Flag Blooms by Moonlight",
+    "Description": "You join Miriam's group and learn of Pyxis\nMa Soeur's disbandment and the new team\nArcturus.",
+    "Order": 7,
+    "BannerAssetId": "1006",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "630",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1007,
+    "Title": "Ch7",
+    "SubTitle": "Carved Anamnesis",
+    "Description": "The academy plans an op to arrest Labrys\nfor artificial Stampedes, and gives Sirius\nSugar new units.",
+    "Order": 8,
+    "BannerAssetId": "1007",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "765",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1008,
+    "Title": "Ch8",
+    "SubTitle": "Memory of a Deceived Star",
+    "Description": "Back from the brink, you and the others\nstrike back to free the Izanami-controlled\npilots.",
+    "Order": 9,
+    "BannerAssetId": "1008",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "820",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1009,
+    "Title": "Ch9",
+    "SubTitle": "ORACLE ZERO",
+    "Description": "Izanami's strategic mobile fortress Yatagarasu appears in Zorya School District. As Commanders fight to protect Zorya, five Tenkyu emerge—",
+    "Order": 10,
+    "BannerAssetId": "1009",
+    "BackgroundAssetType": 2,
+    "BackgroundAssetId": "10028",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1010,
+    "Title": "Ch10",
+    "SubTitle": "Will to Freedom",
+    "Description": "The truth Pico reveals shocks the group and restores the Commander's memories. The curtain rises on the final battle against Izanami—",
+    "Order": 11,
+    "BannerAssetId": "1010",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "1320",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1011,
+    "Title": "Epilogue",
+    "SubTitle": "If I Could Walk by Your Side",
+    "Description": "With the battle against Izanami over, a quiet peace has finally returned.\nThat's precisely why I must—\nI need to figure out where I truly belong.",
+    "Order": 12,
+    "BannerAssetId": "1011",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "1400",
+    "ChapterGroupCategoryMasterId": 1
+  },
+  {
+    "Id": 1012,
+    "Title": "Ch. 1",
+    "SubTitle": "First Contact",
+    "Description": "From the continent of \"Hidamari\" across the sea,\nfive girls—\"Stella Maris\"—have arrived on Zar'tum Island.\nWhat will this encounter bring to the island...?",
+    "Order": 1,
+    "BannerAssetId": "1012",
+    "BackgroundAssetType": 1,
+    "BackgroundAssetId": "1430",
+    "ChapterGroupCategoryMasterId": 2
+  }
+]

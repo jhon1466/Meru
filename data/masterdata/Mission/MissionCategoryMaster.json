@@ -1,0 +1,67 @@
+[
+  {
+    "Id": 1,
+    "Category": 1,
+    "NotificationTitle": "Daily Missions"
+  },
+  {
+    "Id": 2,
+    "Category": 2,
+    "NotificationTitle": "Daily Missions"
+  },
+  {
+    "Id": 3,
+    "Category": 3,
+    "NotificationTitle": "Weekly Missions"
+  },
+  {
+    "Id": 4,
+    "Category": 4,
+    "NotificationTitle": "Weekly Missions"
+  },
+  {
+    "Id": 5,
+    "Category": 5,
+    "NotificationTitle": "Achievement Missions"
+  },
+  {
+    "Id": 6,
+    "Category": 6,
+    "NotificationTitle": "Event Missions"
+  },
+  {
+    "Id": 7,
+    "Category": 11,
+    "NotificationTitle": "Event Missions"
+  },
+  {
+    "Id": 8,
+    "Category": 8,
+    "NotificationTitle": "Quest Pass Missions"
+  },
+  {
+    "Id": 9,
+    "Category": 9,
+    "NotificationTitle": "Group Missions"
+  },
+  {
+    "Id": 10,
+    "Category": 10,
+    "NotificationTitle": "Group Missions"
+  },
+  {
+    "Id": 11,
+    "Category": 12,
+    "NotificationTitle": "Campaign Missions"
+  },
+  {
+    "Id": 12,
+    "Category": 13,
+    "NotificationTitle": "Campaign Missions"
+  },
+  {
+    "Id": 13,
+    "Category": 7,
+    "NotificationTitle": "Event Missions"
+  }
+]

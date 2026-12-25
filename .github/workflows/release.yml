@@ -1,0 +1,44 @@
+# Every push to main builds the server, the game plugin and Meru GM Tools, and publishes them as the "latest" release.
+# The GM Tools of every player check that release (manifest.json) and install it by themselves.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-latest
+    env:
+      VERSION: 1.0.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: gm-tools/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: gm-tools/src-tauri
+      - name: Build
+        shell: pwsh
+        run: ./scripts/build-release.ps1 -Version $env:VERSION
+      - name: Publish
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v$env:VERSION" release/manifest.json release/meru-server-win-x64.zip release/Meru-GM-Tools.exe --title "Meru $env:VERSION" --notes "$(git log -1 --pretty=%s)" --latest

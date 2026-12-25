@@ -1,0 +1,3344 @@
+[
+  {
+    "Id": 1,
+    "EventGroupMasterId": null,
+    "Name": "Main Quest",
+    "Type": 1,
+    "StartDate": null,
+    "QuestCloseDate": null,
+    "EndDate": null,
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": null,
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2,
+    "EventGroupMasterId": null,
+    "Name": "Simulation Battle",
+    "Type": 2,
+    "StartDate": null,
+    "QuestCloseDate": null,
+    "EndDate": null,
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": null,
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 4,
+    "EventGroupMasterId": null,
+    "Name": "Exercises",
+    "Type": 3,
+    "StartDate": null,
+    "QuestCloseDate": null,
+    "EndDate": null,
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": null,
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1000,
+    "EventGroupMasterId": 1,
+    "Name": "Flawed Stars - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-09-05T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-09-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10010",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1001,
+    "EventGroupMasterId": 1,
+    "Name": "Flawed Stars - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-09-09T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-09-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1002,
+    "EventGroupMasterId": 3,
+    "Name": "Let's Go For It!! - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-09-30T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-20T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10080",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10023",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1003,
+    "EventGroupMasterId": 3,
+    "Name": "Let's Go For It!! - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-10-07T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-20T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10023",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1004,
+    "EventGroupMasterId": 5,
+    "Name": "Halloween Carnival - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-10-14T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-11-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10160",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10024",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1005,
+    "EventGroupMasterId": 5,
+    "Name": "Halloween Carnival - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-10-20T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-11-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10170",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10024",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1006,
+    "EventGroupMasterId": 7,
+    "Name": "Strangers I - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-12-01T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10150",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1007,
+    "EventGroupMasterId": 7,
+    "Name": "Strangers I - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-12-08T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10130",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1008,
+    "EventGroupMasterId": 10,
+    "Name": "Amatsu Chaos Hot Spring Tale - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-11-25T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-09T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-16T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10040",
+    "SpoilerAlertMasterId": 3,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10025",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1009,
+    "EventGroupMasterId": 10,
+    "Name": "Amatsu Chaos Hot Spring Tale - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-12-02T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-09T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-16T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10012",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10025",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1010,
+    "EventGroupMasterId": 11,
+    "Name": "Show in the Snow - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-12-09T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-23T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-30T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10190",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10026",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1011,
+    "EventGroupMasterId": 11,
+    "Name": "Show in the Snow - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2025-12-16T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-23T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-30T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10005",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10026",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1012,
+    "EventGroupMasterId": 15,
+    "Name": "New Year's Dream Soleil - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-01-01T00:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-13T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-20T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10240",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10027",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1013,
+    "EventGroupMasterId": 15,
+    "Name": "New Year's Dream Soleil - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-01-06T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-13T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-20T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10250",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10027",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1014,
+    "EventGroupMasterId": 16,
+    "Name": "Whiteout Escape - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-01-13T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-27T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-02-03T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10260",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10028",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1015,
+    "EventGroupMasterId": 16,
+    "Name": "Whiteout Escape - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-01-20T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-27T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-02-03T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10270",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10028",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1016,
+    "EventGroupMasterId": 20,
+    "Name": "Strangers II - 1/3",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-10T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10290",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1017,
+    "EventGroupMasterId": 20,
+    "Name": "Strangers II - 2/3",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-18T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10018",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1018,
+    "EventGroupMasterId": 20,
+    "Name": "Strangers II - 3/3",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-25T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10300",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1019,
+    "EventGroupMasterId": 23,
+    "Name": "Daybreak Frontier - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-03-24T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-07T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-14T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10350",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10006",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1020,
+    "EventGroupMasterId": 23,
+    "Name": "Daybreak Frontier - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-03-31T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-07T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-14T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10020",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10006",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1021,
+    "EventGroupMasterId": 25,
+    "Name": "Patrol Day - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-04-07T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-21T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-28T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10025",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10029",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1022,
+    "EventGroupMasterId": 25,
+    "Name": "Patrol Day - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-04-14T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-21T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-28T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10370",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10029",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1023,
+    "EventGroupMasterId": 27,
+    "Name": "Chaos at the Casino - 1/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-04-21T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-05T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-12T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10400",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10030",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1024,
+    "EventGroupMasterId": 27,
+    "Name": "Chaos at the Casino - 2/2",
+    "Type": 4,
+    "StartDate": [
+      "2026-04-28T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-05T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-12T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10410",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10030",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1025,
+    "EventGroupMasterId": 30,
+    "Name": "Kirarin Layers Festival - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-05-19T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-02T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-09T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10440",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10034",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1026,
+    "EventGroupMasterId": 30,
+    "Name": "Kirarin Layers Festival - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-05-26T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-02T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-09T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10450",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10034",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1027,
+    "EventGroupMasterId": 33,
+    "Name": "The Manor's Favor - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-06-02T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-23T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10026",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1028,
+    "EventGroupMasterId": 33,
+    "Name": "The Manor's Favor - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-06-09T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-23T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10520",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1029,
+    "EventGroupMasterId": 34,
+    "Name": "Bouquets and Serenades - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-06-16T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-30T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-07T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10560",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10036",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1030,
+    "EventGroupMasterId": 34,
+    "Name": "Bouquets and Serenades - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-06-23T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-30T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-07T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10570",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10036",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1031,
+    "EventGroupMasterId": 38,
+    "Name": "Spicy Reputation - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-07-14T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10590",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1032,
+    "EventGroupMasterId": 38,
+    "Name": "Spicy Reputation - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-07-21T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10600",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1033,
+    "EventGroupMasterId": 39,
+    "Name": "Splash! Water Sports Tournament - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-07-28T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-10T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-17T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10620",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1034,
+    "EventGroupMasterId": 39,
+    "Name": "Splash! Water Sports Tournament - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-04T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-10T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-17T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10630",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1035,
+    "EventGroupMasterId": 40,
+    "Name": "I can swim on my own",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-10T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10650",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1036,
+    "EventGroupMasterId": 42,
+    "Name": "WORKING!!!! - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-18T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10670",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10038",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1037,
+    "EventGroupMasterId": 42,
+    "Name": "WORKING!!!! - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-08-25T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10680",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10038",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1040,
+    "EventGroupMasterId": 48,
+    "Name": "MashupWars!! ~Inter-Campus Ball Tournament~ - First Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-11-02T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-19T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-11-26T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10850",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10043",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1041,
+    "EventGroupMasterId": 48,
+    "Name": "MashupWars!! ~Inter-Campus Ball Tournament~ - Second Half",
+    "Type": 4,
+    "StartDate": [
+      "2026-11-10T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-19T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-11-26T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10880",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10043",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1042,
+    "EventGroupMasterId": 51,
+    "Name": "Heart-Fluttering! Steamy Hot Spring -First Half-",
+    "Type": 4,
+    "StartDate": [
+      "2026-11-17T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10900",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10044",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1043,
+    "EventGroupMasterId": 51,
+    "Name": "Heart-Fluttering! Steamy Hot Spring -Second Half-",
+    "Type": 4,
+    "StartDate": [
+      "2026-11-24T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10910",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10044",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1044,
+    "EventGroupMasterId": 54,
+    "Name": "Operation: Xmas Solo Cheer Squad!☆彡 - First Half -",
+    "Type": 4,
+    "StartDate": [
+      "2026-12-15T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10820",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10046",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 1045,
+    "EventGroupMasterId": 54,
+    "Name": "Operation: Xmas Solo Cheer Squad!☆彡 - Second Half -",
+    "Type": 4,
+    "StartDate": [
+      "2026-12-22T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10840",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10046",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2000,
+    "EventGroupMasterId": 1,
+    "Name": "Meru Momozono",
+    "Type": 7,
+    "StartDate": [
+      "2025-09-07T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-13T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-09-16T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10010",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2001,
+    "EventGroupMasterId": 1,
+    "Name": "Jiang Xiaohua",
+    "Type": 7,
+    "StartDate": [
+      "2025-09-11T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-09-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2002,
+    "EventGroupMasterId": 3,
+    "Name": "Noelle Arouet",
+    "Type": 7,
+    "StartDate": [
+      "2025-10-02T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-07T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-14T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10080",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10023",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2003,
+    "EventGroupMasterId": 3,
+    "Name": "Shinka Himukai",
+    "Type": 7,
+    "StartDate": [
+      "2025-10-09T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-20T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10023",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2004,
+    "EventGroupMasterId": 5,
+    "Name": "Flute Melville",
+    "Type": 7,
+    "StartDate": [
+      "2025-10-16T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-28T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10060",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10024",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2005,
+    "EventGroupMasterId": 5,
+    "Name": "Evi Leenhardt",
+    "Type": 7,
+    "StartDate": [
+      "2025-10-22T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-11-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10024",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2006,
+    "EventGroupMasterId": 7,
+    "Name": "Sumika Kagami",
+    "Type": 7,
+    "StartDate": [
+      "2026-12-03T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-08T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10150",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2007,
+    "EventGroupMasterId": 7,
+    "Name": "Meiya Mitsurugi",
+    "Type": 7,
+    "StartDate": [
+      "2026-12-10T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10130",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2008,
+    "EventGroupMasterId": 7,
+    "Name": "Miki Tamase",
+    "Type": 7,
+    "StartDate": [
+      "2026-12-10T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10130",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2009,
+    "EventGroupMasterId": 10,
+    "Name": "Fee Drese",
+    "Type": 7,
+    "StartDate": [
+      "2025-11-27T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-02T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-09T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10040",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10025",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2010,
+    "EventGroupMasterId": 10,
+    "Name": "Julia Barnes",
+    "Type": 7,
+    "StartDate": [
+      "2025-12-04T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-09T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-16T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10025",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2011,
+    "EventGroupMasterId": 11,
+    "Name": "Senka Himekawa",
+    "Type": 7,
+    "StartDate": [
+      "2025-12-11T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-23T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10040",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10026",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2012,
+    "EventGroupMasterId": 11,
+    "Name": "Kurara Kira",
+    "Type": 7,
+    "StartDate": [
+      "2025-12-18T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-23T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-30T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10001",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10026",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2013,
+    "EventGroupMasterId": 15,
+    "Name": "Rami Kuchiba",
+    "Type": 7,
+    "StartDate": [
+      "2026-01-03T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-08T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10230",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10027",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2014,
+    "EventGroupMasterId": 15,
+    "Name": "Chiyuru Tsukigase",
+    "Type": 7,
+    "StartDate": [
+      "2026-01-08T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-13T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-20T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10015",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10027",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2015,
+    "EventGroupMasterId": 16,
+    "Name": "Julie Stacy",
+    "Type": 7,
+    "StartDate": [
+      "2026-01-15T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-27T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10230",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10028",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2016,
+    "EventGroupMasterId": 16,
+    "Name": "Laura Kuromori",
+    "Type": 7,
+    "StartDate": [
+      "2026-01-22T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-27T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-02-03T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10015",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10028",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2017,
+    "EventGroupMasterId": 20,
+    "Name": "Chizuru Sakaki",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-12T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-18T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-25T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10290",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2018,
+    "EventGroupMasterId": 20,
+    "Name": "Mikoto Yoroi",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-20T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10018",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2019,
+    "EventGroupMasterId": 20,
+    "Name": "Kei Ayamine",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-27T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 6,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10300",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "90001",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2020,
+    "EventGroupMasterId": 23,
+    "Name": "Sienna Clark",
+    "Type": 7,
+    "StartDate": [
+      "2026-03-26T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-31T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-07T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10350",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10006",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2021,
+    "EventGroupMasterId": 23,
+    "Name": "Lilly Lavoix",
+    "Type": 7,
+    "StartDate": [
+      "2026-04-02T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-07T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-14T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10360",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10006",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2022,
+    "EventGroupMasterId": 25,
+    "Name": "Carina Gentile",
+    "Type": 7,
+    "StartDate": [
+      "2026-04-09T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-21T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10370",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10029",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2023,
+    "EventGroupMasterId": 25,
+    "Name": "Mao Taiga",
+    "Type": 7,
+    "StartDate": [
+      "2026-04-16T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-21T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-28T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10025",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10029",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2024,
+    "EventGroupMasterId": 27,
+    "Name": "Liu Cuilan",
+    "Type": 7,
+    "StartDate": [
+      "2026-04-23T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-05T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10400",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10030",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2025,
+    "EventGroupMasterId": 27,
+    "Name": "Saya Shiun",
+    "Type": 7,
+    "StartDate": [
+      "2026-04-30T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-05T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-12T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10410",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10030",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2026,
+    "EventGroupMasterId": 30,
+    "Name": "Harriet Mills",
+    "Type": 7,
+    "StartDate": [
+      "2026-05-21T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-26T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-02T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10440",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10034",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2027,
+    "EventGroupMasterId": 30,
+    "Name": "Miriam Hayward",
+    "Type": 7,
+    "StartDate": [
+      "2026-05-28T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-02T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-09T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10450",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10034",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2028,
+    "EventGroupMasterId": 30,
+    "Name": "Kate Fournier",
+    "Type": 7,
+    "StartDate": [
+      "2026-05-28T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-02T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-09T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10450",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10034",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2029,
+    "EventGroupMasterId": 33,
+    "Name": "Yui Takamura",
+    "Type": 7,
+    "StartDate": [
+      "2026-06-04T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-09T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-16T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10470",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2030,
+    "EventGroupMasterId": 33,
+    "Name": "Tarisa Manandal",
+    "Type": 7,
+    "StartDate": [
+      "2026-06-11T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-23T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10520",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2031,
+    "EventGroupMasterId": 33,
+    "Name": "Stella Bremer",
+    "Type": 7,
+    "StartDate": [
+      "2026-06-11T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-23T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10520",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2032,
+    "EventGroupMasterId": 34,
+    "Name": "Aoi Ikoma",
+    "Type": 7,
+    "StartDate": [
+      "2026-06-18T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-23T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-30T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10560",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10036",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2033,
+    "EventGroupMasterId": 34,
+    "Name": "Maia Yunagi",
+    "Type": 7,
+    "StartDate": [
+      "2026-06-25T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-30T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-07T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10570",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10036",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2034,
+    "EventGroupMasterId": 38,
+    "Name": "Mao Taiga",
+    "Type": 7,
+    "StartDate": [
+      "2026-07-16T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-21T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-28T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10590",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2035,
+    "EventGroupMasterId": 38,
+    "Name": "Jiang Xiaohua",
+    "Type": 7,
+    "StartDate": [
+      "2026-07-23T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10610",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2036,
+    "EventGroupMasterId": 39,
+    "Name": "Anis Bennett",
+    "Type": 7,
+    "StartDate": [
+      "2026-07-30T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-04T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10620",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2037,
+    "EventGroupMasterId": 39,
+    "Name": "Uruu Namise",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-06T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-10T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-17T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10630",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2038,
+    "EventGroupMasterId": 40,
+    "Name": "Lydia Eldridge",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-12T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10650",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10037",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2039,
+    "EventGroupMasterId": 42,
+    "Name": "Rosie Hughes",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-20T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10670",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10038",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2040,
+    "EventGroupMasterId": 42,
+    "Name": "Layla Jenkins",
+    "Type": 7,
+    "StartDate": [
+      "2026-08-27T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10680",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10038",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2041,
+    "EventGroupMasterId": 47,
+    "Name": "Inia & Cryska",
+    "Type": 7,
+    "StartDate": [
+      "2026-10-22T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-10-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-11-04T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10700",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2042,
+    "EventGroupMasterId": 47,
+    "Name": "Cui Yifei",
+    "Type": 7,
+    "StartDate": [
+      "2026-10-29T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-04T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-11-11T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10760",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2043,
+    "EventGroupMasterId": 47,
+    "Name": "Ficarzia Ratrowa",
+    "Type": 7,
+    "StartDate": [
+      "2026-10-29T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-04T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-11-11T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10760",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2046,
+    "EventGroupMasterId": 51,
+    "Name": "Olga Volkova",
+    "Type": 7,
+    "StartDate": [
+      "2026-11-19T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-24T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-01T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10890",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10044",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2047,
+    "EventGroupMasterId": 51,
+    "Name": "Elena Pastelkova",
+    "Type": 7,
+    "StartDate": [
+      "2026-11-26T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-01T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-08T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10910",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10044",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2048,
+    "EventGroupMasterId": 54,
+    "Name": "Flute Melville",
+    "Type": 7,
+    "StartDate": [
+      "2026-12-17T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-22T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10820",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10046",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 2049,
+    "EventGroupMasterId": 54,
+    "Name": "Carina Gentile",
+    "Type": 7,
+    "StartDate": [
+      "2026-12-24T05:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10830",
+    "SpoilerAlertMasterId": 1000,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10046",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3000,
+    "EventGroupMasterId": 2,
+    "Name": "New Light, Creeping Darkness",
+    "Type": 9,
+    "StartDate": [
+      "2025-09-16T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-30T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-07T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "160",
+    "SpoilerAlertMasterId": 1,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10004",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3001,
+    "EventGroupMasterId": 8,
+    "Name": "Branding Overdrive",
+    "Type": 9,
+    "StartDate": [
+      "2025-11-11T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-25T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-12-02T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10011",
+    "SpoilerAlertMasterId": 2,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10004",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3002,
+    "EventGroupMasterId": 13,
+    "Name": "Chaos Paradigm",
+    "Type": 9,
+    "StartDate": [
+      "2025-12-23T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-06T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "530",
+    "SpoilerAlertMasterId": 3,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10004",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3003,
+    "EventGroupMasterId": 18,
+    "Name": "The White Lily Flag Blooms by Moonlight",
+    "Type": 9,
+    "StartDate": [
+      "2026-01-27T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-02-10T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-02-17T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "630",
+    "SpoilerAlertMasterId": 4,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10004",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3004,
+    "EventGroupMasterId": 22,
+    "Name": "Carved Anamnesis",
+    "Type": 9,
+    "StartDate": [
+      "2026-03-03T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-24T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-03-31T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "765",
+    "SpoilerAlertMasterId": 5,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10018",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3005,
+    "EventGroupMasterId": 29,
+    "Name": "Memory of a Deceived Star",
+    "Type": 9,
+    "StartDate": [
+      "2026-05-05T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-19T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-26T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "1040",
+    "SpoilerAlertMasterId": 6,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10004",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3006,
+    "EventGroupMasterId": 36,
+    "Name": "ORACLE ZERO",
+    "Type": 9,
+    "StartDate": [
+      "2026-06-30T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-21T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "10028",
+    "SpoilerAlertMasterId": 7,
+    "BackgroundAssetType": 2,
+    "BgmAssetId": "10018",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3007,
+    "EventGroupMasterId": 43,
+    "Name": "Will to Freedom",
+    "Type": 9,
+    "StartDate": [
+      "2026-09-01T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-29T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-10-06T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "1320",
+    "SpoilerAlertMasterId": 8,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10035",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3008,
+    "EventGroupMasterId": 45,
+    "Name": "If I Could Walk Beside You",
+    "Type": 9,
+    "StartDate": [
+      "2026-10-06T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-10-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-10-27T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "1400",
+    "SpoilerAlertMasterId": 9,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10021",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 3009,
+    "EventGroupMasterId": 52,
+    "Name": "渡界邂逅",
+    "Type": 9,
+    "StartDate": [
+      "2026-12-01T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "1430",
+    "SpoilerAlertMasterId": 11,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "10045",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5000,
+    "EventGroupMasterId": 4,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2025-09-16T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-26T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-10-03T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5001,
+    "EventGroupMasterId": 9,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2025-11-11T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-21T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-11-28T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5002,
+    "EventGroupMasterId": 14,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2025-12-23T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-31T23:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-07T23:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5003,
+    "EventGroupMasterId": 19,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2026-01-27T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-02-06T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-02-13T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5004,
+    "EventGroupMasterId": 28,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2026-05-05T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-15T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-22T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5005,
+    "EventGroupMasterId": 37,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2026-06-30T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-10T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-17T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5006,
+    "EventGroupMasterId": 46,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2026-10-06T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-10-16T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-10-23T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 5007,
+    "EventGroupMasterId": 53,
+    "Name": "Group Battle",
+    "Type": 8,
+    "StartDate": [
+      "2026-12-01T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-11T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-12-18T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30092",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6000,
+    "EventGroupMasterId": 6,
+    "Name": "MG Competition",
+    "Type": 5,
+    "StartDate": [
+      "2025-10-20T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-03T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2025-11-10T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "MG_battle_001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6001,
+    "EventGroupMasterId": 12,
+    "Name": "MG Competition",
+    "Type": 5,
+    "StartDate": [
+      "2025-12-16T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-29T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-05T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "MG_battle_001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6002,
+    "EventGroupMasterId": 17,
+    "Name": "MG Competition",
+    "Type": 5,
+    "StartDate": [
+      "2026-01-20T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-02-03T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-02-10T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "MG_battle_001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6003,
+    "EventGroupMasterId": 24,
+    "Name": "MG Competition",
+    "Type": 5,
+    "StartDate": [
+      "2026-03-31T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-04-21T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "MG_battle_001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6004,
+    "EventGroupMasterId": 26,
+    "Name": "P-1 Grand Prix",
+    "Type": 12,
+    "StartDate": [
+      "2026-04-21T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-03T19:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-10T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30292",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20014",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6005,
+    "EventGroupMasterId": 31,
+    "Name": "Official MG Competition",
+    "Type": 5,
+    "StartDate": [
+      "2026-05-26T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-09T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-16T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "MG_battle_001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6006,
+    "EventGroupMasterId": 32,
+    "Name": "P-1 Grand Prix",
+    "Type": 12,
+    "StartDate": [
+      "2026-06-09T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-21T19:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-06-29T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30292",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20014",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 6007,
+    "EventGroupMasterId": 41,
+    "Name": "Official MG Competition",
+    "Type": 5,
+    "StartDate": [
+      "2026-08-10T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "MG_battle_001",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 7001,
+    "EventGroupMasterId": null,
+    "Name": "Chapters 1–10 Recap",
+    "Type": 10,
+    "StartDate": null,
+    "QuestCloseDate": null,
+    "EndDate": null,
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": null,
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": null,
+    "QuestStartDate": null
+  },
+  {
+    "Id": 7002,
+    "EventGroupMasterId": 45,
+    "Name": "Part 2 Early Preview",
+    "Type": 14,
+    "StartDate": [
+      "2026-10-08T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-10-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-10-27T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": null,
+    "SpoilerAlertMasterId": 10,
+    "BackgroundAssetType": null,
+    "BgmAssetId": null,
+    "QuestStartDate": [
+      "2026-10-16T17:00:00.0000000Z",
+      540
+    ]
+  },
+  {
+    "Id": 8000,
+    "EventGroupMasterId": 21,
+    "Name": "Cave Belt",
+    "Type": 11,
+    "StartDate": [
+      "2026-03-06T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-08T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-03-08T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "60020",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8001,
+    "EventGroupMasterId": 21,
+    "Name": "Primal Belt",
+    "Type": 11,
+    "StartDate": [
+      "2026-03-08T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-10T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-03-10T12:29:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "60030",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8002,
+    "EventGroupMasterId": 21,
+    "Name": "Crystal Belt",
+    "Type": 11,
+    "StartDate": [
+      "2026-03-10T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-12T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-03-12T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "60040",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8003,
+    "EventGroupMasterId": 21,
+    "Name": "Astral Belt",
+    "Type": 11,
+    "StartDate": [
+      "2026-03-12T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-14T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-03-14T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "60060",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8004,
+    "EventGroupMasterId": 21,
+    "Name": "Escape",
+    "Type": 11,
+    "StartDate": [
+      "2026-03-14T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-17T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-03-24T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "60030",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": null,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8501,
+    "EventGroupMasterId": 44,
+    "Name": "Amatsu-Mikaboshi: Evening Star",
+    "Type": 11,
+    "StartDate": [
+      "2026-09-05T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-24T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "80192",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20019",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8502,
+    "EventGroupMasterId": 44,
+    "Name": "Amatsu-Mikaboshi: Morning Star",
+    "Type": 11,
+    "StartDate": [
+      "2026-09-05T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-24T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 2,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "80192",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20019",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8503,
+    "EventGroupMasterId": 44,
+    "Name": "Amatsu-Mikaboshi: Meteor",
+    "Type": 11,
+    "StartDate": [
+      "2026-09-05T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-24T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 3,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "80192",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20019",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8504,
+    "EventGroupMasterId": 44,
+    "Name": "Amatsu-Mikaboshi: Comet",
+    "Type": 11,
+    "StartDate": [
+      "2026-09-05T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-20T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-09-24T11:59:59.0000000Z",
+      540
+    ],
+    "Order": 4,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "80192",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20019",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 8505,
+    "EventGroupMasterId": 44,
+    "Name": "Yatagarasu",
+    "Type": 11,
+    "StartDate": [
+      "2026-09-24T12:00:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-28T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-10-06T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 5,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "80280",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20020",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 9001,
+    "EventGroupMasterId": 35,
+    "Name": "Advanced Tactical Exercises",
+    "Type": 13,
+    "StartDate": [
+      "2026-06-23T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-04T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-07-11T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30135",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  },
+  {
+    "Id": 9002,
+    "EventGroupMasterId": 55,
+    "Name": "Advanced Tactical Exercises",
+    "Type": 13,
+    "StartDate": [
+      "2026-12-22T12:30:00.0000000Z",
+      540
+    ],
+    "QuestCloseDate": [
+      "2027-01-02T04:59:59.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2027-01-09T04:59:59.0000000Z",
+      540
+    ],
+    "Order": 1,
+    "LogoAssetId": null,
+    "BackgroundAssetId": "30135",
+    "SpoilerAlertMasterId": null,
+    "BackgroundAssetType": 1,
+    "BgmAssetId": "20011",
+    "QuestStartDate": null
+  }
+]

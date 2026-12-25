@@ -1,0 +1,28 @@
+# Personal data: never in the repository
+captures/
+data/accounts/
+data/exchanges/
+data/respaldos/
+data/scenes/
+data/scenes-respaldo/
+data/scene-urls.json
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.log
+appsettings.Local.json
+gm-token*
+
+# Build output
+bin/
+obj/
+release/
+node_modules/
+gm-tools/dist/
+gm-tools/.astro/
+gm-tools/src-tauri/target/
+gm-tools/src-tauri/gen/
+.vs/
+.idea/
+*.user

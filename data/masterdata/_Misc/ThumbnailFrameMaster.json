@@ -1,0 +1,362 @@
+[
+  {
+    "Id": 1,
+    "Order": 1,
+    "AssetId": "10007",
+    "IsInitialOwnership": true,
+    "Name": "Beginner",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 2,
+    "Order": 2,
+    "AssetId": "10001",
+    "IsInitialOwnership": true,
+    "Name": "Aggressive",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 3,
+    "Order": 3,
+    "AssetId": "10002",
+    "IsInitialOwnership": true,
+    "Name": "Smart",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 4,
+    "Order": 4,
+    "AssetId": "10003",
+    "IsInitialOwnership": true,
+    "Name": "Shy",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 5,
+    "Order": 5,
+    "AssetId": "10004",
+    "IsInitialOwnership": true,
+    "Name": "Cute",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 6,
+    "Order": 6,
+    "AssetId": "10005",
+    "IsInitialOwnership": true,
+    "Name": "Comical",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 7,
+    "Order": 7,
+    "AssetId": "10006",
+    "IsInitialOwnership": true,
+    "Name": "Clever",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 8,
+    "Order": 8,
+    "AssetId": "20001",
+    "IsInitialOwnership": false,
+    "Name": "Training Report",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 9,
+    "Order": 100,
+    "AssetId": "20002",
+    "IsInitialOwnership": false,
+    "Name": "Kakou",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 10,
+    "Order": 101,
+    "AssetId": "20003",
+    "IsInitialOwnership": false,
+    "Name": "Reimei",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 11,
+    "Order": 102,
+    "AssetId": "20004",
+    "IsInitialOwnership": false,
+    "Name": "Explorer",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 12,
+    "Order": 103,
+    "AssetId": "20005",
+    "IsInitialOwnership": false,
+    "Name": "Frontier",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 13,
+    "Order": 104,
+    "AssetId": "20006",
+    "IsInitialOwnership": false,
+    "Name": "Cavalier",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 14,
+    "Order": 105,
+    "AssetId": "20007",
+    "IsInitialOwnership": false,
+    "Name": "Kiei",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 15,
+    "Order": 106,
+    "AssetId": "20008",
+    "IsInitialOwnership": false,
+    "Name": "Meikou",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 16,
+    "Order": 107,
+    "AssetId": "20009",
+    "IsInitialOwnership": false,
+    "Name": "Explorer II",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 17,
+    "Order": 108,
+    "AssetId": "20010",
+    "IsInitialOwnership": false,
+    "Name": "Pathfinder",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 18,
+    "Order": 109,
+    "AssetId": "20011",
+    "IsInitialOwnership": false,
+    "Name": "Tenkyu",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 19,
+    "Order": 110,
+    "AssetId": "20012",
+    "IsInitialOwnership": false,
+    "Name": "Kagutsuchi",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 20,
+    "Order": 9,
+    "AssetId": "20013",
+    "IsInitialOwnership": false,
+    "Name": "P-1 GP Vol. 1: Participant",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 21,
+    "Order": 10,
+    "AssetId": "20014",
+    "IsInitialOwnership": false,
+    "Name": "P-1 GP Vol. 1: Prelims",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 22,
+    "Order": 11,
+    "AssetId": "20015",
+    "IsInitialOwnership": false,
+    "Name": "P-1 GP Vol. 1: Top 4",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 23,
+    "Order": 12,
+    "AssetId": "20016",
+    "IsInitialOwnership": false,
+    "Name": "P-1 GP Vol. 1: Semifinals",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 24,
+    "Order": 13,
+    "AssetId": "20017",
+    "IsInitialOwnership": false,
+    "Name": "P-1 GP Vol. 1: Finals",
+    "Description": "Usable as profile icon frame"
+  },
+  {
+    "Id": 25,
+    "Order": 14,
+    "AssetId": "20018",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix: Vol. 02 \"Participant Frame\"",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 26,
+    "Order": 15,
+    "AssetId": "20019",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix: Vol. 02 \"Qualifier Champion\"",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 27,
+    "Order": 16,
+    "AssetId": "20020",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix: Vol. 02 \"Top 4 Frame\"",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 28,
+    "Order": 17,
+    "AssetId": "20021",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix: Vol. 02 \"Runner-Up Frame\"",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 29,
+    "Order": 18,
+    "AssetId": "20022",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix: Vol. 02 \"Champion Frame\"",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 30,
+    "Order": 19,
+    "AssetId": "20038",
+    "IsInitialOwnership": false,
+    "Name": "MPAG Frame",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 31,
+    "Order": 20,
+    "AssetId": "20023",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix CHAMPIONS GROUP: Vol. 03 [Participant Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 32,
+    "Order": 21,
+    "AssetId": "20024",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix CHAMPIONS GROUP: Vol. 03 [Prelim Champion Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 33,
+    "Order": 22,
+    "AssetId": "20025",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix CHAMPIONS GROUP: Vol. 03 [Top 4 Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 34,
+    "Order": 23,
+    "AssetId": "20026",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix CHAMPIONS GROUP: Vol. 03 [Runner-Up Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 35,
+    "Order": 24,
+    "AssetId": "20027",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix CHAMPIONS GROUP: Vol. 03 [Champion Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 36,
+    "Order": 25,
+    "AssetId": "20028",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ADVANCED GROUP: Vol. 03 [Participant Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 37,
+    "Order": 26,
+    "AssetId": "20029",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ADVANCED GROUP: Vol. 03 [Prelim Champion Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 38,
+    "Order": 27,
+    "AssetId": "20030",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ADVANCED GROUP: Vol. 03 [Top 4 Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 39,
+    "Order": 28,
+    "AssetId": "20031",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ADVANCED GROUP: Vol. 03 [Runner-Up Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 40,
+    "Order": 29,
+    "AssetId": "20032",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ADVANCED GROUP: Vol. 03 [Champion Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 41,
+    "Order": 30,
+    "AssetId": "20033",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ROOKIE GROUP: Vol. 03 [Participant Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 42,
+    "Order": 31,
+    "AssetId": "20034",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ROOKIE GROUP: Vol. 03 [Prelim Champion Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 43,
+    "Order": 32,
+    "AssetId": "20035",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ROOKIE GROUP: Vol. 03 [Top 4 Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 44,
+    "Order": 33,
+    "AssetId": "20036",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ROOKIE GROUP: Vol. 03 [Runner-Up Frame]",
+    "Description": "Profile frames"
+  },
+  {
+    "Id": 45,
+    "Order": 34,
+    "AssetId": "20037",
+    "IsInitialOwnership": false,
+    "Name": "P-1 Grand Prix ROOKIE GROUP: Vol. 03 [Champion Frame]",
+    "Description": "Profile frames"
+  }
+]

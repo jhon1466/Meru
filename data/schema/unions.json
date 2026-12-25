@@ -1,0 +1,101 @@
+{
+  "IAuraViewData": {
+    "0": "DamageLinkAuraViewData",
+    "1": "HealLinkAuraViewData"
+  },
+  "IBattleEngineEvent": {
+    "0": "MasterDataUpdatedEvent",
+    "1": "PawnSpawnedEvent",
+    "2": "PawnReceivedDamageEvent",
+    "3": "PawnDiedEvent",
+    "4": "ManeuverOrderUpdatedEvent",
+    "5": "PawnUsesSkillEvent",
+    "6": "WaveStartedEvent",
+    "7": "TurnStartedEvent",
+    "8": "BattleEndedEvent",
+    "9": "PawnReceivedHealingEvent",
+    "10": "PawnAuraAddedEvent",
+    "11": "PawnReceivedVfxEvent",
+    "12": "PawnResourcesUpdatedEvent",
+    "13": "PawnPreparesSkillEvent",
+    "14": "PawnsAreTargetedEvent",
+    "15": "BattleStartedEvent",
+    "16": "PawnChargesSkillEvent",
+    "17": "PawnSkippedManeuverEvent",
+    "18": "PawnStoppedChargingSkillEvent",
+    "19": "PawnAuraRemovedEvent",
+    "20": "PawnUsedSkillEvent",
+    "21": "PawnAuraUpdatedEvent",
+    "22": "WaveEndedEvent"
+  },
+  "IMazeCommand": {
+    "0": "SelectOptionCommand",
+    "1": "GoNextCommand",
+    "2": "AcceptCommand",
+    "3": "DeclineCommand",
+    "4": "RetrieveCommand",
+    "5": "SelectUpgradesCommand",
+    "6": "CancelExplorationCommand",
+    "7": "DebugEditOreCommand",
+    "8": "SetPartyFormationCommand",
+    "9": "DebugEditRelicsCommand",
+    "10": "DebugEditRouteCommand",
+    "11": "UseItemCommand",
+    "12": "CraftRelicCommand",
+    "13": "UpgradeRelicCommand"
+  },
+  "IMazeNotification": {
+    "0": "RelicReceivedNotification",
+    "1": "RelicLostNotification",
+    "2": "RelicUpgradedNotification",
+    "3": "ItemReceivedNotification"
+  },
+  "IMazePhaseData": {
+    "0": "EmptyPhaseData",
+    "1": "NoActiveMazePhaseData",
+    "2": "RouteSelectionPhaseData",
+    "3": "BattlePhaseData",
+    "4": "RelicSelectionPhaseData",
+    "5": "SearchResultsPhaseData",
+    "6": "TuneupPhaseData",
+    "7": "EndingPhaseData",
+    "8": "ShopPhaseData",
+    "9": "EncounterDecisionPhaseData",
+    "10": "EncounterOutcomePhaseData",
+    "11": "HelpOptionPhaseData",
+    "12": "HelpDecisionPhaseData",
+    "13": "PartyFormationPhaseData",
+    "14": "BattlePreparationPhaseData",
+    "15": "ItemSelectionPhaseData",
+    "16": "WorkshopPhaseData"
+  },
+  "IMazeQuery": {
+    "0": "SimulateRelicCraftQuery",
+    "1": "SimulateRelicUpgradeQuery"
+  },
+  "IMazeQueryResult": {
+    "0": "SimulateRelicCraftQueryResult",
+    "1": "SimulateRelicUpgradeQueryResult"
+  },
+  "INotificationContent": {
+    "0": "NewChatMessageNotificationContent",
+    "1": "MiningLevelUp",
+    "2": "PlayerRankUp",
+    "3": "ReceiveMiningReward",
+    "4": "TalkCreate",
+    "5": "ReceiveEpisodeReward",
+    "6": "VipRankUp",
+    "7": "FlashInformation",
+    "8": "MissionUpdate",
+    "9": "AffectionLevelUp",
+    "10": "UnlockFunctionOpen",
+    "11": "ActivatedSubscription",
+    "12": "CircleBattleSecondHalfCarryOver"
+  },
+  "ITuneUpOption": {
+    "0": "TypeEquipmentTuneUpOption",
+    "1": "MiningBonusTuneUpOption",
+    "2": "MazeBonusTuneUpOption",
+    "3": "ItemPurchaseTuneupOption"
+  }
+}

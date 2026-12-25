@@ -1,0 +1,80 @@
+[
+  {
+    "Id": 1,
+    "Title": "Beginner Missions",
+    "AssetId": "1",
+    "BackgroundAssetId": "1",
+    "Period": null,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 2,
+    "Title": "New Year's Missions",
+    "AssetId": "2",
+    "BackgroundAssetId": "1",
+    "Period": null,
+    "StartDate": [
+      "2026-01-01T00:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59.0000000Z",
+      540
+    ]
+  },
+  {
+    "Id": 3,
+    "Title": "Pumped-Up Boot Camp Missions",
+    "AssetId": "3",
+    "BackgroundAssetId": "1",
+    "Period": null,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 4,
+    "Title": "Golden Week 7-Day Mission",
+    "AssetId": "4",
+    "BackgroundAssetId": "1",
+    "Period": null,
+    "StartDate": [
+      "2026-05-02T05:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59.0000000Z",
+      540
+    ]
+  },
+  {
+    "Id": 5,
+    "Title": "Mini-Game 7-Day Missions",
+    "AssetId": "6",
+    "BackgroundAssetId": "1",
+    "Period": null,
+    "StartDate": [
+      "2026-07-21T12:00:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59.0000000Z",
+      540
+    ]
+  },
+  {
+    "Id": 6,
+    "Title": "1st Anniv. 7-Day Missions",
+    "AssetId": "7",
+    "BackgroundAssetId": "1",
+    "Period": null,
+    "StartDate": [
+      "2026-09-01T12:30:00.0000000Z",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59.0000000Z",
+      540
+    ]
+  }
+]

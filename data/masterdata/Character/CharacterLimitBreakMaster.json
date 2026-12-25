@@ -1,0 +1,121 @@
+[
+  {
+    "Id": 1,
+    "DefaultRarity": 1,
+    "Rarity": 1,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 10
+  },
+  {
+    "Id": 2,
+    "DefaultRarity": 1,
+    "Rarity": 2,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 10
+  },
+  {
+    "Id": 3,
+    "DefaultRarity": 1,
+    "Rarity": 3,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 10
+  },
+  {
+    "Id": 4,
+    "DefaultRarity": 1,
+    "Rarity": 4,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 10
+  },
+  {
+    "Id": 5,
+    "DefaultRarity": 3,
+    "Rarity": 3,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 20
+  },
+  {
+    "Id": 6,
+    "DefaultRarity": 3,
+    "Rarity": 4,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 20
+  },
+  {
+    "Id": 7,
+    "DefaultRarity": 3,
+    "Rarity": 5,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 50
+  },
+  {
+    "Id": 8,
+    "DefaultRarity": 3,
+    "Rarity": 6,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 50
+  },
+  {
+    "Id": 9,
+    "DefaultRarity": 5,
+    "Rarity": 5,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 50
+  },
+  {
+    "Id": 10,
+    "DefaultRarity": 5,
+    "Rarity": 6,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 50
+  },
+  {
+    "Id": 11,
+    "DefaultRarity": 5,
+    "Rarity": 7,
+    "ConsumeAnyCharacterAllowed": false,
+    "Quantity": 50
+  },
+  {
+    "Id": 12,
+    "DefaultRarity": 5,
+    "Rarity": 8,
+    "ConsumeAnyCharacterAllowed": true,
+    "Quantity": 100
+  },
+  {
+    "Id": 13,
+    "DefaultRarity": 5,
+    "Rarity": 9,
+    "ConsumeAnyCharacterAllowed": true,
+    "Quantity": 100
+  },
+  {
+    "Id": 14,
+    "DefaultRarity": 5,
+    "Rarity": 10,
+    "ConsumeAnyCharacterAllowed": true,
+    "Quantity": 100
+  },
+  {
+    "Id": 15,
+    "DefaultRarity": 5,
+    "Rarity": 11,
+    "ConsumeAnyCharacterAllowed": true,
+    "Quantity": 100
+  },
+  {
+    "Id": 16,
+    "DefaultRarity": 5,
+    "Rarity": 12,
+    "ConsumeAnyCharacterAllowed": true,
+    "Quantity": 100
+  },
+  {
+    "Id": 17,
+    "DefaultRarity": 5,
+    "Rarity": 13,
+    "ConsumeAnyCharacterAllowed": true,
+    "Quantity": 100
+  }
+]

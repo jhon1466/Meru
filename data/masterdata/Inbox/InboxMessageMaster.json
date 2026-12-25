@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 2,
+    "InboxType": 1,
+    "Message": "A special gift to give you a head start!"
+  },
+  {
+    "Id": 3,
+    "InboxType": 1,
+    "Message": "A welcome gift for our new Commanders!"
+  },
+  {
+    "Id": 4,
+    "InboxType": 1,
+    "Message": "A present for all our new players!"
+  },
+  {
+    "Id": 5,
+    "InboxType": 3,
+    "Message": "Pre-Reg Reward"
+  },
+  {
+    "Id": 6,
+    "InboxType": 4,
+    "Message": "Survey Response Reward"
+  },
+  {
+    "Id": 7,
+    "InboxType": 5,
+    "Message": "A gift to thank you for your overwhelming support"
+  },
+  {
+    "Id": 8,
+    "InboxType": 5,
+    "Message": "A gift to thank you for your tremendous support"
+  },
+  {
+    "Id": 9,
+    "InboxType": 5,
+    "Message": "A gift to thank you for your great support"
+  },
+  {
+    "Id": 10,
+    "InboxType": 5,
+    "Message": "A gift to thank you for your support"
+  },
+  {
+    "Id": 11,
+    "InboxType": 5,
+    "Message": "Maintenance Thank-You"
+  },
+  {
+    "Id": 12,
+    "InboxType": 5,
+    "Message": "A gift to thank you for your continued great support"
+  },
+  {
+    "Id": 13,
+    "InboxType": 2,
+    "Message": "Account Link Reward"
+  }
+]

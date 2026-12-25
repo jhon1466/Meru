@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Meru.ClientRedirect/Meru.ClientRedirect.csproj" />
+    <Project Path="src/Meru/Meru.csproj" />
+  </Folder>
+</Solution>

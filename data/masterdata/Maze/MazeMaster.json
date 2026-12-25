@@ -1,0 +1,36 @@
+[
+  {
+    "Id": 1,
+    "BackgroundAssetId": "60010",
+    "IntroductionEpisodeMasterId": 300101,
+    "Name": "Maze",
+    "MazeType": 1,
+    "StartDate": null,
+    "ExplorationCloseDate": null,
+    "EndDate": null,
+    "CharacterLevelLimitMode": 1,
+    "CharacterLevelLimit": null,
+    "BaseThreatLevel": 0,
+    "Level2RequiredThreatLevel": null,
+    "Level3RequiredThreatLevel": null,
+    "Level4RequiredThreatLevel": null,
+    "Level5RequiredThreatLevel": null
+  },
+  {
+    "Id": 5,
+    "BackgroundAssetId": "60010",
+    "IntroductionEpisodeMasterId": 300101,
+    "Name": "Emergency Escape",
+    "MazeType": 3,
+    "StartDate": null,
+    "ExplorationCloseDate": null,
+    "EndDate": null,
+    "CharacterLevelLimitMode": 3,
+    "CharacterLevelLimit": 200,
+    "BaseThreatLevel": 0,
+    "Level2RequiredThreatLevel": null,
+    "Level3RequiredThreatLevel": null,
+    "Level4RequiredThreatLevel": null,
+    "Level5RequiredThreatLevel": null
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "Id": 1,
+    "Type": 1,
+    "IsDisplayReward": true,
+    "AssetId": null,
+    "MissionMasterId": null
+  },
+  {
+    "Id": 2,
+    "Type": 2,
+    "IsDisplayReward": true,
+    "AssetId": null,
+    "MissionMasterId": null
+  },
+  {
+    "Id": 3,
+    "Type": 4,
+    "IsDisplayReward": false,
+    "AssetId": null,
+    "MissionMasterId": 190001
+  },
+  {
+    "Id": 4,
+    "Type": 4,
+    "IsDisplayReward": false,
+    "AssetId": null,
+    "MissionMasterId": 190002
+  },
+  {
+    "Id": 5,
+    "Type": 4,
+    "IsDisplayReward": false,
+    "AssetId": null,
+    "MissionMasterId": 190003
+  },
+  {
+    "Id": 6,
+    "Type": 4,
+    "IsDisplayReward": false,
+    "AssetId": null,
+    "MissionMasterId": 190004
+  },
+  {
+    "Id": 7,
+    "Type": 4,
+    "IsDisplayReward": false,
+    "AssetId": null,
+    "MissionMasterId": 190005
+  },
+  {
+    "Id": 8,
+    "Type": 4,
+    "IsDisplayReward": false,
+    "AssetId": null,
+    "MissionMasterId": 190006
+  },
+  {
+    "Id": 9990,
+    "Type": 3,
+    "IsDisplayReward": true,
+    "AssetId": null,
+    "MissionMasterId": null
+  }
+]

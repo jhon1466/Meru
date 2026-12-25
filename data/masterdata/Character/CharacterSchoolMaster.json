@@ -1,0 +1,56 @@
+[
+  {
+    "Id": 1,
+    "Name": "Hiiragi",
+    "AssetId": "01",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 2,
+    "Name": "Scalar",
+    "AssetId": "02",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 3,
+    "Name": "Euro Tower",
+    "AssetId": "03",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 4,
+    "Name": "LOC",
+    "AssetId": "04",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 5,
+    "Name": "Remedial Education",
+    "AssetId": "05",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 6,
+    "Name": "Zorya",
+    "AssetId": "06",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 7,
+    "Name": "Student Council HQ",
+    "AssetId": "07",
+    "CharacterSchoolGroupMasterId": 1
+  },
+  {
+    "Id": 8,
+    "Name": "---",
+    "AssetId": "08",
+    "CharacterSchoolGroupMasterId": 2
+  },
+  {
+    "Id": 10,
+    "Name": "---",
+    "AssetId": "10",
+    "CharacterSchoolGroupMasterId": 1
+  }
+]
