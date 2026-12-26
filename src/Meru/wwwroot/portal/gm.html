@@ -13,6 +13,15 @@
   nav { display: grid; gap: 2px; margin-bottom: auto; }
   nav button { min-height: 40px; justify-content: flex-start; border: 0; border-radius: 8px 0 0 8px; background: none; }
   nav button[aria-current] { color: var(--bow); background: #fff; }
+  .out button { padding: 0 8px; }
+  @media (max-height: 460px) {
+    aside { padding: 6px 0 6px 10px; }
+    aside b { padding: 0 8px 4px; }
+    nav { gap: 0; }
+    nav button { min-height: 34px; }
+    .out { gap: 5px; padding-top: 4px; }
+    .out button { min-height: 36px; }
+  }
   .out small { color: var(--ink); }
   .out { display: grid; gap: 8px; padding: 10px 10px 0 0; }
   main { flex: 1; min-width: 0; overflow-y: auto; padding: 14px 18px 40px; }
@@ -54,7 +63,7 @@
 <aside>
   <b>Meru GM Tools</b>
   <nav id="nav"></nav>
-  <div class="out"><small id="changed" hidden></small><button id="close"></button></div>
+  <div class="out"><small id="changed" hidden></small><button id="restart" hidden></button><button id="close"></button></div>
 </aside>
 <main id="main"></main>
 <div id="toast" role="status" hidden></div>
@@ -92,7 +101,7 @@ async function act(path, body = {}, target = `accounts/${id}/`) {
   if (busy) return false;
   busy = true; main.querySelectorAll("button").forEach(b => b.disabled = true);
   let ok = false;
-  try { const r = await gm(target + path, body); toast(r.message ?? tr("Guardado.", "Saved.")); ok = true; if (target) { $("changed").hidden = false; await load(); } }
+  try { const r = await gm(target + path, body); toast(r.message ?? tr("Guardado.", "Saved.")); ok = true; if (target) { $("changed").hidden = $("restart").hidden = false; await load(); } }
   catch (e) { toast(e.message, true); }
   busy = false; await show(); return ok;
 }
@@ -112,7 +121,7 @@ const pages = {
   account: [tr("Cuenta", "Account"), () => [
     accounts.length > 1 && seg(accounts.map(a => [a.id, a.id === playing ? `${a.username} (${tr("jugando", "playing")})` : a.username]), id, async k => { id = k; try { await load(); } catch (e) { toast(e.message, true); } show(); }),
     ...(me.started ? [h("h2", {}, me.name || me.username),
-    h("p", {}, `${tr("Poder total", "Total power")} ${num(me.power)}. ${num(me.characters.length)} ${tr("personajes", "characters")}, ${num(me.memories)} ${tr("recuerdos", "memories")}. ${tr("Episodios leídos", "Episodes read")}: ${num(me.episodesRead)}.`),
+    h("p", {}, `${tr("Poder total", "Total power")} ${num(me.power)}. ${num(me.characters.length)} ${tr("de", "of")} ${num(catalog.characters.length)} ${tr("personajes", "characters")}, ${num(me.memories)} ${tr("recuerdos", "memories")}. ${tr("Episodios leídos", "Episodes read")}: ${num(me.episodesRead)}.`),
     submit({}, v => act("profile", { name: v.name, rank: +v.rank, vip: +v.vip, money: +v.money, gems: +v.gems }),
       field(tr("Nombre en el juego", "In-game name"), { name: "name", value: me.name, required: true }), number(`${tr("Rango", "Rank")} (1–${catalog.maxRank})`, "rank", me.rank, 1, catalog.maxRank), number(`VIP (0–${catalog.maxVip})`, "vip", me.vip, 0, catalog.maxVip),
       number(tr("Dinero", "Money"), "money", me.money, 0), number(tr("Gemas", "Gems"), "gems", me.gems, 0), h("button", { className: "primary" }, tr("Guardar", "Save"))),
@@ -143,14 +152,16 @@ const pages = {
 
   give: [tr("Entregar", "Give"), () => {
     const kinds = [["item", tr("Objeto", "Item")], ["character", tr("Personaje", "Character")], ["memory", tr("Recuerdo", "Memory")], ["gems", tr("Gemas", "Gems")], ["money", tr("Dinero", "Money")]];
-    const list = { item: catalog.items, character: catalog.characters, memory: catalog.memories }[kind];
+    const mine = new Set(me.characters.map(c => c.masterId));
+    // the characters still missing go first
+    const list = { item: catalog.items, character: [...catalog.characters].sort((a, b) => mine.has(a.id) - mine.has(b.id)), memory: catalog.memories }[kind];
     const has = e => kind === "gems" ? num(me.gems) : kind === "money" ? num(me.money) : kind === "item" ? num(me.items.find(i => i.id === e.id)?.stock ?? 0) : null;
-    const owned = e => kind === "character" ? (me.characters.some(c => c.masterId === e.id) ? tr("Ya lo tienes", "Owned") : tr("No lo tienes", "Not owned")) : has(e) != null ? `${tr("Tienes", "You have")} ${has(e)}` : "";
+    const owned = e => kind === "character" ? (mine.has(e.id) ? tr("Ya lo tienes", "Owned") : tr("No lo tienes", "Not owned")) : has(e) != null ? `${tr("Tienes", "You have")} ${has(e)}` : "";
     const form = e => submit({}, async v => { if (await act("give", { kind, id: e?.id ?? 0, quantity: +(v.quantity ?? 1) })) { picked = undefined; show(); } },
       h("label", { className: "wide" }, h("b", {}, e?.name ?? kinds.find(k => k[0] === kind)[1]), owned(e ?? {})), kind !== "character" && number(tr("Cantidad", "Quantity"), "quantity", list ? 1 : 1000, 1, 99999999), h("button", { className: "primary" }, tr("Entregar", "Give")),
       list && h("button", { type: "button", onclick: () => { picked = undefined; show(); } }, tr("Elegir otro", "Choose another")));
     return [h("h2", {}, tr("Entregar", "Give")), seg(kinds, kind, k => { kind = k; picked = undefined; query = ""; show(); }),
-      ...(!list || picked ? [form(picked)] : searchable(tr("Buscar por nombre", "Search by name"), match => list.filter(e => match(`${e.name} ${e.group}`)).slice(0, 80).map(e =>
+      ...(!list || picked ? [form(picked)] : searchable(tr("Buscar por nombre", "Search by name"), match => list.filter(e => match(`${e.name} ${e.group}`)).map(e =>
         h("li", { className: "line" }, h("div", {}, h("b", {}, e.name), h("small", {}, e.group)), h("span", {}, owned(e)), h("button", { onclick: () => { picked = e; show(); } }, tr("Elegir", "Choose"))))))]; }],
 
   scenes: [tr("Escenas", "Scenes"), async () => {
@@ -207,7 +218,8 @@ async function show() {
   try { const content = await pages[tab][1](); if (at === tab) { main.replaceChildren(...content.filter(Boolean)); main.scrollTop = scroll; } } catch (e) { toast(e.message, true); }
 }
 $("close").textContent = tr("Volver al juego", "Back to the game"); $("close").onclick = () => send("close");
-$("changed").textContent = tr("Los cambios se ven al abrir otro menú del juego.", "Changes show when you open another menu of the game.");
+$("changed").textContent = tr("Abre otro menú del juego para verlos.", "Open another menu to see them.");
+$("restart").textContent = tr("Reiniciar juego", "Restart game"); $("restart").onclick = async () => { try { await gm("phone/restart", {}); restarting(""); } catch (e) { toast(e.message, true); } };
 (async () => {
   try {
     [catalog, accounts, phone] = await Promise.all([gm("catalog"), gm("accounts"), gm("phone")]);

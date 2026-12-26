@@ -23,8 +23,8 @@ export default function Picker(props: { entries: Entry[]; value?: Entry; onPick:
       </div>
       <Show when={open()}>
         <div class="options" tabIndex={-1}>
-          <small>{found().length} {tr('resultados', 'results')}{found().length > 80 ? tr(', se muestran 80', ', showing 80') : ''}</small>
-          <For each={found().slice(0, 80)} fallback={<div class="empty">{tr('Nada con ese nombre.', 'Nothing with that name.')}</div>}>{(e) =>
+          <small>{found().length} {tr('resultados', 'results')}</small>
+          <For each={found()} fallback={<div class="empty">{tr('Nada con ese nombre.', 'Nothing with that name.')}</div>}>{(e) =>
             <button type="button" aria-pressed={props.value?.id === e.id} onClick={() => pick(e)}>
               <span><b>{e.name}</b><small>{e.group}</small></span><i>{e.id}</i>
             </button>}</For>

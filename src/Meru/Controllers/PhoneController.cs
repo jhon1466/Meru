@@ -31,6 +31,15 @@ public sealed class PhoneController(PhoneUpdater updater, MeruPaths paths, AppDb
         return Ok(new { });
     }
 
+    /// <summary>Opens the game again with the same account, so it reads the whole save.</summary>
+    [HttpPost("restart")]
+    public IActionResult Restart()
+    {
+        if (!paths.Phone) return NotFound();
+        PhoneUpdater.Restart();
+        return Ok(new { });
+    }
+
     /// <summary>Closes the session of the player and opens the game again, at the login page.</summary>
     [HttpPost("logout")]
     public async Task<IActionResult> Logout(CancellationToken ct)

@@ -224,7 +224,8 @@ public sealed class GmController(
     {
         newPlayer.GrantEverything(s);
         newPlayer.GrantActivities(s);
-        return T("Personajes, materiales, recuerdos y desbloqueos entregados.", "Characters, materials, memories and unlocks given.");
+        var (have, all) = (s.All("Character").Count(), data.Rows("CharacterMaster").Count(Released));
+        return T($"Todo entregado. Personajes: {have} de {all}.", $"Everything given. Characters: {have} of {all}.");
     }, ct);
 
     [HttpPost("accounts/{id:long}/profile")]
