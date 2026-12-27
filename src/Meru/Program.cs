@@ -267,10 +267,13 @@ app.MapFallback("/api/{**rest}", async (HttpContext ctx) =>
     var body = "";
     try { if (ms.Length > 0) body = MessagePack.MessagePackSerializer.ConvertToJson(ms.ToArray(), MessagePack.MessagePackSerializerOptions.Standard.WithCompression(MessagePack.MessagePackCompression.Lz4BlockArray)); }
     catch { body = Convert.ToHexString(ms.ToArray()); }
+    // People share these logs: no session keys in them
+    body = System.Text.RegularExpressions.Regex.Replace(body, @"eyJ[\w-]+\.[\w-]+\.[\w-]*|\b(gs|hello)_\w{16,}", "<token>");
     var line = $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} {ctx.Request.Method} {ctx.Request.Path}{ctx.Request.QueryString} {body}";
     await File.AppendAllTextAsync(paths.MissingRoutesLog, line + Environment.NewLine);
     app.Logger.LogWarning("RUTA NO IMPLEMENTADA: {Line}", line);
-    return Meru.Protocol.VndMsgPack.Ok(new object[] { true });
+    // A minimal route does not run an IActionResult, it would write it as JSON and the game could not read it
+    await Meru.Protocol.VndMsgPack.Ok(new object[] { true }).ExecuteResultAsync(new Microsoft.AspNetCore.Mvc.ActionContext { HttpContext = ctx });
 });
 
 if (captureMode)

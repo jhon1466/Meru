@@ -95,6 +95,13 @@ public sealed class AccountController(
         return VndMsgPack.Ok(result);
     }
 
+    /// <summary>
+    /// The game sends this before erolabs/auth when its PC still keeps the key of an official guest account. There is no guest to convert
+    /// here: the accounts of this server are complete. With "true" the game forgets that key and goes on; anything else stops the sign in.
+    /// </summary>
+    [HttpPost("/api/Account/erolabs/upgrade")]
+    public IActionResult PostErolabsUpgrade() => VndMsgPack.Ok(new object[] { true });
+
     [HttpPost("/api/Account/getHelloToken")]
     public IActionResult PostGetHelloToken()
     {
