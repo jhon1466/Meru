@@ -183,7 +183,6 @@ public sealed class DailyController(IServiceProvider services) : GameControllerB
         {
             var ch = s.Find("Character", "Id", uCharacterId) ?? throw new GameRuleException("Personaje no encontrado.");
             var cmid = s.GetL(ch, "CharacterMasterId");
-            var master = Data.Row("CharacterMaster", cmid)!;
             var favorites = Data.Rows("CharacterFavoriteAffectionItemMaster").Where(r => GameData.L(r["CharacterMasterId"]) == cmid)
                 .Select(r => GameData.L(r["ItemMasterId"])).ToHashSet();
 
@@ -201,49 +200,12 @@ public sealed class DailyController(IServiceProvider services) : GameControllerB
             }
             if (given == 0) throw new GameRuleException("No hay regalos.");
 
-            var cap = GameData.L(Data.Rows("CharacterAffectionLimitMaster").FirstOrDefault(r =>
-                GameData.L(r["DefaultRarity"]) == GameData.L(master["DefaultRarity"]) && GameData.L(r["Rarity"]) == s.GetL(ch, "CharacterRarity"))?["MaxAffectionLevel"] ?? 99);
-            var before = s.GetL(ch, "AffectionLevel");
-            var level = before;
-            var point = s.GetL(ch, "AffectionLevelPoint") + add;
-            while (level < cap && Data.Rows("CharacterAffectionLevelMaster").FirstOrDefault(r => GameData.L(r["AffectionLevel"]) == level) is { } lv
-                   && point >= GameData.L(lv["PointToLevelUp"]))
-            {
-                point -= GameData.L(lv["PointToLevelUp"]);
-                level++;
-            }
-            if (level >= cap) point = 0;
-            s.Set(ch, "AffectionLevel", (int)level);
-            s.Set(ch, "AffectionLevelPoint", (int)point);
-
-            var things = new List<object?[]>();
-            var timelines = new List<long>();
-            var talks = new List<long>();
-            for (var l = before + 1; l <= level; l++)
-            {
-                foreach (var r in Data.Rows("CharacterAffectionRewardMaster").Where(r => GameData.L(r["AffectionLevel"]) == l &&
-                             (GameData.LN(r["CharacterMasterId"]) is null || GameData.L(r["CharacterMasterId"]) == cmid)))
-                    things.AddRange(Rewards.GrantPackage(s, GameData.L(r["RewardPackageMasterId"])));
-                foreach (var t in Data.Rows("SnsTimelineMaster").Where(r => GameData.L(r["CharacterMasterId"]) == cmid && GameData.L(r["AffectionLevel"]) == l))
-                {
-                    var tid = GameData.L(t["Id"]);
-                    if (s.Find("SnsTimeline", "SnsTimelineMasterId", tid) is null)
-                        s.Create("SnsTimeline", new() { ["SnsTimelineMasterId"] = tid, ["Sequence"] = 0, ["IsFinished"] = false });
-                    timelines.Add(tid);
-                }
-                foreach (var t in Data.Rows("TalkMaster").Where(r => GameData.L(r["CharacterMasterId"]) == cmid && GameData.L(r["AffectionLevel"]) == l))
-                {
-                    var tid = GameData.L(t["Id"]);
-                    if (s.Find("Talk", "TalkMasterId", tid) is null)
-                        s.Create("Talk", new() { ["TalkMasterId"] = tid, ["IsFinish"] = false });
-                    talks.Add(tid);
-                }
-            }
+            var gain = services.GetRequiredService<AffectionService>().Add(s, ch, add);
             s.MarkChanged(ch);
             Missions.Progress(s, MissionCondition.PresentForCharacterCount, given);
             Missions.Progress(s, MissionCondition.SpecificPresentForCharacterCount, given, cmid);
-            s.Notify(new object?[] { 9, new object?[] { uCharacterId, (int)before, (int)level, (int)add, null, 1,
-                RewardService.Merge(things).ToArray(), timelines.ToArray(), talks.ToArray() } });
+            s.Notify(new object?[] { 9, new object?[] { uCharacterId, (int)gain.Before, (int)gain.After, (int)add, null, 1,
+                RewardService.Merge(gain.Things).ToArray(), gain.Timelines.ToArray(), gain.Talks.ToArray() } });
             return True;
         }, ct);
     }

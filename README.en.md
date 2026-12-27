@@ -66,7 +66,7 @@ To return to the official server, stop the server and open the game as usual: wi
 | **Accounts** | Profile, level, rarity and affection of each character, password, daily limits and account deletion |
 | **Give** | Characters, items, memories, gems and money |
 | **Codes** | Create gift codes to redeem in the game |
-| **Scenes** | Unlock episodes, see which ones lack their file and look for new scenes |
+| **Scenes** | Choose route A or B of the story, unlock episodes, see which ones lack their file and look for new scenes |
 | **Android** | Create the APK for the phone and install it by USB |
 | **Log** | Server activity and errors |
 

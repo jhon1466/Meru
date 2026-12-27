@@ -19,6 +19,7 @@ public sealed class PlayerDataService(
     Game.GameData gameData,
     Game.NewPlayerBuilder newPlayer,
     Game.UnlockService unlocks,
+    Game.StoryRouteService routes,
     EpisodeAvailability episodes,
     IConfiguration config,
     ILogger<PlayerDataService> logger)
@@ -39,9 +40,12 @@ public sealed class PlayerDataService(
             }
             var clean = probe.GetFlag("clean-start-v1") is not null;
             if (!clean) newPlayer.CleanStart(probe, probe.GetFlag("grant-all-v3") is not null || probe.GetFlag("grant-all-v1") is not null);
+            var answers = probe.GetFlag("story-answers-v1") is not null;
+            if (!answers) routes.Repair(probe);
             unlocks.Refresh(probe);
             await probe.SaveAsync(ct);
             if (!clean) probe.SetFlag("clean-start-v1", DateTimeOffset.UtcNow.ToString("O"));
+            if (!answers) probe.SetFlag("story-answers-v1", DateTimeOffset.UtcNow.ToString("O"));
             db.ChangeTracker.Clear();
             return;
         }

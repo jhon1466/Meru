@@ -66,7 +66,7 @@ Para volver al servidor oficial, detén el servidor y abre el juego de la forma 
 | **Cuentas** | Perfil, nivel, rareza y afecto de cada personaje, contraseña, límites diarios y borrar cuenta |
 | **Entregar** | Personajes, objetos, recuerdos, gemas y dinero |
 | **Códigos** | Crear códigos de regalo para canjear en el juego |
-| **Escenas** | Desbloquear episodios, ver cuáles no tienen archivo y buscar escenas nuevas |
+| **Escenas** | Elegir la ruta A o B de la historia, desbloquear episodios, ver cuáles no tienen archivo y buscar escenas nuevas |
 | **Android** | Crear el APK para el teléfono e instalarlo por USB |
 | **Registro** | Actividad y errores del servidor |
 

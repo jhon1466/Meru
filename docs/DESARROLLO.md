@@ -90,6 +90,12 @@ Por defecto escucha en `http://127.0.0.1:5000` y crea automáticamente la base d
 - `GET /api/episode/scenes/{sceneId}/dataSource` — URL firmada oficial o, si la escena nunca se descargó, aviso local
 - `GET /meru-scenes/{sceneId}.bin` — escena local real (`data/scenes/`) o aviso de contenido no disponible
 
+## Rutas A y B de la historia
+
+Ocho capítulos tienen dos rutas. Cada uno tiene tres preguntas (`SceneBranch`); con dos respuestas hacia la segunda alumna, el contador
+`EndingFactor` llega a 2 y el juego cambia los nodos del mapa por los de `OverrideLocationNodeMaster`. Los datos del juego no dicen qué
+respuesta cuenta para cada ruta: la lista está en `StoryRouteService`. GM Tools cambia las tres respuestas a la vez.
+
 ## Escenas de historia y "memory episodes"
 
 Las escenas (`/api/episode/scenes/{id}/dataSource`) son archivos `.bin` del CDN oficial que solo se pueden

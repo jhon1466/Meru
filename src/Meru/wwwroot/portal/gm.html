@@ -165,10 +165,14 @@ const pages = {
         h("li", { className: "line" }, h("div", {}, h("b", {}, e.name), h("small", {}, e.group)), h("span", {}, owned(e)), h("button", { onclick: () => { picked = e; show(); } }, tr("Elegir", "Choose"))))))]; }],
 
   scenes: [tr("Escenas", "Scenes"), async () => {
-    const [own, missing, status] = await Promise.all([gm(`accounts/${id}/episodes`), gm("episodes"), gm("status")]);
+    const views = (own, missing) => seg([["ready", `${tr("Con archivo", "With file")} ${own.length}`], ["missing", `${tr("Falta el archivo", "File missing")} ${missing.length}`], ["routes", tr("Rutas de la historia", "Story routes")]], view, k => { view = k; show(); });
+    const [own, missing, status, routes] = await Promise.all([gm(`accounts/${id}/episodes`), gm("episodes"), gm("status"), gm(`accounts/${id}/routes`)]);
+    if (view === "routes") return [h("h2", {}, tr("Rutas de la historia", "Story routes")), views(own, missing),
+      h("p", {}, tr("En la historia, dos de tres respuestas deciden la ruta del capítulo. Elegir una ruta aquí cambia esas respuestas; el avance se conserva.", "In the story, two of three answers decide the route of the chapter. Choosing a route here changes those answers; progress is kept.")),
+      h("ul", {}, routes.map(r => h("li", {}, h("small", {}, r.chapter), seg([["A", `${r.a.student}: ${r.a.title}`], ["B", `${r.b.student}: ${r.b.title}`]], r.route, k => k !== r.route && act("routes", { factor: r.factor, route: k })))))];
     const closed = own.filter(e => !e.open).length, list = (view === "ready" ? own : missing).filter(e => kindOfEpisode === "all" || e.memory === (kindOfEpisode === "memory")).sort((a, b) => Number(a.open ?? 0) - Number(b.open ?? 0));
     return [h("h2", {}, `${num(status.scenesReady)} ${tr("de", "of")} ${num(status.scenes)} ${tr("escenas disponibles", "scenes available")}`),
-      seg([["ready", `${tr("Con archivo", "With file")} ${own.length}`], ["missing", `${tr("Falta el archivo", "File missing")} ${missing.length}`]], view, k => { view = k; show(); }),
+      views(own, missing),
       seg([["all", tr("Todos", "All")], ["character", tr("De personaje", "Character")], ["memory", tr("De recuerdo", "Memory")]], kindOfEpisode, k => { kindOfEpisode = k; show(); }),
       view === "ready"
         ? h("div", { className: "row" }, h("p", {}, `${own.length - closed} ${tr("desbloqueados", "unlocked")}, ${closed} ${tr("por desbloquear. Da el personaje o recuerdo si falta y sube el afecto a lo que pide el episodio.", "to unlock. Gives the character or memory if missing and raises affection to what the episode asks.")}`), h("button", { className: "primary", disabled: !closed, onclick: () => act("episodes/unlock", { episode: null }) }, tr("Desbloquear todos", "Unlock all")))

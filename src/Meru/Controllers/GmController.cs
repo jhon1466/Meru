@@ -18,7 +18,7 @@ namespace Meru.Controllers;
 [Route("api/gm")]
 public sealed class GmController(
     AppDbContext db, GameData data, RewardService rewards, NewPlayerBuilder newPlayer, PlayerDataService playerData,
-    LevelLinkService levelLink, UnlockService unlocks, MeruPaths paths, EpisodeAvailability episodes, MasterDataManifestProvider manifests, SceneUpdater sceneUpdater, ILogger<GmController> logger) : ControllerBase
+    LevelLinkService levelLink, UnlockService unlocks, StoryRouteService storyRoutes, MeruPaths paths, EpisodeAvailability episodes, MasterDataManifestProvider manifests, SceneUpdater sceneUpdater, ILogger<GmController> logger) : ControllerBase
 {
     private static readonly DateTimeOffset Started = DateTimeOffset.UtcNow;
     private static readonly ConcurrentDictionary<long, SemaphoreSlim> Locks = new();
@@ -28,6 +28,7 @@ public sealed class GmController(
     public sealed record ProfileRequest(string? Name, string? Comment, long? Rank, long? Vip, long? Money, long? Gems);
     public sealed record CharacterRequest(long? Level, long? Rarity, long? Affection);
     public sealed record UnlockRequest(long? Episode);
+    public sealed record RouteRequest(long Factor, string Route);
     public sealed record PasswordRequest(string Password);
     public sealed record DeleteRequest(string Username);
     public sealed record CodeThing(string Kind, long Id, long Quantity);
@@ -320,6 +321,36 @@ public sealed class GmController(
             if (s.GetL(c, "AffectionLevel") < u.Affection) Apply(s, c, new CharacterRequest(null, null, u.Affection));
         }
         return closed.Count == 0 ? T("Ya estaban desbloqueados.", "They were already unlocked.") : closed.Count == 1 ? T("Episodio desbloqueado.", "Episode unlocked.") : T($"{closed.Count} episodios desbloqueados.", $"{closed.Count} episodes unlocked.");
+    }, ct);
+
+    // ---- Story routes ----
+
+    [HttpGet("accounts/{id:long}/routes")]
+    public async Task<IActionResult> StoryRoutes(long id, CancellationToken ct)
+    {
+        var s = await PlayerState.LoadAsync(db, data, id, ct);
+        if (!s.All("User").Any()) return Ok(Array.Empty<object>());
+        object Side(long chapter)
+        {
+            var c = data.Row("ChapterMaster", chapter)!;
+            return new { title = (string?)c["SubTitle"], student = ((string?)c["Interlude"] ?? "").Replace(" Route", "") };
+        }
+        return Ok(StoryRouteService.Routes.Select(r => new
+        {
+            factor = r.Factor, chapter = (string?)data.Row("ChapterMaster", r.ChapterA)!["Title"], a = Side(r.ChapterA), b = Side(r.ChapterB),
+            route = StoryRouteService.IsB(s, r) ? "B" : "A"
+        }));
+    }
+
+    [HttpPost("accounts/{id:long}/routes")]
+    public Task<IActionResult> ChooseRoute(long id, RouteRequest r, CancellationToken ct) => Change(id, $"ruta {r.Route} ({r.Factor})", s =>
+    {
+        if (StoryRouteService.Routes.FirstOrDefault(x => x.Factor == r.Factor) is not { } route || r.Route is not ("A" or "B"))
+            throw new GameRuleException(T("Esa ruta no existe.", "That route does not exist."));
+        storyRoutes.Choose(s, route, r.Route == "B");
+        var chapter = data.Row("ChapterMaster", r.Route == "B" ? route.ChapterB : route.ChapterA)!;
+        var student = ((string?)chapter["Interlude"] ?? "").Replace(" Route", "");
+        return T($"{chapter["Title"]}: ruta de {student}.", $"{chapter["Title"]}: {student}'s route.");
     }, ct);
 
     /// <summary>Every character of the account to its highest rarity, level and affection.</summary>

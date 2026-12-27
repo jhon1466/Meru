@@ -18,6 +18,7 @@ export type Status = {
 };
 export type Episode = { id: number; title: string; subtitle: string; memory: boolean; scenes: number[] };
 export type OwnEpisode = { id: number; title: string; subtitle: string; memory: boolean; open: boolean; needs: number; affection?: number };
+export type StoryRoute = { factor: number; chapter: string; route: 'A' | 'B'; a: { title: string; student: string }; b: { title: string; student: string } };
 export type Code = { code: string; endDate?: string; things: { kind: Kind; id: number; quantity: number }[] };
 
 const saved = localStorage.getItem('meru.language');

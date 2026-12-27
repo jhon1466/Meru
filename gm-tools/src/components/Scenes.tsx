@@ -1,13 +1,14 @@
 import { For, Show, createEffect, createSignal, on, onCleanup, onMount } from 'solid-js';
 import { invoke } from '@tauri-apps/api/core';
 import { Copy, LockOpen, Search } from 'lucide-solid';
-import { gm, notify, num, run, tr, when, type AccountRow, type Episode, type OwnEpisode, type ServerStatus, type Status } from '../lib';
+import { gm, notify, num, run, tr, when, type AccountRow, type Episode, type OwnEpisode, type ServerStatus, type Status, type StoryRoute } from '../lib';
 
 /** Episodes an account can open or unlock, and the ones nobody can open yet because their files are missing. */
 export function ScenesPanel(props: { server?: ServerStatus; act: (command: string, args?: Record<string, unknown>) => void; accounts: AccountRow[]; selected?: number; select: (id: number) => void }) {
   const [missing, setMissing] = createSignal<Episode[]>([]);
   const [own, setOwn] = createSignal<OwnEpisode[]>([]);
-  const [view, setView] = createSignal<'ready' | 'missing'>('ready');
+  const [routes, setRoutes] = createSignal<StoryRoute[]>([]);
+  const [view, setView] = createSignal<'ready' | 'missing' | 'routes'>('ready');
   const [kind, setKind] = createSignal<'all' | 'character' | 'memory'>('all');
   const [query, setQuery] = createSignal('');
   const [confirming, setConfirming] = createSignal(false);
@@ -15,6 +16,7 @@ export function ScenesPanel(props: { server?: ServerStatus; act: (command: strin
   const load = () => run(async () => {
     setMissing(await gm<Episode[]>('GET', 'episodes'));
     setOwn(props.selected ? await gm<OwnEpisode[]>('GET', `accounts/${props.selected}/episodes`) : []);
+    setRoutes(props.selected ? await gm<StoryRoute[]>('GET', `accounts/${props.selected}/routes`) : []);
   });
   const work = async (action: () => Promise<unknown>) => { setWorking(true); await run(action); await load(); setWorking(false); };
   const unlock = (episode?: number) => work(() => gm('POST', `accounts/${props.selected}/episodes/unlock`, { episode: episode ?? null }));
@@ -30,11 +32,20 @@ export function ScenesPanel(props: { server?: ServerStatus; act: (command: strin
       <div class="head"><h2>{props.server ? `${num(props.server?.scenesReady ?? 0)} ${tr('de', 'of')} ${num(props.server?.scenes ?? 0)} ${tr('escenas disponibles', 'scenes available')}` : tr('Escenas', 'Scenes')}</h2>
         <Show when={props.accounts.length > 1}><select aria-label={tr('Cuenta', 'Account')} value={props.selected ?? ''} onChange={(e) => props.select(Number(e.currentTarget.value))}><option value="" disabled>{tr('Elige una cuenta', 'Choose an account')}</option><For each={props.accounts}>{(a) => <option value={a.id}>{a.username}</option>}</For></select></Show></div>
       <div class="tools">
-        <div class="seg"><button aria-pressed={view() === 'ready'} onClick={() => setView('ready')}>{tr('Con archivo', 'With file')} {own().length}</button><button aria-pressed={view() === 'missing'} onClick={() => setView('missing')}>{tr('Falta el archivo', 'File missing')} {missing().length}</button></div>
+        <div class="seg"><button aria-pressed={view() === 'ready'} onClick={() => setView('ready')}>{tr('Con archivo', 'With file')} {own().length}</button><button aria-pressed={view() === 'missing'} onClick={() => setView('missing')}>{tr('Falta el archivo', 'File missing')} {missing().length}</button><button aria-pressed={view() === 'routes'} onClick={() => setView('routes')}>{tr('Rutas de la historia', 'Story routes')}</button></div>
+        <Show when={view() !== 'routes'}>
         <div class="seg"><For each={[['all', tr('Todos', 'All')], ['character', tr('De personaje', 'Character')], ['memory', tr('De recuerdo', 'Memory')]] as const}>{([k, text]) => <button aria-pressed={kind() === k} onClick={() => setKind(k)}>{text} {count(k)}</button>}</For></div>
-        <label class="search"><Search size={16}/><input value={query()} placeholder={tr('Título o número', 'Title or number')} onInput={(e) => setQuery(e.currentTarget.value)}/></label>
+        <label class="search"><Search size={16}/><input value={query()} placeholder={tr('Título o número', 'Title or number')} onInput={(e) => setQuery(e.currentTarget.value)}/></label></Show>
       </div>
-      <Show when={view() === 'ready'} fallback={<>
+      <Show when={view() === 'routes'}>
+        <Show when={props.selected} fallback={<p class="empty">{tr('Elige una cuenta para ver sus rutas.', 'Choose an account to see its routes.')}</p>}>
+          <div class="head"><p>{tr('En la historia, dos de tres respuestas deciden la ruta del capítulo. Elegir una ruta aquí cambia esas respuestas; el avance se conserva.', 'In the story, two of three answers decide the route of the chapter. Choosing a route here changes those answers; progress is kept.')}</p></div>
+          <Show when={playing()}><p class="note">{tr('La cuenta está jugando. Los cambios aparecen al abrir otro menú del juego.', 'The account is playing. Changes appear when you open another menu of the game.')}</p></Show>
+          <table><thead><tr><th>{tr('Capítulo', 'Chapter')}</th><th>{tr('Ruta A', 'Route A')}</th><th>{tr('Ruta B', 'Route B')}</th></tr></thead>
+            <tbody><For each={routes()}>{(r) => <tr><td>{r.chapter}</td><For each={['A', 'B'] as const}>{(k) => { const side = k === 'A' ? r.a : r.b; return <td><b>{side.student}</b><small>{side.title}</small>
+              {r.route === k ? tr('Elegida', 'Chosen') : <button disabled={working()} onClick={() => void work(() => gm('POST', `accounts/${props.selected}/routes`, { factor: r.factor, route: k }))}>{tr('Elegir', 'Choose')}</button>}</td>; }}</For></tr>}</For></tbody></table>
+          <Show when={!routes().length}><p class="empty">{tr('La cuenta todavía no ha entrado al juego.', 'The account has not entered the game yet.')}</p></Show></Show></Show>
+      <Show when={view() !== 'routes'}><Show when={view() === 'ready'} fallback={<>
         <div class="head"><p>{tr('Bloqueados en el juego porque falta su archivo en', 'Locked in the game because their file is missing in')} <code>userdata\data\scenes</code>. <Show when={props.server?.sceneRepo}>{tr('Se buscan cada hora y al encender en', 'Looked for every hour and on start in')} github.com/{props.server?.sceneRepo}. {props.server?.sceneError ? `${tr('Último intento fallido', 'Last attempt failed')}: ${props.server.sceneError}` : props.server?.sceneChecked ? `${tr('Última revisión', 'Last check')}: ${when(props.server.sceneChecked)}` : ''}</Show></p>
           <Show when={confirming()} fallback={<span class="buttons"><button class="primary" disabled={working()} onClick={() => void work(() => gm('POST', 'scenes/update'))}>{working() ? tr('Buscando…', 'Searching…') : tr('Buscar escenas nuevas', 'Find new scenes')}</button><button onClick={() => setConfirming(true)}>{tr('Capturar del oficial', 'Capture from official')}</button></span>}>
             <span class="buttons"><button class="danger" onClick={() => { setConfirming(false); props.act('manager_start', { capture: true }); }}>{tr('Usar mi cuenta oficial', 'Use my official account')}</button><button onClick={() => setConfirming(false)}>{tr('Cancelar', 'Cancel')}</button></span></Show></div>
@@ -50,7 +61,7 @@ export function ScenesPanel(props: { server?: ServerStatus; act: (command: strin
             <tbody><For each={ready()}>{(e) => <tr><td>{e.id}</td><td><b>{e.subtitle || e.title}</b><small>{e.title}</small></td>
               <td>{e.memory ? tr('Tener el recuerdo', 'Own the memory') : `${tr('Afecto', 'Affection')} ${e.needs}`}<Show when={!e.memory}><small>{e.affection == null ? tr('No tiene el personaje', 'Character not owned') : `${tr('Tiene', 'Has')} ${e.affection}`}</small></Show></td>
               <td>{e.open ? tr('Desbloqueado', 'Unlocked') : <button disabled={working()} onClick={() => void unlock(e.id)}>{tr('Desbloquear', 'Unlock')}</button>}</td></tr>}</For></tbody></table>
-          <Show when={!ready().length}><p class="empty">{tr('Ningún episodio.', 'No episodes.')}</p></Show></Show></Show>
+          <Show when={!ready().length}><p class="empty">{tr('Ningún episodio.', 'No episodes.')}</p></Show></Show></Show></Show>
     </>
   );
 }

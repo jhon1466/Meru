@@ -203,9 +203,7 @@ public sealed class ProfileHomeController(IServiceProvider services) : GameContr
     [HttpPost("/api/episode/scenes/{mSceneId:long}/branchSelection/{mSelectionId:long}")]
     public Task<IActionResult> SceneBranch(long mSceneId, long mSelectionId, CancellationToken ct) => Run(s =>
     {
-        var o = s.Find("SceneBranch", "SceneBranchMasterId", mSceneId)
-                ?? s.Create("SceneBranch", new() { ["SceneBranchMasterId"] = mSceneId });
-        s.Set(o, "SceneBranchSelectionMasterId", mSelectionId);
+        services.GetRequiredService<StoryRouteService>().Answer(s, mSelectionId);
         return True;
     }, ct);
 
