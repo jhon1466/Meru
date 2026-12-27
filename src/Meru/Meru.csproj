@@ -32,7 +32,7 @@
       <MeruMaster Include="..\..\data\masterdata\**\*.json" />
       <MeruSchema Include="..\..\data\schema\dataobjects.json;..\..\data\schema\enums.json" />
       <MeruSeed Include="..\..\data\seed\*.bin" />
-      <MeruData Include="..\..\data\rankings.json;..\..\data\target-groups.json;..\..\data\serial-codes.json" />
+      <MeruData Include="..\..\data\rankings.json;..\..\data\target-groups.json;..\..\data\model-motions.json;..\..\data\serial-codes.json" />
     </ItemGroup>
     <Copy SourceFiles="..\Meru.ClientRedirect\bin\$(Configuration)\net6.0\Meru.ClientRedirect.dll" DestinationFolder="$(PublishDir)ClientPlugin" />
     <Copy SourceFiles="@(MeruMaster)" DestinationFolder="$(PublishDir)data\masterdata\%(RecursiveDir)" />

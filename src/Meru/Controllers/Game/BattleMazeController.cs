@@ -158,6 +158,7 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
     // start → Battle → RelicSelection → RouteSelection → Battle … step 10 boss → SearchResults → TuneUp → NoActiveMaze.
 
     private const int TotalSteps = 10;
+    private const double TeamBoost = 3, RelicBoost = 0.1, Recovery = 50;
 
     private sealed class MazeRun
     {
@@ -249,20 +250,29 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
         if (players.Count == 0) { run.LastWin = false; run.Phase = 3; run.Events = new JsonArray(); return; }
         foreach (var p in players) p.Ep = (float)(p.MaxEp * run.Ep.GetValueOrDefault(L(p.DataId[1]), 0) / 100);
 
-        // Enemy strength grows with the step; elite (2) and boss (3) are stronger.
-        var power = players.Sum(p => p.CombatPower) * (0.55 + run.Step * 0.04) * routeType switch { 2 => 1.25, 3 => 1.5, _ => 1.0 };
-        // Enemy level close to the party's level (EnemyPartyMaster.CombatPower alone is not comparable across levels).
-        var maxLevel = players.Average(p => p.Level) + 2 + run.Step / 2.0 + (routeType - 1) * 2;
-        static long MaxEnemyLevel(JsonObject r) => Enumerable.Range(1, 6).Select(i => GameData.LN(r[$"Enemy{i}Level"]) ?? 0).Max();
-        var party = Data.Rows("EnemyPartyMaster").Where(r => GameData.L(r["CombatPower"]) > 0 && MaxEnemyLevel(r) > 0 && MaxEnemyLevel(r) <= Math.Max(1, maxLevel))
-                        .OrderBy(r => Math.Abs(GameData.L(r["CombatPower"]) - power)).Take(8).OrderBy(_ => Random.Shared.Next()).FirstOrDefault()
-                    ?? Data.Rows("EnemyPartyMaster").Where(r => MaxEnemyLevel(r) > 0).OrderBy(MaxEnemyLevel).First();
-        var enemies = EnemyPawns(GameData.L(party["Id"]), players.Count + 1);
+        // BattleService runs neither passives, support skills nor relics. In the captured runs a team 12 levels below the enemies wins
+        // almost unhurt thanks to them, so here the team is stronger, more so with each relic.
+        foreach (var p in players)
+        {
+            var boost = TeamBoost + RelicBoost * run.Relics.Count;
+            p.Atk = (long)(p.Atk * boost); p.Def = (long)(p.Def * boost);
+            p.MaxHp = (long)(p.MaxHp * boost); p.Hp = (long)(p.Hp * boost);
+        }
+
+        // As in the captured runs, the enemies' level follows the area and the step (area 51: from 51 to 63), not the team.
+        var area = (int)GameData.L(Data.Row("MazeLevelMaster", run.LevelId)?["LevelNumber"]);
+        var level = area + (int)Math.Round(run.Step * Math.Min(1.35, 0.3 + area * 0.03)) + (routeType == 2 ? 1 : 0);
+        var pool = Data.Rows("EnemyMaster").Where(IsMazeEnemy).ToList();
+        var size = area < 10 ? 3 : Random.Shared.Next(4, 6);
+        var enemies = Enumerable.Range(1, size).Select(i => Battle.EnemyPawn(players.Count + i, i <= 3 ? 1 : 2, (i - 1) % 3 + 1,
+            pool[Random.Shared.Next(pool.Count)], level, i)).ToList();
         var (events, win) = Battle.Simulate(players, enemies, 10, FieldJson);
 
         foreach (var p in players)
         {
-            run.Hp[L(p.DataId[1])] = Math.Round(p.Hp * 100.0 / p.MaxHp, 4);
+            // The support skills and relics that keep the team healthy are not simulated either: those still standing recover after a victory.
+            var hp = p.Hp * 100.0 / p.MaxHp;
+            run.Hp[L(p.DataId[1])] = Math.Round(win && p.Alive ? Math.Min(100, hp + Recovery) : hp, 4);
             run.Ep[L(p.DataId[1])] = p.MaxEp == 0 ? 0 : Math.Round(p.Ep * 100.0 / p.MaxEp, 4);
         }
         var killed = enemies.Count(e => !e.Alive);
@@ -272,9 +282,14 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
         run.BattleOre += ore;
         run.LastWin = win;
         run.Phase = 3;
-        run.Events = JsonSerializer.SerializeToNode(events);
+        // Parsed again so that ToObj sees plain JSON numbers: the client cannot read an integer sent as a decimal.
+        run.Events = JsonNode.Parse(JsonSerializer.Serialize(events));
         Missions.Progress(s, MissionCondition.EnemyKilledCount, killed);
     }
+
+    /// <summary>The ordinary enemies of the captured runs: ids 101... to 116... that grow with the level. The rest are bosses and other modes.</summary>
+    private static bool IsMazeEnemy(JsonObject e) =>
+        GameData.L(e["Id"]) is >= 101_000_000 and < 117_000_000 && GameData.L(e["HpPerLevel"]) > 0 && GameData.L(e["Hp"]) is >= 450 and <= 1100;
 
     private void OfferRelics(MazeRun run)
     {
@@ -398,7 +413,7 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
             JsonValueKind.String => (string?)v,
             JsonValueKind.True => true,
             JsonValueKind.False => false,
-            JsonValueKind.Number => v.TryGetValue<long>(out var l) ? l : v.GetValue<double>(),
+            JsonValueKind.Number => v.TryGetValue<long>(out var l) ? (object)l : v.GetValue<double>(),
             _ => null
         },
         _ => null

@@ -42,6 +42,7 @@ public sealed class BattleService(GameData data)
         BattleStarted = 15, UsedSkill = 20;
 
     private Dictionary<long, object?[]>? _targetGroups;
+    private Dictionary<string, string[]>? _motions;
 
     public Pawn CharacterPawn(long pawnId, int line, int position, long uCharacterId, JsonObject master, long level, long rarity, long affection, long combatPower = 0)
     {
@@ -158,9 +159,19 @@ public sealed class BattleService(GameData data)
         var skills = skillIds.Select(id => data.Row("SkillMaster", id)).Where(s => s is not null)
             .Select(s => (object)new object?[] { new object[] { GameData.L(s!["Id"]) }, (string?)s["Name"], (int)GameData.L(s["Type"]), (int)GameData.L(s["ResourceCost"]), null })
             .ToArray();
-        var groups = skillIds.Select(id => (object)TargetGroup(id)).ToArray();
+        // One group per skill and model: units that share a skill may move differently.
+        var groupOf = new Dictionary<(long Skill, string Model), long>();
+        var groups = new List<object>();
+        foreach (var p in all)
+            foreach (var id in p.Actives.Concat(p.ExSkill is { } own ? [own] : Array.Empty<long>()))
+            {
+                if (groupOf.ContainsKey((id, p.ModelAssetId))) continue;
+                var gid = id * 10 + 1 + groupOf.Keys.Count(k => k.Skill == id);
+                groupOf[(id, p.ModelAssetId)] = gid;
+                groups.Add(TargetGroup(p, id, gid));
+            }
         var spawns = all.Select(p => (object)new object?[] { new object[] { p.Id }, p.Team, null, 1 }).ToArray();
-        ev.Add(E(MasterDataUpdated, tick, new object?[] { all.Select(p => (object)p.MasterView()).ToArray(), skills, Array.Empty<object>(), groups, fieldJson, Array.Empty<object>(), "23", 1, spawns }));
+        ev.Add(E(MasterDataUpdated, tick, new object?[] { all.Select(p => (object)p.MasterView()).ToArray(), skills, Array.Empty<object>(), groups.ToArray(), fieldJson, Array.Empty<object>(), "23", 1, spawns }));
         tick++;
         foreach (var p in all) ev.Add(E(PawnSpawned, tick, p.View(), null, ""));
         ev.Add(E(BattleStarted, ++tick));
@@ -200,7 +211,7 @@ public sealed class BattleService(GameData data)
                 ev.Add(E(UsesSkill, tick, a.View(), new object[] { skill }, new object[] { targets[0].Id }));
                 tick++;
                 ev.Add(E(Targeted, tick, a.View(), targets.Select(t => (object)new object?[] { t.View(), null }).ToArray(),
-                    new object[] { skill * 10 + 1 }, new object[] { skill }, useEx, 0));
+                    new object[] { groupOf[(skill, a.ModelAssetId)] }, new object[] { skill }, useEx, 0));
 
                 var power = Power(skill) * (useEx ? 1.5 : 1.0);
                 foreach (var t in targets)
@@ -224,8 +235,9 @@ public sealed class BattleService(GameData data)
     private long PickActive(Pawn a)
     {
         if (a.Actives.Count == 0) return 0;
+        // Every action here is an attack, so the skills that are attacks go first.
         var usable = a.Actives.Where(s => Cost(s) <= a.Ap).ToList();
-        return usable.Count > 0 ? usable.OrderByDescending(Power).First() : a.Actives.OrderBy(Cost).First();
+        return usable.Count > 0 ? usable.OrderByDescending(IsAttack).ThenByDescending(Power).First() : a.Actives.OrderBy(Cost).First();
     }
 
     private int Cost(long skill) => (int)GameData.L(data.Row("SkillMaster", skill)?["ResourceCost"]);
@@ -241,14 +253,45 @@ public sealed class BattleService(GameData data)
         return first is null ? 100 : Math.Max(10, GameData.D(first[1]));
     }
 
-    /// <summary>SkillTargetGroupView: the visuals the official server sent (collected from captures), else a default.</summary>
-    private object?[] TargetGroup(long skill)
+    private bool IsAttack(long skill) => GameData.L(data.Row("SkillMaster", skill)?["Kind"]) == 1;
+
+    /// <summary>
+    /// SkillTargetGroupView: the visuals the official server sent (collected from captures). The rest are chosen from the
+    /// movements the unit's own model has (data/model-motions.json): with any other name the model stands still.
+    /// </summary>
+    private object?[] TargetGroup(Pawn p, long skill, long gid)
     {
         _targetGroups ??= LoadTargetGroups();
-        var gid = skill * 10 + 1;
-        if (_targetGroups.TryGetValue(gid, out var g)) return g;
-        var isEx = GameData.L(data.Row("SkillMaster", skill)?["Type"]) == 3;
-        return [new object[] { gid }, isEx ? "EXCamera_Right" : null, "Default", isEx ? "EX_AT_Shot_EA_2" : "AS_AT_Shot_E1_1", isEx, null, null, null, null];
+        var motions = Motions(p.ModelAssetId);
+        if (_targetGroups.TryGetValue(skill * 10 + 1, out var g) && (g[2] is null ? !IsAttack(skill) : motions.Length == 0 || motions.Contains((string)g[2]!)))
+            return [new object[] { gid }, .. g.Skip(1)];
+
+        var row = data.Row("SkillMaster", skill);
+        var isEx = GameData.L(row?["Type"]) == 3;
+        var energy = ((row?["DescriptionTemplates"] as JsonArray)?.FirstOrDefault() as JsonArray)?[1]?.GetValue<string>() is { } text
+                     && (text.Contains(" EN ") || text.Contains("back row") || text.Contains("rear"));
+        // Close-range movements first, or the ranged ones for energy attacks; the second active skill takes the next one.
+        var ordered = motions.OrderBy(m => Family(m) == "Slash" == energy).ToArray();
+        var motion = ordered.Length == 0 ? "Default" : ordered[Math.Max(0, p.Actives.IndexOf(skill)) % ordered.Length];
+        var vfx = (isEx, Family(motion)) switch
+        {
+            (true, "Slash") => "EX_AT_Slash_EA_1", (true, "Missile") => "EX_AT_Missile_EA_1", (true, _) => "EX_AT_Shot_EA_2",
+            (_, "Slash") => "AS_AT_Slash_E1_1", (_, "Missile") => "AS_AT_Missile_E1_1", _ => p.Team == 1 ? "AS_AT_Shot_E1_1" : "ENE_AS_AT_E1_2"
+        };
+        return [new object[] { gid }, isEx ? "EXCamera_Right" : null, motion, vfx, isEx, null, null, null, null];
+    }
+
+    private static string Family(string motion) => motion switch { "Default" or "Rifle" or "AllShot" => "Shot", "Missile" => "Missile", _ => "Slash" };
+
+    /// <summary>The attack movements of each battle model, read from the game's animation clips ("RifleSequenceIn" is "Rifle").</summary>
+    private string[] Motions(string model)
+    {
+        if (_motions is null)
+        {
+            var file = Path.Combine(data.Root, "model-motions.json");
+            _motions = File.Exists(file) ? System.Text.Json.JsonSerializer.Deserialize<Dictionary<string, string[]>>(File.ReadAllText(file))! : [];
+        }
+        return _motions.GetValueOrDefault(model, []);
     }
 
     private Dictionary<long, object?[]> LoadTargetGroups()
