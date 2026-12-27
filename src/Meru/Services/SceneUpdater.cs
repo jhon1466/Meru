@@ -5,7 +5,7 @@ using MessagePack;
 namespace Meru.Services;
 
 /// <summary>
-/// Looks for the scenes this server lacks in the public repository Scene:Repository (at startup and every hour) and saves the ones
+/// Looks for the scenes this server lacks in the public repository Scene:Repository (at startup and every 15 minutes) and saves the ones
 /// that really are a scene with that number. Existing files are never replaced. The episode opens with the next login.
 /// </summary>
 public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, IHttpClientFactory http, IConfiguration config, ILogger<SceneUpdater> logger) : BackgroundService
@@ -17,6 +17,27 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
     public DateTimeOffset? CheckedAt { get; private set; }
     public string? Error { get; private set; }
 
+    private string Folder => Path.Combine(paths.Data, config.GetValue("Scene:LocalDirectory", "scenes")!);
+
+    public sealed record Added(DateTimeOffset At, List<long> Scenes);
+    private string LatestFile => Path.Combine(paths.Data, "scenes-latest.json");
+
+    /// <summary>
+    /// The scenes that arrived last, together, and when. Without a record (saves from before it existed) the times of the files tell it.
+    /// Null when all came at once with the installation.
+    /// </summary>
+    public Added? Latest()
+    {
+        try { if (File.Exists(LatestFile)) return JsonSerializer.Deserialize<Added>(File.ReadAllText(LatestFile)); }
+        catch (Exception ex) when (ex is IOException or JsonException or UnauthorizedAccessException) { /* the files tell it */ }
+        if (!Directory.Exists(Folder)) return null;
+        var files = new DirectoryInfo(Folder).EnumerateFiles("*.bin").Select(f => (Time: f.LastWriteTimeUtc, Name: Path.GetFileNameWithoutExtension(f.Name))).ToList();
+        if (files.Count == 0) return null;
+        var last = files.Max(f => f.Time);
+        var scenes = files.Where(f => last - f.Time < TimeSpan.FromMinutes(5)).Select(f => long.TryParse(f.Name, out var id) ? id : 0).Where(id => id > 0).Order().ToList();
+        return scenes.Count == 0 || scenes.Count > files.Count / 2 ? null : new Added(new DateTimeOffset(last), scenes);
+    }
+
     protected override async Task ExecuteAsync(CancellationToken ct)
     {
         try
@@ -25,7 +46,7 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
             while (Repository.Length > 0)
             {
                 await CheckAsync(ct);
-                await Task.Delay(TimeSpan.FromHours(1), ct);
+                await Task.Delay(TimeSpan.FromMinutes(15), ct);
             }
         }
         catch (OperationCanceledException) { }
@@ -44,7 +65,7 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
             using var tree = JsonDocument.Parse(await client.GetStringAsync($"https://api.github.com/repos/{Repository}/git/trees/HEAD?recursive=1", ct));
             episodes.Refresh();
             var missing = episodes.MissingScenes();
-            var dir = Path.Combine(paths.Data, config.GetValue("Scene:LocalDirectory", "scenes")!);
+            var dir = Folder;
             Directory.CreateDirectory(dir);
             foreach (var entry in tree.RootElement.GetProperty("tree").EnumerateArray())
             {
@@ -63,7 +84,12 @@ public sealed class SceneUpdater(EpisodeAvailability episodes, MeruPaths paths, 
                 File.Move(file + ".part", file, false);
                 added.Add(id);
             }
-            if (added.Count > 0) episodes.Refresh();
+            if (added.Count > 0)
+            {
+                episodes.Refresh();
+                // Hundreds at once are the first download, not news
+                if (added.Count <= 100) await File.WriteAllTextAsync(LatestFile, JsonSerializer.Serialize(new Added(DateTimeOffset.UtcNow, added)), ct);
+            }
             Error = null;
             CheckedAt = DateTimeOffset.UtcNow;
             logger.LogInformation("Escenas nuevas en {Repository}: {Count}. {Ids}", Repository, added.Count, string.Join(", ", added));

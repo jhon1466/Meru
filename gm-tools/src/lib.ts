@@ -11,7 +11,7 @@ export type Account = {
   id: number; username: string; online: boolean; started: boolean; name: string; comment: string; code: string; rank: number; vip: number; power: number;
   money: number; gems: number; memories: number; episodesRead: number; characters: Character[]; items: { id: number; stock: number }[];
 };
-export type ServerStatus = { uptimeSeconds: number; accounts: number; online: number; characters: number; scenes: number; scenesReady: number; lockedEpisodes: number; playing: string[]; gameData: number; sceneRepo: string; sceneChecked?: string; sceneError?: string; missingRoutes: string[]; errors: string[] };
+export type ServerStatus = { uptimeSeconds: number; accounts: number; online: number; characters: number; scenes: number; scenesReady: number; lockedEpisodes: number; playing: string[]; gameData: number; sceneRepo: string; sceneChecked?: string; sceneError?: string; sceneLatest?: { at: string; episodes: string[] }; missingRoutes: string[]; errors: string[] };
 export type Status = {
   appVersion: string; serverVersion?: string; autoUpdate: boolean; installed: boolean; running: boolean; capture: boolean; busy: boolean; dataDir: string;
   gameDir?: string; pluginReady: boolean; hasSave: boolean; pluginCurrent: boolean; bepinex: boolean; address: string; saveBytes: number; saveModified: number; backups: number; lastBackup: number; latestVersion?: string; updateAvailable: boolean; webNote?: string; gameVersion?: string; gameLatest?: string; gamePrevious?: string; gamePending?: number; gameNote?: string; gameCheckedAt: number; checkedAt: number; importFrom?: string; repo: string;

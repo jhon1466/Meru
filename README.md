@@ -82,7 +82,7 @@ En **Android → Crear APK**, GM Tools descarga el APK oficial y le añade el se
 
 - **Servidor y GM Tools:** se buscan cada 15 minutos. Se instalan solos con el servidor apagado, o con el botón **Actualizar**. Antes se guarda un respaldo de la partida.
 - **Juego:** se consulta la página oficial cada hora y se descargan solo los archivos que cambiaron. Se puede volver a la versión anterior.
-- **Escenas:** se buscan al encender el servidor y cada hora.
+- **Escenas:** se buscan al encender el servidor y cada 15 minutos.
 
 ---
 

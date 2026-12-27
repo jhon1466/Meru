@@ -82,7 +82,7 @@ In **Android → Create APK**, GM Tools downloads the official APK and adds the 
 
 - **Server and GM Tools:** checked every 15 minutes. They install themselves while the server is off, or with the **Update** button. The save is backed up first.
 - **Game:** the official page is checked every hour and only the changed files are downloaded. You can go back to the previous version.
-- **Scenes:** checked when the server starts and every hour.
+- **Scenes:** checked when the server starts and every 15 minutes.
 
 ---
 

@@ -105,7 +105,7 @@ Meru reutiliza todas las URLs firmadas que encuentra en `captures/` y en `data/s
 El juego muestra bloqueados los episodios a los que les falta alguna escena (`Scene:LockMissing`, activado). El servidor entrega los
 datos oficiales con ese único cambio (`MasterDataPatcher`). Al añadir el `.bin`, el episodio se abre en la siguiente entrada.
 
-Al encender y cada hora, el servidor busca las escenas que faltan en `Scene:Repository` y añade solo las que son válidas (`SceneUpdater`).
+Al encender y cada 15 minutos, el servidor busca las escenas que faltan en `Scene:Repository` y añade solo las que son válidas (`SceneUpdater`).
 
 El servidor privado desbloquea todos los recuerdos, así que el juego muestra episodios cuyas escenas nunca se
 descargaron (la cuenta oficial no los tenía desbloqueados: el servidor oficial responde `400`). Antes, el cliente

@@ -54,7 +54,7 @@ public sealed class GmController(
             playing = (await db.Accounts.Select(a => new { a.Id, a.Username }).ToListAsync(ct)).Where(a => AuthService.IsOnline(a.Id)).Select(a => a.Username),
             gameData = MasterDataPatcher.Official(manifests.Resolve()).PublishTimestamp,
             lockedEpisodes = LockedEpisodes().Count(),
-            sceneRepo = sceneUpdater.Repository, sceneChecked = sceneUpdater.CheckedAt, sceneError = sceneUpdater.Error,
+            sceneRepo = sceneUpdater.Repository, sceneChecked = sceneUpdater.CheckedAt, sceneError = sceneUpdater.Error, sceneLatest = LatestScenes(),
             characters = data.Rows("CharacterMaster").Count(Released),
             scenes = all.Count,
             scenesReady = all.Count(id => files.Contains(id.ToString()) || signed.ContainsKey(id)),
@@ -70,13 +70,29 @@ public sealed class GmController(
         return data.Rows("EpisodeMaster").Where(r => missing.Contains(GameData.L(r["Id"])));
     }
 
+    /// <summary>The episodes of the scenes that arrived last.</summary>
+    private object? LatestScenes()
+    {
+        if (sceneUpdater.Latest() is not { } latest) return null;
+        var ids = latest.Scenes.ToHashSet();
+        return new
+        {
+            at = latest.At,
+            episodes = data.Rows("SceneMaster").Where(r => ids.Contains(GameData.L(r["Id"]))).Select(r => GameData.L(r["EpisodeMasterId"])).Distinct().Select(EpisodeName).ToList()
+        };
+    }
+
+    private string EpisodeName(long id) => data.Row("EpisodeMaster", id) is { } e ? (string?)e["SubTitle"] is { Length: > 0 } s ? s : (string?)e["Title"] ?? $"{id}" : $"{id}";
+
     [HttpPost("scenes/update")]
     public async Task<IActionResult> UpdateScenes(CancellationToken ct)
     {
         if (sceneUpdater.Repository.Length == 0) return BadRequest(new { error = T("No hay repositorio de escenas configurado.", "There is no scene repository configured.") });
         var added = await sceneUpdater.CheckAsync(ct);
         if (added.Count == 0 && sceneUpdater.Error is { } error) return BadRequest(new { error = T($"No se pudo consultar github.com/{sceneUpdater.Repository}: {error}", $"Could not reach github.com/{sceneUpdater.Repository}: {error}") });
-        return Ok(new { message = added.Count == 0 ? T("No hay escenas nuevas.", "There are no new scenes.") : T($"Escenas añadidas: {string.Join(", ", added)}.", $"Scenes added: {string.Join(", ", added)}.") });
+        if (added.Count == 0) return Ok(new { message = T("Ya tienes todas las escenas publicadas.", "You already have every published scene.") });
+        var names = string.Join(", ", data.Rows("SceneMaster").Where(r => added.Contains(GameData.L(r["Id"]))).Select(r => GameData.L(r["EpisodeMasterId"])).Distinct().Select(EpisodeName));
+        return Ok(new { message = T($"Episodios nuevos: {names}. Vuelve a entrar al juego para verlos.", $"New episodes: {names}. Enter the game again to see them.") });
     }
 
     [HttpGet("episodes")]
