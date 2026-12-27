@@ -10,6 +10,12 @@ public sealed class UnlockService(GameData data)
 {
     private const int Notification = 1;
 
+    /// <summary>
+    /// The prologue (0-1 to 0-8 of the main story). Accounts begin with its tutorials already seen, so the ones that come after it can
+    /// show up in 0-5 and ask for Student Info, which opens at 0-8: what opens during the prologue is open from the start.
+    /// </summary>
+    private const long MainStory = 10001, PrologueEnd = 8;
+
     public void Refresh(PlayerState s)
     {
         var open = s.All("UnlockFunction").Select(o => s.GetL(o, "UnlockFunctionMasterId")).ToHashSet();
@@ -46,7 +52,7 @@ public sealed class UnlockService(GameData data)
         long V(string name) => GameData.L(c[name]);
         switch (GameData.L(trigger["UnlockFunctionTriggerType"]))
         {
-            case 1: return SocialService.Cleared(s, V("LocationId")) >= V("Sequence");
+            case 1: return (V("LocationId") == MainStory && V("Sequence") <= PrologueEnd) || SocialService.Cleared(s, V("LocationId")) >= V("Sequence");
             case 2: return MazeFloor(s) >= V("Floor");
             case 3: return s.All("Character").Count(x => s.GetL(x, "Level") >= V("Level")) >= V("CharacterCount");
             case 5: return StandardPulls(s, V("GachaId")) >= V("Count");
