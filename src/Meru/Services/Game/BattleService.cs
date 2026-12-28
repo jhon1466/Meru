@@ -272,7 +272,9 @@ public sealed class BattleService(GameData data)
                      && (text.Contains(" EN ") || text.Contains("back row") || text.Contains("rear"));
         // Close-range movements first, or the ranged ones for energy attacks; the second active skill takes the next one.
         var ordered = motions.OrderBy(m => Family(m) == "Slash" == energy).ToArray();
-        var motion = ordered.Length == 0 ? "Default" : ordered[Math.Max(0, p.Actives.IndexOf(skill)) % ordered.Length];
+        var motion = ordered.Length == 0
+            ? (p.Team == 1 ? (energy ? "Rifle" : "Horizontal") : "Default")
+            : ordered[Math.Max(0, p.Actives.IndexOf(skill)) % ordered.Length];
         var vfx = (isEx, Family(motion)) switch
         {
             (true, "Slash") => "EX_AT_Slash_EA_1", (true, "Missile") => "EX_AT_Missile_EA_1", (true, _) => "EX_AT_Shot_EA_2",
@@ -291,7 +293,16 @@ public sealed class BattleService(GameData data)
             var file = Path.Combine(data.Root, "model-motions.json");
             _motions = File.Exists(file) ? System.Text.Json.JsonSerializer.Deserialize<Dictionary<string, string[]>>(File.ReadAllText(file))! : [];
         }
-        return _motions.GetValueOrDefault(model, []);
+        if (_motions.TryGetValue(model, out var exact) && exact.Length > 0) return exact;
+        // Fallback for models missing from model-motions.json (e.g. seasonal alts like 116303 -> 116302/116301, or enemy variants):
+        // reuse the motions of a sibling model sharing the longest prefix (at least 3 chars).
+        for (var len = model.Length - 1; len >= 3; len--)
+        {
+            var prefix = model[..len];
+            var sibling = _motions.FirstOrDefault(kv => kv.Key.StartsWith(prefix, StringComparison.Ordinal) && kv.Value.Length > 0);
+            if (sibling.Value is { Length: > 0 }) return sibling.Value;
+        }
+        return [];
     }
 
     private Dictionary<long, object?[]> LoadTargetGroups()

@@ -181,26 +181,83 @@ public sealed class UpgradeEconomyController(IServiceProvider services) : GameCo
             {
                 // "Training Report (1 hr)": what mining gives of that thing in those minutes at the current level
                 PayItem(s, itemId, qty);
-                var r = Data.Row("MiningRewardMaster", GameData.L(bonus["MiningRewardMasterId"]))!;
+                var r = Data.Row("MiningRewardMaster", GameData.L(bonus["MiningRewardMasterId"]))
+                        ?? throw new GameRuleException("Recompensa de minería no encontrada.");
                 var level = s.All("Mining").Select(m => s.GetL(m, "CurrentLevel")).DefaultIfEmpty(1).First();
                 var each = Math.Floor(GameData.D(r["ThingQuantity"]) + GameData.D(r["AdditionalPerLevel"]) * (level - 1))
                            * GameData.L(bonus["Minutes"]) / Math.Max(1, GameData.L(r["RequiredMinutes"]));
                 Missions.Progress(s, MissionCondition.ConsumeItemCount, qty);
-                return Rewards.Grant(s, (ThingType)GameData.L(r["ThingType"]), GameData.L(r["ThingId"]), (int)Math.Min(int.MaxValue, each * qty)).ToArray();
+                return Rewards.Grant(s, (ThingType)GameData.L(r["ThingType"]), GameData.L(r["ThingId"]), (int)Math.Clamp(Math.Floor(each * qty), 1, int.MaxValue)).ToArray();
             }
+
+            var itemMaster = Data.Row("ItemMaster", itemId);
+            var consumeType = itemMaster is null ? 0 : GameData.L(itemMaster["ConsumeType"]);
+
+            // ConsumeType 5: Character licenses (ItemCharacterWeightMaster, e.g. Special/Normal License)
+            if (Data.Rows("ItemCharacterWeightMaster").FirstOrDefault(r => GameData.L(r["ItemMasterId"]) == itemId) is { } charWeight)
+            {
+                var reqQty = Math.Max(1, GameData.L(itemMaster?["ConsumeRequiredQuantity"]));
+                var (cost, pulls) = reqQty > 1 && qty >= reqQty && qty % reqQty == 0
+                    ? (qty, qty / reqQty)
+                    : (qty * reqQty, qty);
+                PayItem(s, itemId, cost);
+
+                var pool = (charWeight["CharacterMasterIds"] as JsonArray)?.Select(GameData.L).ToList() ?? [];
+                if (pool.Count == 0) throw new GameRuleException("Sin personajes disponibles para esta licencia.");
+
+                var probs = new List<(long Rarity, double Weight)>();
+                if (charWeight["RarityProbabilities"] is JsonObject rp)
+                    foreach (var kv in rp)
+                        if (long.TryParse(kv.Key, out var rar)) probs.Add((rar, GameData.D(kv.Value)));
+
+                var things = new List<object?[]>();
+                var rng = Random.Shared;
+                for (var i = 0; i < pulls; i++)
+                {
+                    var pickedPool = pool;
+                    if (probs.Count > 0)
+                    {
+                        var roll = rng.NextDouble() * probs.Sum(x => x.Weight);
+                        double acc = 0;
+                        long targetRarity = probs[^1].Rarity;
+                        foreach (var (rar, w) in probs) { acc += w; if (roll <= acc) { targetRarity = rar; break; } }
+                        var byRarity = pool.Where(cid => GameData.L(Data.Row("CharacterMaster", cid)?["DefaultRarity"]) == targetRarity).ToList();
+                        if (byRarity.Count > 0) pickedPool = byRarity;
+                    }
+                    var chosenChar = pickedPool[rng.Next(pickedPool.Count)];
+                    things.AddRange(Rewards.Grant(s, ThingType.Character, chosenChar, 1));
+                }
+                Missions.Progress(s, MissionCondition.ConsumeItemCount, cost);
+                return RewardService.Merge(things).ToArray();
+            }
+
             var bundle = Data.Rows("ItemBundleMaster").FirstOrDefault(r => GameData.L(r["ItemMasterId"]) == itemId)
                          ?? throw new GameRuleException("Este objeto todavía no se puede usar en el servidor privado.");
 
             PayItem(s, itemId, qty);
-            var things = new List<object?[]>();
-            // Items entry = [Id, Order, -, -, ThingType, ThingId, Quantity]; with a choice only that entry is given
-            foreach (var e in bundle["Items"]!.AsArray().Select(x => x!.AsArray()))
+            var bundleThings = new List<object?[]>();
+            var entries = bundle["Items"]!.AsArray().Select(x => x!.AsArray()).ToList();
+            if (consumeType == 4 && entries.Count > 0)
             {
-                if (choice is not null && GameData.L(e[0]) != L(choice)) continue;
-                things.AddRange(Rewards.Grant(s, (ThingType)GameData.L(e[4]), GameData.L(e[5]), (int)(GameData.L(e[6]) * qty)));
+                // ConsumeType 4: Random Gift Box — roll one random entry per qty
+                var rng = Random.Shared;
+                for (var i = 0; i < qty; i++)
+                {
+                    var e = entries[rng.Next(entries.Count)];
+                    bundleThings.AddRange(Rewards.Grant(s, (ThingType)GameData.L(e[4]), GameData.L(e[5]), (int)Math.Max(1, GameData.L(e[6]))));
+                }
+            }
+            else
+            {
+                // Items entry = [Id, Order, -, -, ThingType, ThingId, Quantity]; with a choice only that entry is given
+                foreach (var e in entries)
+                {
+                    if (choice is not null && GameData.L(e[0]) != L(choice)) continue;
+                    bundleThings.AddRange(Rewards.Grant(s, (ThingType)GameData.L(e[4]), GameData.L(e[5]), (int)(GameData.L(e[6]) * qty)));
+                }
             }
             Missions.Progress(s, MissionCondition.ConsumeItemCount, qty);
-            return RewardService.Merge(things).ToArray();
+            return RewardService.Merge(bundleThings).ToArray();
         }, ct);
     }
 

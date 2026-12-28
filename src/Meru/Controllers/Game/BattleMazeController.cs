@@ -177,7 +177,15 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
     public Task<IActionResult> MazeState(long mazeId, CancellationToken ct) => Run(s =>
     {
         var run = LoadRun(s, mazeId);
-        return run is null || run.Finished ? NoActive(false) : State(s, run);
+        if (run is null || run.Finished) return NoActive(false);
+        // Unstick any run previously left in empty TuneUp (phase 10)
+        if (run.Phase >= 10)
+        {
+            Finish(s, run);
+            SaveRun(s, run);
+            return NoActive(false);
+        }
+        return State(s, run);
     }, ct);
 
     /// <summary>StartMazeExplorationPayload = [PartyId, LevelNumber]; the run opens with a battle.</summary>
@@ -212,7 +220,18 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
             var tag = cmd.Length > 0 ? (int)L(cmd[0]) : 1;
             var option = cmd.Length > 1 && Arr(cmd[1]) is { Length: > 0 } f ? (int)L(f[0]) : 1;
 
-            if (tag == 6) { run.Phase = 9; SaveRun(s, run); return State(s, run); }
+            if (tag == 6)
+            {
+                if (run.Phase < 9)
+                {
+                    run.Phase = 9;
+                    SaveRun(s, run);
+                    return State(s, run);
+                }
+                Finish(s, run);
+                SaveRun(s, run);
+                return NoActive(true);
+            }
 
             switch (run.Phase)
             {
@@ -231,9 +250,7 @@ public sealed class BattleMazeController(IServiceProvider services) : GameContro
                     var type = option >= 1 && option <= run.RouteOptions.Count ? run.RouteOptions[option - 1] : run.RouteOptions[0];
                     Fight(s, run, type);
                     break;
-                case 9: // SearchResults → TuneUp
-                    run.Phase = 10;
-                    break;
+                case 9: // SearchResults → finish cleanly (no empty TuneUp screen trap)
                 default: // TuneUp / anything else → finish
                     Finish(s, run);
                     SaveRun(s, run);
